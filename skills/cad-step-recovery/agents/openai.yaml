@@ -1,0 +1,6 @@
+interface:
+  display_name: "STEP Geometry Recovery"
+  short_description: "从 STEP 几何重建可编辑代码，验证并生成离线对照报告"
+  default_prompt: "使用 $cad-step-recovery 从未知原始代码的 STEP 重建 CadQuery，并制作带行号的可视化对照报告。"
+policy:
+  allow_implicit_invocation: true

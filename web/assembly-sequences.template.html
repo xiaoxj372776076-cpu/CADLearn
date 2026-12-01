@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="CADLearn 公开装配轨迹档案：逐整件来源、零件数量、独立零件和来源生成的装配轨迹。">
+  <title>CADLearn | 装配轨迹档案</title>
+  <style>__SEQUENCE_CSS__</style>
+</head>
+<body>
+  <a class="skip-link" href="#sequence-study">跳到装配轨迹</a>
+  <header class="masthead shell">
+    <a class="brand" href="cad-atlas.html#assemblies"><span class="brand-mark" aria-hidden="true"></span>CADLearn</a>
+    <div class="masthead-note"><span>装配轨迹档案</span><a href="cad-atlas.html#assemblies">返回 CAD 学习档案</a></div>
+  </header>
+  <main class="shell">
+    <section class="heading" aria-labelledby="page-title">
+      <div><p class="eyebrow">ASSEMBLY / SOURCE TRAJECTORIES</p><h1 id="page-title">真实零件，<span>来源轨迹。</span></h1></div>
+      <p>逐件保存来源、零件数量和轨迹文件。这里回放的是研究数据集生成的顺序与姿态，<strong>不是作者制造工艺，也不是本机重新完成的物理验证。</strong></p>
+    </section>
+    <section class="stats" aria-label="已取得装配数据统计">
+      <div class="stat primary-stat"><strong id="seq-assembly-count">--</strong><span>独立整件</span></div>
+      <div class="stat"><strong id="seq-part-count">--</strong><span>零件实例总数</span></div>
+      <div class="stat"><strong id="seq-source-count">--</strong><span>实际数据来源</span></div>
+      <div class="stat"><strong id="seq-trajectory-count">--</strong><span>来源生成轨迹</span></div>
+      <div class="stat"><strong id="seq-manual-count">--</strong><span>作者工艺流程</span></div>
+      <div class="stat"><strong id="seq-verified-count">--</strong><span>本地物理复验</span></div>
+    </section>
+    <p class="count-note">以完整零件、对应顺序和轨迹文件核验整件数；重复整件、单个零件和展示变体不另算整件。来源单位为归一化坐标，不能据此读取工程毫米尺寸。</p>
+    <div id="seq-catalog-status" class="notice warning" role="status" aria-live="polite" hidden></div>
+    <noscript><p class="notice warning">轨迹回放需要 JavaScript。零件和轨迹仅从本机仓库读取，不上传或调用外部服务。</p></noscript>
+
+    <section id="sequence-study" class="study" aria-labelledby="seq-case-title">
+      <header class="case-heading"><div><p id="seq-case-source" class="eyebrow">SOURCE ASSEMBLY</p><h2 id="seq-case-title">正在读取本地装配目录</h2></div><p id="seq-case-counts" class="case-counts"></p></header>
+      <div id="seq-study-status" class="notice" role="status" aria-live="polite">正在准备来源轨迹</div>
+      <div class="study-grid">
+        <div class="motion-column">
+          <div class="view-bar"><label for="seq-part-select">观察对象<select id="seq-part-select" disabled><option value="">整件与来源装配轨迹</option></select></label><span id="seq-view-kind">真实 OBJ 网格</span></div>
+          <div id="seq-stage" class="stage">
+            <canvas id="seq-canvas" tabindex="0" role="img" aria-label="装配轨迹三维回放。拖动或方向键旋转，滚轮缩放，R 重置视角" hidden></canvas>
+            <img id="seq-stage-poster" alt="来源轨迹末帧组成的整件采样缩略图" hidden>
+            <div id="seq-stage-empty" class="stage-empty">选择一个整件，检查零件与轨迹。</div>
+            <div class="stage-label"><span id="seq-phase-label">最终整件</span><span id="seq-stage-time"></span></div>
+          </div>
+          <div class="transport">
+            <div class="transport-buttons"><button id="seq-play" class="primary-button" type="button" disabled>回放来源轨迹</button><button id="seq-previous" type="button" disabled>上一步</button><button id="seq-next" type="button" disabled>下一步</button><button id="seq-start" type="button" disabled>回到开始</button><button id="seq-final" type="button" disabled>最终整件</button></div>
+            <label class="timeline-label" for="seq-time">展示时间<span id="seq-time-label">尚未读取轨迹</span></label>
+            <input id="seq-time" type="range" min="0" max="1" step="0.01" value="0" aria-label="来源装配轨迹的展示时间，秒" disabled>
+            <p class="time-note">源数据没有时间戳。每件分配 2 秒，仅作展示；源帧间为位置线性插值与旋转球面插值，不是新的避碰路径验证。</p>
+            <div class="view-help"><span>拖动旋转 · 滚轮缩放 · R 重置</span><button id="seq-reset-camera" type="button" disabled>重置视角</button><label for="seq-speed">速度<select id="seq-speed"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option></select></label></div>
+          </div>
+          <p id="seq-current-step" class="current-step" role="status" aria-live="polite"></p>
+          <section id="seq-instruction-panel" class="source-instruction" aria-labelledby="seq-instruction-title" hidden><header><h3 id="seq-instruction-title">来源步骤注释</h3><span id="seq-instruction-part"></span></header><p>研究数据集生成的 source-generated annotation，按来源零件 ID 对应。不是作者制造工艺，也不是经过本地验证的操作指令。</p><p id="seq-instruction-text" class="instruction-text"></p></section>
+          <div class="downloads"><a id="seq-part-download" download hidden>下载当前独立零件 OBJ</a><a id="seq-scene-download" download hidden>下载回放场景</a><a id="seq-order-download" download hidden>来源顺序文件</a><a id="seq-motions-download" download hidden>来源轨迹文件</a><a id="seq-manual-download" download hidden>来源步骤注释文件</a><a id="seq-manifest-download" download hidden>逐件文件清单</a></div>
+        </div>
+        <aside class="study-sidebar">
+          <section class="final-reference"><header><h3>最终整件</h3><span>源末帧采样图</span></header><img id="seq-final-image" alt="各独立零件按来源轨迹最后姿态组成的整件采样缩略图" hidden><p id="seq-final-empty">未提供可验证的末帧参考图</p><p>缩略图采样源三角面，可能有空隙，仅供形状定位；交互 3D 保留全部非退化三角面。整件由真实零件与各自源末帧组合，不是另一个 STEP 总装文件。</p></section>
+          <section><header><h3>来源装配顺序</h3><span id="seq-step-count"></span></header><p class="step-note">点击步骤查看移动路径，或从“观察对象”单独检查零件。尚未开始的零件隐藏，已完成的零件保留源末帧。</p><ol id="seq-step-list" class="step-list"></ol></section>
+        </aside>
+      </div>
+      <details class="evidence"><summary>来源、计数和验证边界</summary><div id="seq-evidence-content"></div></details>
+    </section>
+
+    <section id="sequence-catalog" class="catalog" aria-labelledby="catalog-title">
+      <header class="section-heading"><div><p class="eyebrow">COLLECTION / EVERY ASSEMBLY</p><h2 id="catalog-title">逐件查来源与零件数。</h2></div><p>每页 24 件，只加载当前整件的三维场景。</p></header>
+      <form id="seq-filters" class="filter-bar" role="search" aria-label="筛选装配整件">
+        <div class="control search-control"><label for="seq-search">搜索整件 / 零件</label><input id="seq-search" type="search" placeholder="来源 ID、整件或零件名称" autocomplete="off"></div>
+        <div class="control"><label for="seq-source-filter">实际来源</label><select id="seq-source-filter"><option value="">全部来源</option></select></div>
+        <div class="control"><label for="seq-parts-filter">每件零件数</label><select id="seq-parts-filter"><option value="">全部数量</option><option value="2-5">2–5 个</option><option value="6-10">6–10 个</option><option value="11-20">11–20 个</option><option value="21-50">21–50 个</option><option value="51-3000">51 个以上</option></select></div>
+        <button id="seq-reset-filters" type="button">清除筛选</button>
+      </form>
+      <div class="result-bar"><p id="seq-result-count" role="status" aria-live="polite"></p><p>OBJ · 归一化单位 · 来源生成轨迹</p></div>
+      <div id="seq-case-grid" class="case-grid"></div>
+      <div id="seq-cases-empty" class="empty-state" hidden><h3>没有匹配的整件</h3><p>清除筛选或换一个来源 ID。</p></div>
+      <nav class="pagination" aria-label="装配目录分页"><button id="seq-page-previous" type="button" disabled>上一页</button><span id="seq-page-label"></span><button id="seq-page-next" type="button" disabled>下一页</button></nav>
+    </section>
+  </main>
+  <footer class="shell"><span>CADLearn · 来源轨迹 / 真实零件 / 验证边界</span><a href="cad-atlas.html#assemblies">返回装配学习档案</a></footer>
+  <script id="sequence-index" type="application/json">__SEQUENCE_INDEX__</script>
+  <script>__SEQUENCE_JS__</script>
+</body>
+</html>

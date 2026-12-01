@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "case_id": "10_axial_flux_motor",
+  "title": "Axial Flux Motor V1",
+  "scene_status": "partial",
+  "display_mode": "wireframe",
+  "scene_path": "/Users/bytedance/Desktop/anti-cad/CADLearn/reports/assembly-motion/scenes/10_axial_flux_motor.json.gz",
+  "scene_sha256": "da2ebf9e934f194f74e0c6a8f2f147d225cdc749f82ca03d8860da6457ba26ca",
+  "scene_file_sha256": "da2ebf9e934f194f74e0c6a8f2f147d225cdc749f82ca03d8860da6457ba26ca",
+  "source_sha256": "df9d4086d9c34daf79fb60140d91a8898872d03038d3c1405f3e53cacf5e29b9",
+  "renderer": "numba-orthographic-zbuffer",
+  "renderer_code_sha256": "2647e0a9aa109421bba62a1755ca95109c49de1338d4e41230b487f06cdac597",
+  "projection": {
+    "azimuth_degrees": 45.0,
+    "elevation_degrees": 25.0,
+    "fit_bounds": {
+      "min": [
+        -57.96375293620666,
+        -60.7650201887387,
+        -67.88255295276184
+      ],
+      "max": [
+        58.99625208411723,
+        39.6690635730027,
+        75.25620290198721
+      ],
+      "projected_min": [
+        -48.57618032490505,
+        -67.45148739491935
+      ],
+      "projected_max": [
+        62.486993482266115,
+        74.48148354413391
+      ]
+    }
+  },
+  "motion": {
+    "kind": "illustrative_explode_assemble",
+    "collision_checked": false,
+    "animated_instance_count": 80,
+    "step_count": 17,
+    "geometry_motion_observed": true
+  },
+  "source_geometry": {
+    "mesh_count": 18,
+    "instance_count": 81,
+    "unique_triangles": 0,
+    "rendered_triangles_per_frame": 0,
+    "unique_segments": 16625,
+    "rendered_segments_per_frame": 91211
+  },
+  "video": {
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "width": 768,
+    "height": 432,
+    "fps": 12.0,
+    "frame_count": 216,
+    "duration_seconds": 18.0,
+    "path": "/Users/bytedance/Desktop/anti-cad/CADLearn/reports/assembly-motion/media/10_axial_flux_motor/animation.mp4",
+    "bytes": 279585,
+    "sha256": "ed751e615fce88a636bfcd4f0980f520d3dbe2c87000214ea920d0014ace6ef4"
+  },
+  "poster": {
+    "path": "/Users/bytedance/Desktop/anti-cad/CADLearn/reports/assembly-motion/media/10_axial_flux_motor/poster.jpg",
+    "bytes": 40932,
+    "sha256": "bb217a68411d05a17d467d524f5058ba64c7005080d898755ba3b645c3cc3e8f"
+  },
+  "exploded": {
+    "path": "/Users/bytedance/Desktop/anti-cad/CADLearn/reports/assembly-motion/media/10_axial_flux_motor/exploded.jpg",
+    "bytes": 56372,
+    "sha256": "ac2696d304f9737bebcaf57c5d3dcbe709cc48a919cae5bafac79ef3e7e04615"
+  },
+  "sample_frame_sha256": {
+    "0": "5d1ec399dc46b3e57a41a9c553644b542c63447e9735f845c8f3fd9fc2742687",
+    "48": "eb3eeda2a4b37c5f9e3179cacd18861f1c7185d03db3622b03a0194305f0be69",
+    "108": "928ac227cdff7d3e7ce3f5c1b9f997721dcb2b58493cb15b8e3d482cf245510a",
+    "215": "dc42e51d1f68ff7224eec39d958342ac34f0f97d1bef8f5073da3cb076e2b525"
+  },
+  "sample_offset_sha256": {
+    "0": "46be13d2dc57d15a3505198ac0dcc7da2f1ec2f739e73f9789e9cb5bebfa34ab",
+    "48": "619b0d609ec95239818bc7b138f0663386cfb7702dda4de971871f6c3e19780c",
+    "108": "ee6bd75905749b8fa26a5c030f6a4bc15f65390f6e7eb2a651e2ef6678e1e5eb",
+    "215": "46be13d2dc57d15a3505198ac0dcc7da2f1ec2f739e73f9789e9cb5bebfa34ab"
+  },
+  "changed_frames": 160,
+  "unique_frame_hashes": 207,
+  "unique_geometry_offset_states": 160,
+  "displayed_instance_count": 81,
+  "triangle_count": 0,
+  "segment_count": 91211,
+  "video_sha256": "ed751e615fce88a636bfcd4f0980f520d3dbe2c87000214ea920d0014ace6ef4",
+  "poster_sha256": "bb217a68411d05a17d467d524f5058ba64c7005080d898755ba3b645c3cc3e8f",
+  "codec": "h264",
+  "pixel_format": "yuv420p",
+  "width": 768,
+  "height": 432,
+  "fps": 12.0,
+  "frame_count": 216,
+  "duration_seconds": 18.0,
+  "elapsed_seconds": 1.763,
+  "warnings": [
+    "Display instances and final source positions only; assembly feasibility and publisher part matching are not evaluated",
+    "Surface display coverage failed; the fallback shows all actual CAD edges, not a complete surface model",
+    "Flattened compound solids/surfaces are synthetic display groups, not publisher part identities or a verified BOM",
+    "Every non-degenerate source leaf CAD edge was discretized; wireframe is not complete surface or solid-volume evidence",
+    "Illustrative explode/assemble sequence; no collision or manufacturing validation",
+    "Partial source geometry; the final frame is not evidence of a complete assembly",
+    "All supplied source CAD edge segments are drawn; wireframe is not a complete surface preview"
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "case_id": "07_lambda_cnc",
+  "title": "Lambda CNC Router V2",
+  "scene_status": "ok",
+  "display_mode": "surface",
+  "scene_path": "/Users/bytedance/Desktop/anti-cad/CADLearn/reports/assembly-motion/scenes/07_lambda_cnc.json.gz",
+  "scene_sha256": "ddf995acc7b9a124f81081d7362821a926699055d1e3cd86a2189ac9bbfc3baa",
+  "scene_file_sha256": "ddf995acc7b9a124f81081d7362821a926699055d1e3cd86a2189ac9bbfc3baa",
+  "source_sha256": "af84ae30893b8cb00c32870594e73e8ea3763d8324c6c37fd09cb532aa64765a",
+  "renderer": "numba-orthographic-zbuffer",
+  "renderer_code_sha256": "2647e0a9aa109421bba62a1755ca95109c49de1338d4e41230b487f06cdac597",
+  "projection": {
+    "azimuth_degrees": 45.0,
+    "elevation_degrees": 25.0,
+    "fit_bounds": {
+      "min": [
+        -958.5341155877475,
+        -255.39912058608553,
+        -505.68894934400544
+      ],
+      "max": [
+        924.0591653036145,
+        780.2829691942949,
+        913.17444767941
+      ],
+      "projected_min": [
+        -933.0558170527563,
+        -972.7385012554491
+      ],
+      "projected_max": [
+        987.1312247729215,
+        838.3122062035467
+      ]
+    }
+  },
+  "motion": {
+    "kind": "illustrative_explode_assemble",
+    "collision_checked": false,
+    "animated_instance_count": 570,
+    "step_count": 18,
+    "geometry_motion_observed": true
+  },
+  "source_geometry": {
+    "mesh_count": 109,
+    "instance_count": 571,
+    "unique_triangles": 336142,
+    "rendered_triangles_per_frame": 1278486,
+    "unique_segments": 0,
+    "rendered_segments_per_frame": 0
+  },
+  "video": {
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "width": 768,
+    "height": 432,
+    "fps": 12.0,
+    "frame_count": 216,
+    "duration_seconds": 18.0,
+    "path": "/Users/bytedance/Desktop/anti-cad/CADLearn/reports/assembly-motion/media/07_lambda_cnc/animation.mp4",
+    "bytes": 156047,
+    "sha256": "953c610d53ef0c99aac8288e7f30d9d0755d04f5649b23bfb100703eccec4c95"
+  },
+  "poster": {
+    "path": "/Users/bytedance/Desktop/anti-cad/CADLearn/reports/assembly-motion/media/07_lambda_cnc/poster.jpg",
+    "bytes": 38998,
+    "sha256": "3c7466c9adf3222a3796db5d8457571798ee65759fc1217e87f13b45dbb826fc"
+  },
+  "exploded": {
+    "path": "/Users/bytedance/Desktop/anti-cad/CADLearn/reports/assembly-motion/media/07_lambda_cnc/exploded.jpg",
+    "bytes": 52235,
+    "sha256": "414823e812825c728d33a6294956f2b4fab93412448b492fdd9360a0e74c9b07"
+  },
+  "sample_frame_sha256": {
+    "0": "55387569f46b438f0cffac72b1f84ea831aef4f2bf6196722944d8ee3943fc05",
+    "48": "2c24654d0c389cd74e8484f83b6fb1f17cca58bd1a7562f15f912334383c8f6b",
+    "108": "0383b3df70fd78d0fed2ac1f56f2d17188bc690dc3f944b2ad109ba4212f0423",
+    "215": "940c4613fa58250ff8626ecddb3412bea1d9eb9e1db4f08b5b46186a66a08295"
+  },
+  "sample_offset_sha256": {
+    "0": "65096d47226b9ed4b8dd630d98d34080efd0ee7e9ab6aa0643789fd29a52ef42",
+    "48": "833aac2efd6b11d43e6f7eda6bd290fa435ffea321ef224cc642ef7a7f3cfc8f",
+    "108": "407bc4249f6842220ce2b3bbd65deaa1ecd3565cc3d5868221b11389e6a5ced1",
+    "215": "65096d47226b9ed4b8dd630d98d34080efd0ee7e9ab6aa0643789fd29a52ef42"
+  },
+  "changed_frames": 160,
+  "unique_frame_hashes": 207,
+  "unique_geometry_offset_states": 160,
+  "displayed_instance_count": 571,
+  "triangle_count": 1278486,
+  "segment_count": 0,
+  "video_sha256": "953c610d53ef0c99aac8288e7f30d9d0755d04f5649b23bfb100703eccec4c95",
+  "poster_sha256": "3c7466c9adf3222a3796db5d8457571798ee65759fc1217e87f13b45dbb826fc",
+  "codec": "h264",
+  "pixel_format": "yuv420p",
+  "width": 768,
+  "height": 432,
+  "fps": 12.0,
+  "frame_count": 216,
+  "duration_seconds": 18.0,
+  "elapsed_seconds": 21.181,
+  "warnings": [
+    "Display instances and final source positions only; assembly feasibility and publisher part matching are not evaluated",
+    "Flattened compound solids/surfaces are synthetic display groups, not publisher part identities or a verified BOM",
+    "Explicit empty leaves and point-only annotations are recorded without display meshes; they are not physical parts",
+    "Every positive-area source leaf face has usable display triangles; tessellation is not manufacturing-precision evidence",
+    "Illustrative explode/assemble sequence; no collision or manufacturing validation"
+  ]
+}

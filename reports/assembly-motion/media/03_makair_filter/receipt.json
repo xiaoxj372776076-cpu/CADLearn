@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "case_id": "03_makair_filter",
+  "title": "MakAir Patient Filter Box V2",
+  "scene_status": "ok",
+  "display_mode": "surface",
+  "scene_path": "/Users/bytedance/Desktop/anti-cad/CADLearn/reports/assembly-motion/scenes/03_makair_filter.json.gz",
+  "scene_sha256": "b4583f72c2427ec08f21e85bb4bcbb83734bbca1220f4660417966c70485ba0d",
+  "scene_file_sha256": "b4583f72c2427ec08f21e85bb4bcbb83734bbca1220f4660417966c70485ba0d",
+  "source_sha256": "d05c054d81dd1ac6c9a4eafc5d2975839de829c547dbcc35b4a806fd31c95558",
+  "renderer": "numba-orthographic-zbuffer",
+  "renderer_code_sha256": "2647e0a9aa109421bba62a1755ca95109c49de1338d4e41230b487f06cdac597",
+  "projection": {
+    "azimuth_degrees": 45.0,
+    "elevation_degrees": 25.0,
+    "fit_bounds": {
+      "min": [
+        -160.40229976266954,
+        -82.90642518684393,
+        -59.8419968069456
+      ],
+      "max": [
+        104.44182611940862,
+        13.57742009997624,
+        68.75000030517577
+      ],
+      "projected_min": [
+        -127.74872932295268,
+        -79.05982169491946
+      ],
+      "projected_max": [
+        101.68308996480737,
+        90.26745358020185
+      ]
+    }
+  },
+  "motion": {
+    "kind": "illustrative_explode_assemble",
+    "collision_checked": false,
+    "animated_instance_count": 6,
+    "step_count": 7,
+    "geometry_motion_observed": true
+  },
+  "source_geometry": {
+    "mesh_count": 7,
+    "instance_count": 7,
+    "unique_triangles": 44346,
+    "rendered_triangles_per_frame": 44346,
+    "unique_segments": 0,
+    "rendered_segments_per_frame": 0
+  },
+  "video": {
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "width": 768,
+    "height": 432,
+    "fps": 12.0,
+    "frame_count": 216,
+    "duration_seconds": 18.0,
+    "path": "/Users/bytedance/Desktop/anti-cad/CADLearn/reports/assembly-motion/media/03_makair_filter/animation.mp4",
+    "bytes": 104778,
+    "sha256": "e72e22a7fd7b9f3585d4ac1e9887da7c6d74c2fa688319524d7b61f6f3a0e945"
+  },
+  "poster": {
+    "path": "/Users/bytedance/Desktop/anti-cad/CADLearn/reports/assembly-motion/media/03_makair_filter/poster.jpg",
+    "bytes": 37355,
+    "sha256": "3f53b9b2bd6b5f18abf87e74da40d559bf02f09a58456dbe649a1b2eab096724"
+  },
+  "exploded": {
+    "path": "/Users/bytedance/Desktop/anti-cad/CADLearn/reports/assembly-motion/media/03_makair_filter/exploded.jpg",
+    "bytes": 50102,
+    "sha256": "5105ed072371ee5f8716e00a89cc352e29d58ba74d65b5a54be897f200823af4"
+  },
+  "sample_frame_sha256": {
+    "0": "65dd9b0a91aa623dbaffb040a69e6c1bf2372cbe4dd91ea0dd8982d75f4cf496",
+    "48": "7ac4c93949a1a782cb066b4d617c490d069d7c1fbf098edb17424292cb87d156",
+    "108": "b727e7852889691e307fadd08a5569a46ae66cc6ec445ee64ab72219326b80fe",
+    "215": "0afc2b49f0289d5a628ace73491ce3b1be430e92009d5fa361d33747eaf5da1d"
+  },
+  "sample_offset_sha256": {
+    "0": "e3c2af35d1dfc500e16f826a071cc311bf55003a3de77de7ea3376c6b6fa2857",
+    "48": "e81c01cd2830a0275d2d116751c49e4cb5ddc1bba3eb07e0a126c1e23c5c2a5f",
+    "108": "0ab068e99156329d73c82c5f032aa750f140ae5d1323c1c36de660cc4c54246d",
+    "215": "e3c2af35d1dfc500e16f826a071cc311bf55003a3de77de7ea3376c6b6fa2857"
+  },
+  "changed_frames": 148,
+  "unique_frame_hashes": 205,
+  "unique_geometry_offset_states": 148,
+  "displayed_instance_count": 7,
+  "triangle_count": 44346,
+  "segment_count": 0,
+  "video_sha256": "e72e22a7fd7b9f3585d4ac1e9887da7c6d74c2fa688319524d7b61f6f3a0e945",
+  "poster_sha256": "3f53b9b2bd6b5f18abf87e74da40d559bf02f09a58456dbe649a1b2eab096724",
+  "codec": "h264",
+  "pixel_format": "yuv420p",
+  "width": 768,
+  "height": 432,
+  "fps": 12.0,
+  "frame_count": 216,
+  "duration_seconds": 18.0,
+  "elapsed_seconds": 2.694,
+  "warnings": [
+    "Display instances and final source positions only; assembly feasibility and publisher part matching are not evaluated",
+    "Flattened compound solids/surfaces are synthetic display groups, not publisher part identities or a verified BOM",
+    "Every positive-area source leaf face has usable display triangles; tessellation is not manufacturing-precision evidence",
+    "Illustrative explode/assemble sequence; no collision or manufacturing validation"
+  ]
+}

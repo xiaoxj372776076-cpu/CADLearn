@@ -1,0 +1,358 @@
+{
+    "tree": {
+        "root": {}
+    },
+    "root": {
+        "component": "20844fa6-057e-11ec-908c-026936bafcd9",
+        "bodies": {
+            "2082c924-057e-11ec-9836-026936bafcd9": {
+                "is_visible": true
+            },
+            "2083da64-057e-11ec-b500-026936bafcd9": {
+                "is_visible": true
+            },
+            "2084019e-057e-11ec-909d-026936bafcd9": {
+                "is_visible": true
+            }
+        }
+    },
+    "occurrences": {},
+    "components": {
+        "20844fa6-057e-11ec-908c-026936bafcd9": {
+            "name": "root",
+            "type": "Component",
+            "part_number": "Untitled",
+            "bodies": [
+                "2082c924-057e-11ec-9836-026936bafcd9",
+                "2083da64-057e-11ec-b500-026936bafcd9",
+                "2084019e-057e-11ec-909d-026936bafcd9"
+            ]
+        }
+    },
+    "bodies": {
+        "2082c924-057e-11ec-9836-026936bafcd9": {
+            "name": "Body1",
+            "type": "BRepBody",
+            "png": "2082c924-057e-11ec-9836-026936bafcd9.png",
+            "smt": "2082c924-057e-11ec-9836-026936bafcd9.smt",
+            "step": "2082c924-057e-11ec-9836-026936bafcd9.step",
+            "obj": "2082c924-057e-11ec-9836-026936bafcd9.obj",
+            "physical_properties": {
+                "center_of_mass": {
+                    "type": "Point3D",
+                    "x": 0.6056939350796409,
+                    "y": 3.533229735465267,
+                    "z": -1.1419059158829592
+                },
+                "area": 749.1554070037625,
+                "volume": 225.86615331023623,
+                "density": 0.00785,
+                "mass": 1.7730493034853543
+            },
+            "appearance": {
+                "id": "Prism-248",
+                "name": "Mahogany - Glossy"
+            },
+            "material": {
+                "appearance": {
+                    "id": "PrismMaterial-018_physmat_aspects:Prism-256",
+                    "name": "Steel - Satin"
+                },
+                "id": "PrismMaterial-018",
+                "name": "Steel"
+            }
+        },
+        "2083da64-057e-11ec-b500-026936bafcd9": {
+            "name": "Body2",
+            "type": "BRepBody",
+            "png": "2083da64-057e-11ec-b500-026936bafcd9.png",
+            "smt": "2083da64-057e-11ec-b500-026936bafcd9.smt",
+            "step": "2083da64-057e-11ec-b500-026936bafcd9.step",
+            "obj": "2083da64-057e-11ec-b500-026936bafcd9.obj",
+            "physical_properties": {
+                "center_of_mass": {
+                    "type": "Point3D",
+                    "x": 3.1999999999999997,
+                    "y": 1.4999999999999998,
+                    "z": 1.1999999999999997
+                },
+                "area": 1.4804406601634037,
+                "volume": 0.0370110165040851,
+                "density": 0.00785,
+                "mass": 0.00029053647955706803
+            },
+            "appearance": {
+                "id": "PrismMaterial-018_physmat_aspects:Prism-256",
+                "name": "Steel - Satin"
+            },
+            "material": {
+                "appearance": {
+                    "id": "PrismMaterial-018_physmat_aspects:Prism-256",
+                    "name": "Steel - Satin"
+                },
+                "id": "PrismMaterial-018",
+                "name": "Steel"
+            }
+        },
+        "2084019e-057e-11ec-909d-026936bafcd9": {
+            "name": "Body5",
+            "type": "BRepBody",
+            "png": "2084019e-057e-11ec-909d-026936bafcd9.png",
+            "smt": "2084019e-057e-11ec-909d-026936bafcd9.smt",
+            "step": "2084019e-057e-11ec-909d-026936bafcd9.step",
+            "obj": "2084019e-057e-11ec-909d-026936bafcd9.obj",
+            "physical_properties": {
+                "center_of_mass": {
+                    "type": "Point3D",
+                    "x": 0.7500000000000001,
+                    "y": 7.15,
+                    "z": -1.0000000000000004
+                },
+                "area": 207.3,
+                "volume": 29.25000000000007,
+                "density": 0.00785,
+                "mass": 0.22961250000000055
+            },
+            "appearance": {
+                "id": "Prism-251",
+                "name": "Pine - Glossy"
+            },
+            "material": {
+                "appearance": {
+                    "id": "PrismMaterial-018_physmat_aspects:Prism-256",
+                    "name": "Steel - Satin"
+                },
+                "id": "PrismMaterial-018",
+                "name": "Steel"
+            }
+        }
+    },
+    "contacts": [
+        {
+            "entity_one": {
+                "type": "BRepFace",
+                "body": "2082c924-057e-11ec-9836-026936bafcd9",
+                "surface_type": "PlaneSurfaceType",
+                "point_on_entity": {
+                    "type": "Point3D",
+                    "x": 3.5,
+                    "y": 1.7500000149011612,
+                    "z": 1.3000000193715096
+                },
+                "index": 33,
+                "bounding_box": {
+                    "type": "BoundingBox3D",
+                    "max_point": {
+                        "type": "Point3D",
+                        "x": 3.5,
+                        "y": 2.0000000298023224,
+                        "z": 4.200000062584877
+                    },
+                    "min_point": {
+                        "type": "Point3D",
+                        "x": 3.5,
+                        "y": 1.5,
+                        "z": -1.600000023841858
+                    }
+                },
+                "id": 4166
+            },
+            "entity_two": {
+                "type": "BRepFace",
+                "body": "2083da64-057e-11ec-b500-026936bafcd9",
+                "surface_type": "TorusSurfaceType",
+                "point_on_entity": {
+                    "type": "Point3D",
+                    "x": 3.9,
+                    "y": 1.4999999999999998,
+                    "z": 1.1999999999999997
+                },
+                "index": 0,
+                "bounding_box": {
+                    "type": "BoundingBox3D",
+                    "max_point": {
+                        "type": "Point3D",
+                        "x": 3.9999999999999996,
+                        "y": 1.5499999999999998,
+                        "z": 1.9999999999999998
+                    },
+                    "min_point": {
+                        "type": "Point3D",
+                        "x": 2.4,
+                        "y": 1.4499999999999997,
+                        "z": 0.39999999999999974
+                    }
+                },
+                "id": 3734
+            }
+        },
+        {
+            "entity_one": {
+                "type": "BRepFace",
+                "body": "2082c924-057e-11ec-9836-026936bafcd9",
+                "surface_type": "PlaneSurfaceType",
+                "point_on_entity": {
+                    "type": "Point3D",
+                    "x": 0.75,
+                    "y": 7.0,
+                    "z": -1.0
+                },
+                "index": 7,
+                "bounding_box": {
+                    "type": "BoundingBox3D",
+                    "max_point": {
+                        "type": "Point3D",
+                        "x": 4.0,
+                        "y": 7.0,
+                        "z": 5.0
+                    },
+                    "min_point": {
+                        "type": "Point3D",
+                        "x": -2.5,
+                        "y": 7.0,
+                        "z": -7.0
+                    }
+                },
+                "id": 4153
+            },
+            "entity_two": {
+                "type": "BRepFace",
+                "body": "2084019e-057e-11ec-909d-026936bafcd9",
+                "surface_type": "PlaneSurfaceType",
+                "point_on_entity": {
+                    "type": "Point3D",
+                    "x": 0.75,
+                    "y": 7.0,
+                    "z": -1.0
+                },
+                "index": 1,
+                "bounding_box": {
+                    "type": "BoundingBox3D",
+                    "max_point": {
+                        "type": "Point3D",
+                        "x": 4.5,
+                        "y": 7.0,
+                        "z": 5.5
+                    },
+                    "min_point": {
+                        "type": "Point3D",
+                        "x": -3.0,
+                        "y": 7.0,
+                        "z": -7.5
+                    }
+                },
+                "id": 4484
+            }
+        }
+    ],
+    "properties": {
+        "name": "Untitled",
+        "bounding_box": {
+            "type": "BoundingBox3D",
+            "max_point": {
+                "type": "Point3D",
+                "x": 4.5,
+                "y": 7.300000000000001,
+                "z": 5.5
+            },
+            "min_point": {
+                "type": "Point3D",
+                "x": -3.0,
+                "y": 0.0,
+                "z": -7.5
+            }
+        },
+        "vertex_count": 111,
+        "edge_count": 173,
+        "face_count": 67,
+        "loop_count": 68,
+        "shell_count": 3,
+        "body_count": 3,
+        "area": 957.9358476639259,
+        "volume": 255.1531643267404,
+        "density": 0.00785,
+        "mass": 2.002952339964912,
+        "center_of_mass": {
+            "type": "Point3D",
+            "x": 0.6226130680047484,
+            "y": 3.947550594927429,
+            "z": -1.1252985405863942
+        },
+        "principal_axes": {
+            "x_axis": {
+                "type": "Vector3D",
+                "x": 0.9975403507010349,
+                "y": -0.06967323795475652,
+                "z": 0.007673893155115403,
+                "length": 0.9999999999999999
+            },
+            "y_axis": {
+                "type": "Vector3D",
+                "x": 0.06974203674860723,
+                "y": 0.9975235948566011,
+                "z": -0.009095384242544335,
+                "length": 1.0
+            },
+            "z_axis": {
+                "type": "Vector3D",
+                "x": -0.0070211846160154485,
+                "y": 0.009608205725497285,
+                "z": 0.9999291901676463,
+                "length": 1.0000000000000002
+            }
+        },
+        "xyz_moments_of_inertia": {
+            "xx": 77.89887917273319,
+            "yy": 41.40366105117122,
+            "zz": 52.14204146607544,
+            "xy": -5.346876339293666,
+            "yz": 8.722095020650958,
+            "xz": 1.5759133122296565
+        },
+        "surface_types": [
+            {
+                "surface_type": "NurbsSurfaceType",
+                "face_count": 1
+            },
+            {
+                "surface_type": "PlaneSurfaceType",
+                "face_count": 58
+            },
+            {
+                "surface_type": "CylinderSurfaceType",
+                "face_count": 7
+            },
+            {
+                "surface_type": "TorusSurfaceType",
+                "face_count": 1
+            }
+        ],
+        "vertex_valence": [
+            {
+                "valence": 3,
+                "count": 106
+            },
+            {
+                "valence": 4,
+                "count": 1
+            },
+            {
+                "valence": 6,
+                "count": 4
+            }
+        ],
+        "design_type": "ParametricDesignType",
+        "likes_count": 0,
+        "comments_count": 0,
+        "views_count": 364,
+        "products": [
+            "Fusion 360"
+        ],
+        "categories": [
+            "Mechanical Engineering"
+        ],
+        "industries": [
+            "Product Design & Manufacturing"
+        ]
+    }
+}

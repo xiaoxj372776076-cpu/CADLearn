@@ -1,0 +1,337 @@
+{
+  "valid": true,
+  "root_type": "COMPOUND",
+  "closed": true,
+  "solids": 3,
+  "faces": 18,
+  "edges": 36,
+  "vertices": 24,
+  "component_count": 3,
+  "bounds_mm": {
+    "min": [
+      -34.305,
+      -6.005,
+      -51.46
+    ],
+    "max": [
+      46.315000000000005,
+      6.005,
+      51.46
+    ],
+    "size": [
+      80.62,
+      12.01,
+      102.92
+    ]
+  },
+  "material_volume_mm3": 31094.222412017643,
+  "component_volume_sum_mm3": 31094.222412017523,
+  "union_component_count": 3,
+  "material_volume_status": "ok",
+  "material_volume_reason": null,
+  "sha256": "cad6a08fa59b73bcc1052e615ae8dc8932c03178a3dd4d5ecf3a510da1f37025",
+  "size_bytes": 52793,
+  "declared_length_units": [
+    "millimetre"
+  ],
+  "input_units": {
+    "length": [
+      "millimetre"
+    ],
+    "angle": [
+      "radian"
+    ],
+    "solid_angle": [
+      "steradian"
+    ]
+  },
+  "output_length_unit": "mm",
+  "face_types": {
+    "PLANE": 10,
+    "CYLINDER": 6,
+    "CONE": 2
+  },
+  "analytic_faces": [
+    {
+      "face_index": 1,
+      "type": "PLANE",
+      "area_mm2": 353.01559999999995,
+      "origin_mm": [
+        -34.305,
+        -1.715,
+        -51.46
+      ],
+      "axis_direction": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "face_index": 2,
+      "type": "PLANE",
+      "area_mm2": 7040.983679604737,
+      "origin_mm": [
+        -34.305,
+        -1.715,
+        -51.46
+      ],
+      "axis_direction": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "face_index": 3,
+      "type": "PLANE",
+      "area_mm2": 235.3323,
+      "origin_mm": [
+        -34.305,
+        -1.715,
+        51.46
+      ],
+      "axis_direction": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "face_index": 4,
+      "type": "PLANE",
+      "area_mm2": 6979.911118418951,
+      "origin_mm": [
+        -34.305,
+        1.715,
+        -51.46
+      ],
+      "axis_direction": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "face_index": 5,
+      "type": "PLANE",
+      "area_mm2": 235.3323,
+      "origin_mm": [
+        -34.305,
+        -1.715,
+        -51.46
+      ],
+      "axis_direction": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "face_index": 6,
+      "type": "PLANE",
+      "area_mm2": 353.01559999999995,
+      "origin_mm": [
+        34.305,
+        -1.715,
+        -51.46
+      ],
+      "axis_direction": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "face_index": 7,
+      "type": "CYLINDER",
+      "area_mm2": 15.37373777445911,
+      "radius_mm": 1.8,
+      "origin_mm": [
+        17.152,
+        -1.715,
+        -17.153
+      ],
+      "axis_direction": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "face_index": 8,
+      "type": "CYLINDER",
+      "area_mm2": 15.37373777445911,
+      "radius_mm": 1.8,
+      "origin_mm": [
+        17.152,
+        -1.715,
+        17.153
+      ],
+      "axis_direction": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "face_index": 9,
+      "type": "CONE",
+      "area_mm2": 46.545019950224386,
+      "reference_radius_mm": 3.6,
+      "semi_angle_rad": 0.715584993318,
+      "origin_mm": [
+        17.152,
+        1.715,
+        -17.153
+      ],
+      "axis_direction": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "face_index": 10,
+      "type": "CONE",
+      "area_mm2": 46.54501995022438,
+      "reference_radius_mm": 3.6,
+      "semi_angle_rad": 0.715584993318,
+      "origin_mm": [
+        17.152,
+        1.715,
+        17.153
+      ],
+      "axis_direction": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "face_index": 11,
+      "type": "CYLINDER",
+      "area_mm2": 1553.3658282750869,
+      "radius_mm": 6.005,
+      "origin_mm": [
+        40.31,
+        0.0,
+        3.43
+      ],
+      "axis_direction": [
+        -0.0,
+        -0.0,
+        -1.0
+      ]
+    },
+    {
+      "face_index": 12,
+      "type": "CYLINDER",
+      "area_mm2": 776.0362172898018,
+      "radius_mm": 3.0,
+      "origin_mm": [
+        40.31,
+        -2.239312002169e-16,
+        3.43
+      ],
+      "axis_direction": [
+        -0.0,
+        -0.0,
+        -1.0
+      ]
+    },
+    {
+      "face_index": 13,
+      "type": "PLANE",
+      "area_mm2": 85.01157574595626,
+      "origin_mm": [
+        40.31,
+        -2.451334676293e-16,
+        3.43
+      ],
+      "axis_direction": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "face_index": 14,
+      "type": "PLANE",
+      "area_mm2": 85.01157574595626,
+      "origin_mm": [
+        40.31,
+        -2.451334676293e-16,
+        44.6
+      ],
+      "axis_direction": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "face_index": 15,
+      "type": "CYLINDER",
+      "area_mm2": 1553.3658282750869,
+      "radius_mm": 6.005,
+      "origin_mm": [
+        40.31,
+        0.0,
+        -44.6
+      ],
+      "axis_direction": [
+        -0.0,
+        -0.0,
+        -1.0
+      ]
+    },
+    {
+      "face_index": 16,
+      "type": "CYLINDER",
+      "area_mm2": 776.0362172898018,
+      "radius_mm": 3.0,
+      "origin_mm": [
+        40.31,
+        -2.239312002169e-16,
+        -44.6
+      ],
+      "axis_direction": [
+        -0.0,
+        -0.0,
+        -1.0
+      ]
+    },
+    {
+      "face_index": 17,
+      "type": "PLANE",
+      "area_mm2": 85.01157574595626,
+      "origin_mm": [
+        40.31,
+        -2.451334676293e-16,
+        -44.6
+      ],
+      "axis_direction": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "face_index": 18,
+      "type": "PLANE",
+      "area_mm2": 85.01157574595626,
+      "origin_mm": [
+        40.31,
+        -2.451334676293e-16,
+        -3.43
+      ],
+      "axis_direction": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "geometry_evidence_errors": []
+}

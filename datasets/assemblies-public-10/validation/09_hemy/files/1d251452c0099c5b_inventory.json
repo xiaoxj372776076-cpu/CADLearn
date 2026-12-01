@@ -1,0 +1,6646 @@
+{
+  "sha256": "a8fa56b12f9e46a566b8a99bb563853ba96bad45689c7fe300b2f4c698f47a04",
+  "size_bytes": 8223927,
+  "status": "ok",
+  "read_status": "IFSelect_RetDone",
+  "transfer_status": true,
+  "input_units": {
+    "length": [
+      "metre"
+    ],
+    "angle": [
+      "radian"
+    ],
+    "solid_angle": [
+      "steradian"
+    ]
+  },
+  "input_units_scope": "root_file",
+  "output_length_unit": "mm",
+  "step_root_count": 1,
+  "free_shape_count": 1,
+  "assembly_definition_count": 6,
+  "leaf_definition_count": 71,
+  "geometric_leaf_definition_count": 71,
+  "leaf_occurrence_count": 190,
+  "occurrence_count": 196,
+  "definitions": [
+    {
+      "definition_id": "0:1:1:1",
+      "name": "ASM_HEMY_Mount_on_Base",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 190,
+      "shells": 191,
+      "faces": 10764,
+      "edges": 25593,
+      "vertices": 15665,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:2",
+      "name": "Hex socket head cap screw M3x0.50 x 6",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 23,
+      "edges": 49,
+      "vertices": 29,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:3",
+      "name": "M3x15mm",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 12,
+      "edges": 24,
+      "vertices": 16,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:4",
+      "name": "Socket button head screw M5x0.8 x 10",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 20,
+      "edges": 43,
+      "vertices": 26,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:5",
+      "name": "Socket button head screw M4x0.7 x 16",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 20,
+      "edges": 43,
+      "vertices": 26,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:6",
+      "name": "Hex socket head cap screw M4x0.70 x 10",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 23,
+      "edges": 49,
+      "vertices": 29,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:7",
+      "name": "Spacer pivot motor",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 9,
+      "edges": 21,
+      "vertices": 14,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:8",
+      "name": "Hex socket head cap screw M6x1.00 x 10",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 23,
+      "edges": 49,
+      "vertices": 29,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:9",
+      "name": "Socket button head screw M5x0.8 x 8",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 20,
+      "edges": 43,
+      "vertices": 26,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:10",
+      "name": "Hex socket head cap screw M3x0.50 x 20",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 23,
+      "edges": 49,
+      "vertices": 29,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:11",
+      "name": "Vixen Neewer",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 140,
+      "edges": 340,
+      "vertices": 206,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:12",
+      "name": "Polemaster",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 24,
+      "edges": 49,
+      "vertices": 32,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:13",
+      "name": "Main plate",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 44,
+      "edges": 132,
+      "vertices": 92,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:14",
+      "name": "Bearing housing",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 25,
+      "edges": 65,
+      "vertices": 43,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:15",
+      "name": "17HM19-1684D",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 252,
+      "edges": 629,
+      "vertices": 394,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:16",
+      "name": "L plate",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 14,
+      "edges": 36,
+      "vertices": 24,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:17",
+      "name": "Socket button head screw M5x0.8 x 16",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 20,
+      "edges": 43,
+      "vertices": 26,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:18",
+      "name": "Pulley spacer",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 6,
+      "edges": 9,
+      "vertices": 6,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:19",
+      "name": "17HM19-1684D-B025",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 7,
+      "edges": 15,
+      "vertices": 10,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:20",
+      "name": "CW carrier",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 13,
+      "edges": 43,
+      "vertices": 30,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:21",
+      "name": "Socket button head screw M6x1 x 16",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 20,
+      "edges": 43,
+      "vertices": 26,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:22",
+      "name": "17HM19-1684D-B025",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 6,
+      "edges": 12,
+      "vertices": 8,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:23",
+      "name": "B plate",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 13,
+      "edges": 39,
+      "vertices": 28,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:24",
+      "name": "Rex20x20_100mm",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 94,
+      "edges": 276,
+      "vertices": 184,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:25",
+      "name": "M-MRJR-538X-X1-REVT1",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 699,
+      "edges": 1886,
+      "vertices": 1223,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:26",
+      "name": "18307-RS",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 12,
+      "edges": 18,
+      "vertices": 12,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:27",
+      "name": "Hex socket head cap screw M4x0.70 x 16",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 23,
+      "edges": 49,
+      "vertices": 29,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:28",
+      "name": "Harmonic Vixen plug",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 38,
+      "edges": 100,
+      "vertices": 68,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:29",
+      "name": "2024_07_02_08_27_58_0073",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 64,
+      "edges": 186,
+      "vertices": 124,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:30",
+      "name": "Socket button head screw M5x0.8 x 25",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 20,
+      "edges": 43,
+      "vertices": 26,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:31",
+      "name": "Motor support",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 53,
+      "edges": 153,
+      "vertices": 102,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:32",
+      "name": "Harmonic skirt",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 23,
+      "edges": 65,
+      "vertices": 44,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:33",
+      "name": "Hex socket head cap screw M3x0.50 x 10",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 23,
+      "edges": 49,
+      "vertices": 29,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:34",
+      "name": "R plate",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 24,
+      "edges": 68,
+      "vertices": 46,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:35",
+      "name": "180_80T_16T <1>",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 3,
+      "shells": 3,
+      "faces": 28,
+      "edges": 51,
+      "vertices": 34,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:36",
+      "name": "Belt 180mm",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 10,
+      "edges": 24,
+      "vertices": 16,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:37",
+      "name": "GT2-16T-5B",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 8,
+      "edges": 12,
+      "vertices": 8,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:38",
+      "name": "GT2-80T-8B",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 10,
+      "edges": 15,
+      "vertices": 10,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:39",
+      "name": "Axe 35x8mm",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 5,
+      "edges": 7,
+      "vertices": 4,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:40",
+      "name": "Polar viewfinder",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 72,
+      "edges": 190,
+      "vertices": 126,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:41",
+      "name": "150_60T_16T <1>",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 3,
+      "shells": 3,
+      "faces": 28,
+      "edges": 51,
+      "vertices": 34,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:42",
+      "name": "Belt 150mm",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 10,
+      "edges": 24,
+      "vertices": 16,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:43",
+      "name": "GT2-60T-8B",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 10,
+      "edges": 15,
+      "vertices": 10,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:44",
+      "name": "ZXS-17-100 <2>",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 7,
+      "shells": 7,
+      "faces": 388,
+      "edges": 863,
+      "vertices": 569,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:45",
+      "name": "1715063_1715063_1",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 12,
+      "edges": 28,
+      "vertices": 18,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:46",
+      "name": "CSF-17-2A-R OLDHAM COUPLING",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 14,
+      "edges": 21,
+      "vertices": 14,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:47",
+      "name": "CSF-17-2UH OUTPUT",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 127,
+      "edges": 264,
+      "vertices": 175,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:48",
+      "name": "CSF-17-2UH HOUSING",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 196,
+      "edges": 467,
+      "vertices": 309,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:49",
+      "name": "1715063_1715063",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 12,
+      "edges": 28,
+      "vertices": 18,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:50",
+      "name": "CSF-17-2A-R OLDHAM COUPLING",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 11,
+      "edges": 26,
+      "vertices": 17,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:51",
+      "name": "17 WG BEARING",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 16,
+      "edges": 29,
+      "vertices": 18,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:52",
+      "name": "T plate",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 25,
+      "edges": 77,
+      "vertices": 54,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:53",
+      "name": "17HM19-1684D-B025",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 2,
+      "faces": 363,
+      "edges": 951,
+      "vertices": 607,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:54",
+      "name": "ZXS-17-100 <1>",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 7,
+      "shells": 7,
+      "faces": 388,
+      "edges": 863,
+      "vertices": 569,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:55",
+      "name": "ASM_Base <1>",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 33,
+      "shells": 33,
+      "faces": 4743,
+      "edges": 10992,
+      "vertices": 6357,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:56",
+      "name": "Cone point hex socket set screw M3x0.5 x 3",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 12,
+      "edges": 25,
+      "vertices": 16,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:57",
+      "name": "Vis serrage M6x30",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 606,
+      "edges": 1407,
+      "vertices": 804,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:58",
+      "name": "Lateral R",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 20,
+      "edges": 58,
+      "vertices": 39,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:59",
+      "name": "Socket button head screw M4x0.7 x 12",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 20,
+      "edges": 43,
+      "vertices": 26,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:60",
+      "name": "Rotation Alt",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 57,
+      "edges": 155,
+      "vertices": 104,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:61",
+      "name": "Vis serrage M6x16",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 610,
+      "edges": 1413,
+      "vertices": 808,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:62",
+      "name": "Barell 60mm",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 18,
+      "edges": 31,
+      "vertices": 21,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:63",
+      "name": "Button M8",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 607,
+      "edges": 1411,
+      "vertices": 807,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:64",
+      "name": "Lateral L",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 20,
+      "edges": 57,
+      "vertices": 38,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:65",
+      "name": "Base tripod",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 26,
+      "edges": 72,
+      "vertices": 49,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:66",
+      "name": "Hex socket head cap screw M5x0.80 x 14",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 23,
+      "edges": 49,
+      "vertices": 29,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:67",
+      "name": "Base Az",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 39,
+      "edges": 102,
+      "vertices": 70,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:68",
+      "name": "Setting Alt",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 14,
+      "edges": 38,
+      "vertices": 26,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:69",
+      "name": "Plain washer large grade A M6",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 4,
+      "edges": 6,
+      "vertices": 4,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:70",
+      "name": "Blocage M6",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 7,
+      "edges": 13,
+      "vertices": 8,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:71",
+      "name": "BTR 4",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 22,
+      "edges": 45,
+      "vertices": 26,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:72",
+      "name": "Az Hold",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 12,
+      "edges": 24,
+      "vertices": 17,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:73",
+      "name": "Ecrou barillet",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 4,
+      "edges": 6,
+      "vertices": 4,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:74",
+      "name": "Magnet 3x3mm",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 3,
+      "edges": 3,
+      "vertices": 2,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:75",
+      "name": "Vis serrage M6x50",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 610,
+      "edges": 1413,
+      "vertices": 808,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:76",
+      "name": "Tige filetee M8x96",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 5,
+      "edges": 7,
+      "vertices": 4,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:77",
+      "name": "17HM19-1684D-B025",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 31,
+      "edges": 87,
+      "vertices": 58,
+      "valid": true
+    }
+  ],
+  "occurrences": [
+    {
+      "occurrence_id": "occ_1",
+      "parent_occurrence_id": null,
+      "label_id": "0:1:1:1",
+      "definition_id": "0:1:1:1",
+      "name": "ASM_HEMY_Mount_on_Base",
+      "is_reference": false,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_2",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:1",
+      "definition_id": "0:1:1:2",
+      "name": "Hex socket head cap screw M3x0.50 x 6",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.3218454784062221e-15,
+          -0.7071067811865426,
+          0.7071067811865526,
+          132.097240098241
+        ],
+        [
+          1.0,
+          -1.5725359628020967e-15,
+          2.968358401215438e-16,
+          -20.0000000000011
+        ],
+        [
+          9.020562075079389e-16,
+          0.7071067811865526,
+          0.7071067811865426,
+          208.97591975467898
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_3",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:2",
+      "definition_id": "0:1:1:3",
+      "name": "M3x15mm",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -3.143414596604895e-15,
+          -0.707106781186548,
+          -0.707106781186547,
+          99.74621202458971
+        ],
+        [
+          1.0,
+          -2.769387953916553e-15,
+          -1.67607160076364e-15,
+          -1.75126265847267
+        ],
+        [
+          -7.730914072965688e-16,
+          -0.707106781186547,
+          0.707106781186548,
+          190.059920523572
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_4",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:3",
+      "definition_id": "0:1:1:4",
+      "name": "Socket button head screw M5x0.8 x 10",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          3.26679575562797e-15,
+          0.707106781186548,
+          -0.707106781186547,
+          20.197591975471
+        ],
+        [
+          -1.0,
+          3.153898128098497e-15,
+          -1.46604873501344e-15,
+          -15.0000000000016
+        ],
+        [
+          1.19348975147204e-15,
+          0.707106781186547,
+          0.707106781186548,
+          156.826794642172
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_5",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:4",
+      "definition_id": "0:1:1:3",
+      "name": "M3x15mm",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.707106781186554,
+          -7.57810250165197e-15,
+          -0.707106781186541,
+          87.726289578785
+        ],
+        [
+          -9.353074078009271e-17,
+          -1.0,
+          1.06235245941097e-14,
+          30.743901834345397
+        ],
+        [
+          -0.707106781186541,
+          -7.445830059542098e-15,
+          -0.707106781186554,
+          110.511300474453
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_6",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:5",
+      "definition_id": "0:1:1:2",
+      "name": "Hex socket head cap screw M3x0.50 x 6",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.35355339059324004,
+          -0.6123724356958221,
+          0.7071067811865406,
+          76.46243781824761
+        ],
+        [
+          0.8660254037844699,
+          -0.4999999999999459,
+          1.609823385706479e-15,
+          -10.0000000000014
+        ],
+        [
+          0.35355339059323104,
+          0.6123724356958111,
+          0.7071067811865546,
+          99.8548420182079
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_7",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:6",
+      "definition_id": "0:1:1:5",
+      "name": "Socket button head screw M4x0.7 x 16",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          4.0158848468863074e-16,
+          0.7071067811865441,
+          0.7071067811865511,
+          53.0427019615855
+        ],
+        [
+          1.0,
+          3.9865628833770593e-17,
+          -6.077975103732891e-16,
+          -4.95263552391378e-13
+        ],
+        [
+          -4.579669976578768e-16,
+          0.7071067811865511,
+          -0.7071067811865441,
+          47.61415228791
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_8",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:7",
+      "definition_id": "0:1:1:2",
+      "name": "Hex socket head cap screw M3x0.50 x 6",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.35355339059324004,
+          -0.6123724356958221,
+          0.7071067811865406,
+          64.2149891043311
+        ],
+        [
+          0.8660254037844699,
+          -0.4999999999999459,
+          1.609823385706479e-15,
+          -20.0000000000005
+        ],
+        [
+          0.35355339059323104,
+          0.6123724356958111,
+          0.7071067811865546,
+          112.10229073212399
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_9",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:8",
+      "definition_id": "0:1:1:6",
+      "name": "Hex socket head cap screw M4x0.70 x 10",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          3.551453036014035e-15,
+          -0.7071067811865516,
+          0.7071067811865436,
+          116.89444430273
+        ],
+        [
+          -1.0,
+          -3.021536573903318e-15,
+          2.000976475758829e-15,
+          45.9999999999974
+        ],
+        [
+          7.216449660063569e-16,
+          -0.7071067811865436,
+          -0.7071067811865516,
+          201.55129855222
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_10",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:9",
+      "definition_id": "0:1:1:7",
+      "name": "Spacer pivot motor",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          3.1778911774841575e-15,
+          0.707106781186552,
+          -0.707106781186543,
+          114.066017177984
+        ],
+        [
+          -1.0,
+          3.0714069422809397e-15,
+          -1.42280986066295e-15,
+          35.4999999999974
+        ],
+        [
+          1.1657341758564126e-15,
+          0.707106781186543,
+          0.707106781186552,
+          204.379725676966
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_11",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:10",
+      "definition_id": "0:1:1:8",
+      "name": "Hex socket head cap screw M6x1.00 x 10",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -4.9558671208646e-15,
+          -0.707106781186549,
+          -0.707106781186546,
+          1.28248557873114
+        ],
+        [
+          1.0,
+          -6.285563085686127e-15,
+          -7.2309140995948e-16,
+          -19.0000000000019
+        ],
+        [
+          -3.9332614420644e-15,
+          -0.707106781186546,
+          0.707106781186549,
+          212.511453660612
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_12",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:11",
+      "definition_id": "0:1:1:9",
+      "name": "Socket button head screw M5x0.8 x 8",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.3218454784062221e-15,
+          -0.7071067811865426,
+          0.7071067811865526,
+          185.307025382527
+        ],
+        [
+          1.0,
+          -1.5725359628020967e-15,
+          2.968358401215438e-16,
+          29.999999999998398
+        ],
+        [
+          9.020562075079389e-16,
+          0.7071067811865526,
+          0.7071067811865426,
+          155.412581079798
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_13",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:12",
+      "definition_id": "0:1:1:2",
+      "name": "Hex socket head cap screw M3x0.50 x 6",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.353553390593273,
+          -0.6123724356957956,
+          0.707106781186547,
+          51.9675403904172
+        ],
+        [
+          -0.866025403784441,
+          -0.49999999999999606,
+          2.80331313717852e-15,
+          -10.0000000000017
+        ],
+        [
+          0.35355339059326907,
+          -0.6123724356957967,
+          -0.707106781186548,
+          164.201559106182
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_14",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:13",
+      "definition_id": "0:1:1:9",
+      "name": "Socket button head screw M5x0.8 x 8",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          3.0755424924015247e-15,
+          -0.707106781186548,
+          0.707106781186547,
+          114.596347263873
+        ],
+        [
+          -1.0,
+          -2.989222415146707e-15,
+          1.36025148926228e-15,
+          -30.0000000000023
+        ],
+        [
+          1.151856388048605e-15,
+          -0.707106781186547,
+          -0.707106781186548,
+          62.4280393537684
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_15",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:14",
+      "definition_id": "0:1:1:9",
+      "name": "Socket button head screw M5x0.8 x 8",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          3.0755424924015247e-15,
+          -0.707106781186548,
+          0.707106781186547,
+          185.307025382529
+        ],
+        [
+          -1.0,
+          -2.989222415146707e-15,
+          1.36025148926228e-15,
+          -30.0000000000023
+        ],
+        [
+          1.151856388048605e-15,
+          -0.707106781186547,
+          -0.707106781186548,
+          133.138717472423
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_16",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:15",
+      "definition_id": "0:1:1:2",
+      "name": "Hex socket head cap screw M3x0.50 x 6",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.35355339059324004,
+          -0.6123724356958221,
+          0.7071067811865406,
+          51.9675403904164
+        ],
+        [
+          0.8660254037844699,
+          -0.4999999999999459,
+          1.609823385706479e-15,
+          10.0000000000006
+        ],
+        [
+          0.35355339059323104,
+          0.6123724356958111,
+          0.7071067811865546,
+          124.349739446039
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_17",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:16",
+      "definition_id": "0:1:1:8",
+      "name": "Hex socket head cap screw M6x1.00 x 10",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -5.051762706609329e-15,
+          -0.7071067811865486,
+          -0.7071067811865466,
+          1.28248557873096
+        ],
+        [
+          1.0,
+          -6.1824844709758535e-15,
+          -9.617868626016674e-16,
+          18.999999999996998
+        ],
+        [
+          -3.69159068140577e-15,
+          -0.7071067811865466,
+          0.7071067811865486,
+          212.511453660612
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_18",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:17",
+      "definition_id": "0:1:1:10",
+      "name": "Hex socket head cap screw M3x0.50 x 20",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -3.574112861418988e-15,
+          -0.7071067811865416,
+          0.7071067811865536,
+          184.52364696943198
+        ],
+        [
+          1.0,
+          -5.490828956801053e-15,
+          -4.362700747301587e-16,
+          14.1421356237295
+        ],
+        [
+          4.191091917959969e-15,
+          0.7071067811865536,
+          0.7071067811865416,
+          177.76271631908298
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_19",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:18",
+      "definition_id": "0:1:1:11",
+      "name": "Vixen Neewer",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -4.9496329583727994e-15,
+          -0.707106781186547,
+          -0.707106781186548,
+          23.556349186107
+        ],
+        [
+          1.0,
+          -6.202650244178978e-15,
+          -7.97187814320704e-16,
+          -2.3296316908618e-12
+        ],
+        [
+          -3.822239139601901e-15,
+          -0.707106781186548,
+          0.707106781186547,
+          217.107647738324
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_20",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:19",
+      "definition_id": "0:1:1:4",
+      "name": "Socket button head screw M5x0.8 x 10",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -3.850042314316545e-15,
+          0.7071067811865546,
+          -0.7071067811865406,
+          90.9082700941245
+        ],
+        [
+          1.0,
+          1.299494737626249e-15,
+          -4.145287318990537e-15,
+          39.999999999997506
+        ],
+        [
+          -2.0122792321330954e-15,
+          -0.7071067811865406,
+          -0.7071067811865546,
+          61.0138257913955
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_21",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:20",
+      "definition_id": "0:1:1:12",
+      "name": "Polemaster",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -4.564097865115491e-15,
+          -0.7071067811865416,
+          0.7071067811865536,
+          161.79572490807502
+        ],
+        [
+          1.0,
+          -5.337116291778514e-15,
+          1.1174928090659392e-15,
+          -1.52697493262129e-12
+        ],
+        [
+          2.9837243786800964e-15,
+          0.7071067811865536,
+          0.7071067811865416,
+          175.034794257725
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_22",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:21",
+      "definition_id": "0:1:1:13",
+      "name": "Main plate",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          3.273464647194528e-15,
+          0.707106781186546,
+          -0.707106781186549,
+          61.033008588993596
+        ],
+        [
+          -1.0,
+          3.1557395625853535e-15,
+          -1.47363853742601e-15,
+          -1.89646400900596e-12
+        ],
+        [
+          1.189425041531022e-15,
+          0.707106781186549,
+          0.707106781186546,
+          179.630988335437
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_23",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:22",
+      "definition_id": "0:1:1:4",
+      "name": "Socket button head screw M5x0.8 x 10",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -8.542678957989767e-15,
+          -0.7071067811865496,
+          -0.7071067811865456,
+          19.6672618895809
+        ],
+        [
+          1.0,
+          -1.125546536951735e-14,
+          -8.257070718710104e-16,
+          -11.691342951091901
+        ],
+        [
+          -7.374952818402363e-15,
+          -0.7071067811865456,
+          0.7071067811865496,
+          211.450793488832
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_24",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:23",
+      "definition_id": "0:1:1:2",
+      "name": "Hex socket head cap screw M3x0.50 x 6",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.353553390593273,
+          -0.6123724356957956,
+          0.707106781186547,
+          51.967540390417305
+        ],
+        [
+          -0.866025403784441,
+          -0.49999999999999606,
+          2.80331313717852e-15,
+          9.99999999999787
+        ],
+        [
+          0.35355339059326907,
+          -0.6123724356957967,
+          -0.707106781186548,
+          164.201559106183
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_25",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:24",
+      "definition_id": "0:1:1:14",
+      "name": "Bearing housing",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.35355339059324004,
+          -0.6123724356958152,
+          0.7071067811865466,
+          61.033008588992594
+        ],
+        [
+          0.86602540378447,
+          -0.49999999999994593,
+          6.5780714209040454e-15,
+          -3.94166596442443e-13
+        ],
+        [
+          0.353553390593231,
+          0.6123724356958182,
+          0.7071067811865486,
+          108.920310216784
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_26",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:25",
+      "definition_id": "0:1:1:6",
+      "name": "Hex socket head cap screw M4x0.70 x 10",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          3.551453036014035e-15,
+          -0.7071067811865516,
+          0.7071067811865436,
+          116.89444430273
+        ],
+        [
+          -1.0,
+          -3.021536573903318e-15,
+          2.000976475758829e-15,
+          24.9999999999974
+        ],
+        [
+          7.216449660063569e-16,
+          -0.7071067811865436,
+          -0.7071067811865516,
+          201.55129855222
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_27",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:26",
+      "definition_id": "0:1:1:14",
+      "name": "Bearing housing",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.35355339059327373,
+          -0.612372435695794,
+          0.707106781186548,
+          61.033008588993496
+        ],
+        [
+          -0.8660254037844406,
+          -0.49999999999999667,
+          4.16333634234434e-15,
+          -1.8920232253859602e-12
+        ],
+        [
+          0.3535533905932691,
+          -0.6123724356957978,
+          -0.707106781186547,
+          179.630988335437
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_28",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:27",
+      "definition_id": "0:1:1:15",
+      "name": "17HM19-1684D",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.02798637923017689,
+          0.7065527316326699,
+          0.7071067811865456,
+          96.605135347533
+        ],
+        [
+          0.9992164556066766,
+          -0.03957871706903392,
+          1.1726730697603192e-15,
+          25.1831286613973
+        ],
+        [
+          0.02798637923017839,
+          0.7065527316326659,
+          -0.7071067811865496,
+          178.433562472276
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_29",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:28",
+      "definition_id": "0:1:1:9",
+      "name": "Socket button head screw M5x0.8 x 8",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.3218454784062221e-15,
+          -0.7071067811865426,
+          0.7071067811865526,
+          114.596347263874
+        ],
+        [
+          1.0,
+          -1.5725359628020967e-15,
+          2.968358401215438e-16,
+          29.999999999997602
+        ],
+        [
+          9.020562075079389e-16,
+          0.7071067811865526,
+          0.7071067811865426,
+          226.123259198452
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_30",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:29",
+      "definition_id": "0:1:1:5",
+      "name": "Socket button head screw M4x0.7 x 16",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.7071067811865516,
+          -0.7071067811865436,
+          3.23831569603532e-16,
+          26.384776310852303
+        ],
+        [
+          -6.245004513516508e-16,
+          1.6653345369377328e-16,
+          -1.0,
+          -37.699999999999996
+        ],
+        [
+          0.7071067811865436,
+          -0.7071067811865516,
+          -5.59345438406093e-16,
+          74.27207793864291
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_31",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:30",
+      "definition_id": "0:1:1:16",
+      "name": "L plate",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.7071067811865466,
+          0.7071067811865486,
+          -1.32699454894971e-15,
+          102.045201897813
+        ],
+        [
+          -1.3962938418178214e-15,
+          4.80359846502028e-16,
+          1.0,
+          49.9999999999971
+        ],
+        [
+          0.7071067811865486,
+          0.7071067811865466,
+          6.47663139207087e-16,
+          144.27564927611
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_32",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:31",
+      "definition_id": "0:1:1:17",
+      "name": "Socket button head screw M5x0.8 x 16",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.707106781186547,
+          4.9272158463560436e-17,
+          -0.707106781186548,
+          29.8788334197364
+        ],
+        [
+          3.8765713766560695e-16,
+          1.0,
+          -3.17975782919043e-16,
+          -6.75000000000044
+        ],
+        [
+          0.707106781186548,
+          -4.989578231738746e-16,
+          -0.707106781186547,
+          61.2320792837399
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_33",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:32",
+      "definition_id": "0:1:1:4",
+      "name": "Socket button head screw M5x0.8 x 10",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -3.850042314316545e-15,
+          0.7071067811865546,
+          -0.7071067811865406,
+          20.197591975471298
+        ],
+        [
+          1.0,
+          1.299494737626249e-15,
+          -4.145287318990537e-15,
+          39.9999999999974
+        ],
+        [
+          -2.0122792321330954e-15,
+          -0.7071067811865406,
+          -0.7071067811865546,
+          131.724503910049
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_34",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:33",
+      "definition_id": "0:1:1:5",
+      "name": "Socket button head screw M4x0.7 x 16",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          9.93457770702666e-15,
+          -0.7071067811865466,
+          -0.7071067811865486,
+          -0.273149339879893
+        ],
+        [
+          -1.0,
+          -1.2113303661668983e-15,
+          -1.2838284163559591e-14,
+          -2.40644514523285e-12
+        ],
+        [
+          8.221497874679039e-15,
+          0.7071067811865486,
+          -0.7071067811865466,
+          187.62129496284498
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_35",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:34",
+      "definition_id": "0:1:1:18",
+      "name": "Pulley spacer",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.6372512105476941,
+          -0.3064488450875748,
+          0.7071067811865406,
+          61.0330085889929
+        ],
+        [
+          0.4333841128964161,
+          -0.9012093045952124,
+          4.718447854656917e-16,
+          -3.94287427031894e-13
+        ],
+        [
+          0.6372512105476812,
+          0.30644884508756937,
+          0.7071067811865546,
+          108.920310216784
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_36",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:35",
+      "definition_id": "0:1:1:3",
+      "name": "M3x15mm",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.4106514066388389e-14,
+          -0.7071067811865486,
+          -0.7071067811865466,
+          62.623998846663504
+        ],
+        [
+          1.0,
+          2.0445365839094058e-14,
+          -4.957423286007897e-16,
+          -30.743901834348797
+        ],
+        [
+          1.4807599590938003e-14,
+          -0.7071067811865466,
+          0.7071067811865486,
+          152.93770734564498
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_37",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:36",
+      "definition_id": "0:1:1:19",
+      "name": "17HM19-1684D-B025",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.7022893279343965,
+          0.082399635129437,
+          0.70710678118654,
+          98.0961157713932
+        ],
+        [
+          -0.11653068153464291,
+          -0.9931870922746991,
+          1.66533453693773e-16,
+          -25.9082981244583
+        ],
+        [
+          0.7022893279343816,
+          -0.08239963512943502,
+          0.707106781186555,
+          108.626755656084
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_38",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:37",
+      "definition_id": "0:1:1:4",
+      "name": "Socket button head screw M5x0.8 x 10",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          3.26679575562797e-15,
+          0.707106781186548,
+          -0.707106781186547,
+          20.197591975471102
+        ],
+        [
+          -1.0,
+          3.153898128098497e-15,
+          -1.46604873501344e-15,
+          -40.000000000001094
+        ],
+        [
+          1.19348975147204e-15,
+          0.707106781186547,
+          0.707106781186548,
+          156.826794642172
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_39",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:38",
+      "definition_id": "0:1:1:4",
+      "name": "Socket button head screw M5x0.8 x 10",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -3.850042314316545e-15,
+          0.7071067811865546,
+          -0.7071067811865406,
+          20.1975919754716
+        ],
+        [
+          1.0,
+          1.299494737626249e-15,
+          -4.145287318990537e-15,
+          -39.9999999999995
+        ],
+        [
+          -2.0122792321330954e-15,
+          -0.7071067811865406,
+          -0.7071067811865546,
+          131.724503910049
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_40",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:39",
+      "definition_id": "0:1:1:20",
+      "name": "CW carrier",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -4.304919335782844e-15,
+          0.707106781186548,
+          0.707106781186547,
+          114.066017177983
+        ],
+        [
+          1.0,
+          4.309924699606932e-15,
+          1.77815060997934e-15,
+          -2.26594841087687e-12
+        ],
+        [
+          -1.7902346272080653e-15,
+          0.707106781186547,
+          -0.707106781186548,
+          91.2426406871202
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_41",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:40",
+      "definition_id": "0:1:1:2",
+      "name": "Hex socket head cap screw M3x0.50 x 6",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.353553390593273,
+          -0.6123724356957956,
+          0.707106781186547,
+          64.2149891043329
+        ],
+        [
+          -0.866025403784441,
+          -0.49999999999999606,
+          2.80331313717852e-15,
+          -20.0000000000015
+        ],
+        [
+          0.35355339059326907,
+          -0.6123724356957967,
+          -0.707106781186548,
+          176.44900782009802
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_42",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:41",
+      "definition_id": "0:1:1:17",
+      "name": "Socket button head screw M5x0.8 x 16",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.707106781186547,
+          4.9272158463560436e-17,
+          -0.707106781186548,
+          13.3447776559493
+        ],
+        [
+          3.8765713766560695e-16,
+          1.0,
+          -3.17975782919043e-16,
+          -6.75000000000044
+        ],
+        [
+          0.707106781186548,
+          -4.989578231738746e-16,
+          -0.707106781186547,
+          77.766135047527
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_43",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:42",
+      "definition_id": "0:1:1:8",
+      "name": "Hex socket head cap screw M6x1.00 x 10",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -4.9496329583727994e-15,
+          -0.7071067811865486,
+          -0.7071067811865466,
+          28.1525432638194
+        ],
+        [
+          1.0,
+          -6.202650244178979e-15,
+          -7.971878143206915e-16,
+          18.9999999999972
+        ],
+        [
+          -3.8222391396019e-15,
+          -0.7071067811865466,
+          0.7071067811865486,
+          239.38151134569998
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_44",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:43",
+      "definition_id": "0:1:1:2",
+      "name": "Hex socket head cap screw M3x0.50 x 6",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.353553390593273,
+          -0.6123724356957956,
+          0.707106781186547,
+          76.4624378182486
+        ],
+        [
+          -0.866025403784441,
+          -0.49999999999999606,
+          2.80331313717852e-15,
+          -10.0000000000016
+        ],
+        [
+          0.35355339059326907,
+          -0.6123724356957967,
+          -0.707106781186548,
+          188.696456534013
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_45",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:44",
+      "definition_id": "0:1:1:5",
+      "name": "Socket button head screw M4x0.7 x 16",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.707106781186549,
+          0.707106781186546,
+          -9.06951298583412e-15,
+          26.3847763108526
+        ],
+        [
+          1.2109946029450587e-14,
+          7.162822392349065e-16,
+          1.0,
+          37.699999999998106
+        ],
+        [
+          0.707106781186546,
+          -0.707106781186549,
+          -8.05653692862111e-15,
+          214.279220613577
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_46",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:45",
+      "definition_id": "0:1:1:3",
+      "name": "M3x15mm",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -7.656607124586156e-15,
+          -0.7071067811865536,
+          -0.7071067811865416,
+          70.0477272147549
+        ],
+        [
+          -1.0,
+          2.0455304324260132e-16,
+          1.0623524594109693e-14,
+          -38.9703532230233
+        ],
+        [
+          -7.367325436607906e-15,
+          0.7071067811865416,
+          -0.7071067811865536,
+          128.189862838484
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_47",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:46",
+      "definition_id": "0:1:1:21",
+      "name": "Socket button head screw M6x1 x 16",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.707106781186546,
+          -0.707106781186549,
+          2.71351683455097e-15,
+          103.459415460185
+        ],
+        [
+          1.0318589770560684e-16,
+          -3.94067820685529e-15,
+          -1.0,
+          -56.2999999999987
+        ],
+        [
+          0.707106781186549,
+          -0.707106781186546,
+          2.85944373053187e-15,
+          214.986327394764
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_48",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:47",
+      "definition_id": "0:1:1:4",
+      "name": "Socket button head screw M5x0.8 x 10",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -8.542678957989767e-15,
+          -0.7071067811865496,
+          -0.7071067811865456,
+          29.2132034355993
+        ],
+        [
+          1.0,
+          -1.125546536951735e-14,
+          -8.257070718710104e-16,
+          -11.6913429510918
+        ],
+        [
+          -7.374952818402363e-15,
+          -0.7071067811865456,
+          0.7071067811865496,
+          220.996735034851
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_49",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:48",
+      "definition_id": "0:1:1:22",
+      "name": "17HM19-1684D-B025",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.7022893279343965,
+          0.082399635129437,
+          0.70710678118654,
+          98.0961157713932
+        ],
+        [
+          -0.11653068153464291,
+          -0.9931870922746991,
+          1.66533453693773e-16,
+          -25.9082981244583
+        ],
+        [
+          0.7022893279343816,
+          -0.08239963512943502,
+          0.707106781186555,
+          108.626755656084
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_50",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:49",
+      "definition_id": "0:1:1:3",
+      "name": "M3x15mm",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.7071067811865536,
+          -7.578102501651971e-15,
+          -0.7071067811865416,
+          62.6239988466633
+        ],
+        [
+          -9.35307407800928e-17,
+          -1.0,
+          1.0623524594109693e-14,
+          -30.7439018343474
+        ],
+        [
+          -0.7071067811865416,
+          -7.44583005954209e-15,
+          -0.7071067811865536,
+          135.61359120657502
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_51",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:50",
+      "definition_id": "0:1:1:23",
+      "name": "B plate",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          3.09391971922516e-15,
+          0.707106781186548,
+          -0.707106781186547,
+          147.653589284345
+        ],
+        [
+          -1.0,
+          2.9924039989863283e-15,
+          -1.38305922883545e-15,
+          -2.24010596042592e-12
+        ],
+        [
+          1.1379786002407898e-15,
+          0.707106781186547,
+          0.707106781186548,
+          99.3743686707655
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_52",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:51",
+      "definition_id": "0:1:1:24",
+      "name": "Rex20x20_100mm",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.707106781186552,
+          -0.707106781186543,
+          6.7536266092756e-15,
+          103.459415460185
+        ],
+        [
+          3.006117227524347e-15,
+          -6.544953118517048e-15,
+          -1.0,
+          49.9999999999973
+        ],
+        [
+          0.707106781186543,
+          0.707106781186552,
+          -2.50233485602732e-15,
+          214.986327394764
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_53",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:52",
+      "definition_id": "0:1:1:2",
+      "name": "Hex socket head cap screw M3x0.50 x 6",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.353553390593273,
+          -0.6123724356957956,
+          0.707106781186547,
+          64.2149891043331
+        ],
+        [
+          -0.866025403784441,
+          -0.49999999999999606,
+          2.80331313717852e-15,
+          19.9999999999977
+        ],
+        [
+          0.35355339059326907,
+          -0.6123724356957967,
+          -0.707106781186548,
+          176.44900782009802
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_54",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:53",
+      "definition_id": "0:1:1:25",
+      "name": "M-MRJR-538X-X1-REVT1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.8882415364382187e-15,
+          0.7071067811865426,
+          0.7071067811865526,
+          129.092036278198
+        ],
+        [
+          -1.0,
+          8.741689091866343e-16,
+          1.7962078806804987e-15,
+          -32.0000000000007
+        ],
+        [
+          6.519800092615682e-16,
+          -0.7071067811865526,
+          0.7071067811865426,
+          212.334676965315
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_55",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:54",
+      "definition_id": "0:1:1:26",
+      "name": "18307-RS",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.013897449023274593,
+          -0.7069701980357141,
+          0.7071067811865396,
+          58.2045814642468
+        ],
+        [
+          0.9998068422556885,
+          0.019653960891103738,
+          3.070460552478948e-16,
+          -3.95677151828653e-13
+        ],
+        [
+          -0.013897449023274713,
+          0.7069701980356982,
+          0.7071067811865556,
+          106.091883092038
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_56",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:55",
+      "definition_id": "0:1:1:21",
+      "name": "Socket button head screw M6x1 x 16",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.707106781186546,
+          -0.707106781186549,
+          2.71351683455097e-15,
+          32.748737341532
+        ],
+        [
+          1.0318589770560684e-16,
+          -3.94067820685529e-15,
+          -1.0,
+          -56.2999999999987
+        ],
+        [
+          0.707106781186549,
+          -0.707106781186546,
+          2.85944373053187e-15,
+          144.27564927611
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_57",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:56",
+      "definition_id": "0:1:1:27",
+      "name": "Hex socket head cap screw M4x0.70 x 16",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -3.9862181071807285e-15,
+          -0.7071067811865546,
+          0.7071067811865406,
+          85.60065718093999
+        ],
+        [
+          1.0,
+          -1.3859724863271962e-15,
+          4.251391223425027e-15,
+          17.749999999998398
+        ],
+        [
+          -2.0261570199409083e-15,
+          0.7071067811865406,
+          0.7071067811865546,
+          90.0095158743293
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_58",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:57",
+      "definition_id": "0:1:1:2",
+      "name": "Hex socket head cap screw M3x0.50 x 6",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.3218454784062221e-15,
+          -0.7071067811865426,
+          0.7071067811865526,
+          146.946482503158
+        ],
+        [
+          1.0,
+          -1.5725359628020967e-15,
+          2.968358401215438e-16,
+          -20.000000000001
+        ],
+        [
+          9.020562075079389e-16,
+          0.7071067811865526,
+          0.7071067811865426,
+          194.126677349761
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_59",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:58",
+      "definition_id": "0:1:1:9",
+      "name": "Socket button head screw M5x0.8 x 8",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.3218454784062221e-15,
+          -0.7071067811865426,
+          0.7071067811865526,
+          114.596347263874
+        ],
+        [
+          1.0,
+          -1.5725359628020967e-15,
+          2.968358401215438e-16,
+          -30.0000000000012
+        ],
+        [
+          9.020562075079389e-16,
+          0.7071067811865526,
+          0.7071067811865426,
+          226.123259198452
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_60",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:59",
+      "definition_id": "0:1:1:27",
+      "name": "Hex socket head cap screw M4x0.70 x 16",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          2.8028114359128012e-15,
+          -0.7071067811865486,
+          0.7071067811865466,
+          42.1222142465393
+        ],
+        [
+          -1.0,
+          -3.198708628201076e-15,
+          7.650653172412135e-16,
+          17.749999999997797
+        ],
+        [
+          1.7208456881689968e-15,
+          -0.7071067811865466,
+          -0.7071067811865486,
+          155.06333974349
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_61",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:60",
+      "definition_id": "0:1:1:26",
+      "name": "18307-RS",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.3979855273001234,
+          0.5844720010912797,
+          0.707106781186546,
+          58.2045814642475
+        ],
+        [
+          0.8265682307706304,
+          0.5628365303360383,
+          3.21964677141295e-15,
+          -1.89758539954724e-12
+        ],
+        [
+          -0.3979855273001179,
+          0.5844720010912798,
+          -0.707106781186549,
+          182.45941546018298
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_62",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:61",
+      "definition_id": "0:1:1:5",
+      "name": "Socket button head screw M4x0.7 x 16",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          9.534945572255452e-15,
+          0.7071067811865466,
+          0.7071067811865486,
+          53.0427019615859
+        ],
+        [
+          -1.0,
+          1.2212171439308439e-15,
+          1.2263232200842092e-14,
+          -1.49270487198277e-12
+        ],
+        [
+          7.807883724705892e-15,
+          -0.7071067811865486,
+          0.7071067811865466,
+          240.937146264311
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_63",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:62",
+      "definition_id": "0:1:1:28",
+      "name": "Harmonic Vixen plug",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -8.54267895798975e-15,
+          0.7071067811865496,
+          0.7071067811865456,
+          23.5563491861068
+        ],
+        [
+          1.0,
+          1.1255465369517327e-14,
+          8.257070718710084e-16,
+          -1.95146197309887e-12
+        ],
+        [
+          -7.374952818402349e-15,
+          0.7071067811865456,
+          -0.7071067811865496,
+          217.107647738324
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_64",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:63",
+      "definition_id": "0:1:1:24",
+      "name": "Rex20x20_100mm",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.707106781186552,
+          0.707106781186543,
+          3.14241395430288e-15,
+          103.459415460186
+        ],
+        [
+          -3.1448951056024992e-15,
+          1.2991493271630889e-15,
+          -1.0,
+          49.9999999999973
+        ],
+        [
+          -0.707106781186543,
+          -0.707106781186552,
+          1.30513935628093e-15,
+          73.5649711574564
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_65",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:64",
+      "definition_id": "0:1:1:29",
+      "name": "2024_07_02_08_27_58_0073",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -3.193557898876568e-15,
+          0.7071067811865456,
+          -0.7071067811865496,
+          174.17009357883902
+        ],
+        [
+          1.0,
+          1.6105233072004068e-15,
+          -2.905849585614558e-15,
+          -50.000000000000696
+        ],
+        [
+          -9.159339953157707e-16,
+          -0.7071067811865496,
+          -0.7071067811865456,
+          144.275649276109
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_66",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:65",
+      "definition_id": "0:1:1:30",
+      "name": "Socket button head screw M5x0.8 x 25",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -3.2239155597061715e-15,
+          -0.7071067811865466,
+          0.7071067811865486,
+          126.61716254404502
+        ],
+        [
+          1.0,
+          -1.769372505168826e-15,
+          2.789932603313288e-15,
+          -15.0000000000023
+        ],
+        [
+          -7.216449660063532e-16,
+          0.7071067811865486,
+          0.7071067811865466,
+          96.72271824131599
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_67",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:66",
+      "definition_id": "0:1:1:5",
+      "name": "Socket button head screw M4x0.7 x 16",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.7071067811865486,
+          -0.7071067811865466,
+          9.34427916610379e-15,
+          26.3847763108533
+        ],
+        [
+          1.2109946029450601e-14,
+          -1.104860297853718e-15,
+          -1.0,
+          -37.7000000000019
+        ],
+        [
+          0.7071067811865466,
+          0.7071067811865486,
+          7.78177074835146e-15,
+          214.279220613578
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_68",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:67",
+      "definition_id": "0:1:1:31",
+      "name": "Motor support",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.08239963512943818,
+          0.7022893279343964,
+          0.70710678118654,
+          93.853475084274
+        ],
+        [
+          -0.9931870922746988,
+          0.11653068153464481,
+          -3.46944695195361e-17,
+          -25.9082981244583
+        ],
+        [
+          -0.08239963512943649,
+          -0.7022893279343815,
+          0.707106781186555,
+          104.38411496896501
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_69",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:68",
+      "definition_id": "0:1:1:21",
+      "name": "Socket button head screw M6x1 x 16",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.707106781186546,
+          0.707106781186549,
+          -1.96484461029003e-15,
+          174.170093578842
+        ],
+        [
+          -1.5211939320881525e-15,
+          1.2575159637396871e-15,
+          1.0,
+          56.2999999999972
+        ],
+        [
+          0.707106781186549,
+          0.707106781186546,
+          1.86448479468696e-16,
+          144.27564927611
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_70",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:69",
+      "definition_id": "0:1:1:3",
+      "name": "M3x15mm",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -2.75613653238729e-15,
+          0.707106781186554,
+          -0.707106781186541,
+          99.7462120245894
+        ],
+        [
+          1.0,
+          1.34047200418709e-15,
+          -2.55729365966698e-15,
+          1.7512626584698
+        ],
+        [
+          -8.604228440844962e-16,
+          -0.707106781186541,
+          -0.707106781186554,
+          98.4913780286495
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_71",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:70",
+      "definition_id": "0:1:1:10",
+      "name": "Hex socket head cap screw M3x0.50 x 20",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -3.574112861418988e-15,
+          -0.7071067811865416,
+          0.7071067811865536,
+          178.183901007278
+        ],
+        [
+          1.0,
+          -5.490828956801053e-15,
+          -4.362700747301587e-16,
+          -19.3185165257829
+        ],
+        [
+          4.191091917959969e-15,
+          0.7071067811865536,
+          0.7071067811865416,
+          184.102462281238
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_72",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:71",
+      "definition_id": "0:1:1:27",
+      "name": "Hex socket head cap screw M4x0.70 x 16",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -3.9862181071807285e-15,
+          -0.7071067811865546,
+          0.7071067811865406,
+          42.1222142465396
+        ],
+        [
+          1.0,
+          -1.3859724863271962e-15,
+          4.251391223425027e-15,
+          17.749999999998202
+        ],
+        [
+          -2.0261570199409083e-15,
+          0.7071067811865406,
+          0.7071067811865546,
+          133.48795880872999
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_73",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:72",
+      "definition_id": "0:1:1:4",
+      "name": "Socket button head screw M5x0.8 x 10",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -8.542678957989767e-15,
+          -0.7071067811865496,
+          -0.7071067811865456,
+          29.213203435599098
+        ],
+        [
+          1.0,
+          -1.125546536951735e-14,
+          -8.257070718710104e-16,
+          11.691342951088
+        ],
+        [
+          -7.374952818402363e-15,
+          -0.7071067811865456,
+          0.7071067811865496,
+          220.99673503485002
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_74",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:73",
+      "definition_id": "0:1:1:9",
+      "name": "Socket button head screw M5x0.8 x 8",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          3.0755424924015247e-15,
+          -0.707106781186548,
+          0.707106781186547,
+          185.307025382528
+        ],
+        [
+          -1.0,
+          -2.989222415146707e-15,
+          1.36025148926228e-15,
+          29.9999999999979
+        ],
+        [
+          1.151856388048605e-15,
+          -0.707106781186547,
+          -0.707106781186548,
+          133.138717472423
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_75",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:74",
+      "definition_id": "0:1:1:24",
+      "name": "Rex20x20_100mm",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.7071067811865476,
+          0.7071067811865476,
+          1.37605993828361e-15,
+          32.7487373415322
+        ],
+        [
+          -6.40262122676363e-17,
+          1.8820164150913292e-15,
+          -1.0,
+          49.999999999997
+        ],
+        [
+          -0.7071067811865476,
+          -0.7071067811865476,
+          -1.28551320054734e-15,
+          144.27564927611
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_76",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:75",
+      "definition_id": "0:1:1:2",
+      "name": "Hex socket head cap screw M3x0.50 x 6",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.3218454784062221e-15,
+          -0.7071067811865426,
+          0.7071067811865526,
+          140.582521472479
+        ],
+        [
+          1.0,
+          -1.5725359628020967e-15,
+          2.968358401215438e-16,
+          -44.000000000000604
+        ],
+        [
+          9.020562075079389e-16,
+          0.7071067811865526,
+          0.7071067811865426,
+          200.49063838044
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_77",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:76",
+      "definition_id": "0:1:1:21",
+      "name": "Socket button head screw M6x1 x 16",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.707106781186546,
+          0.707106781186549,
+          -1.96484461029003e-15,
+          32.7487373415317
+        ],
+        [
+          -1.5211939320881525e-15,
+          1.2575159637396871e-15,
+          1.0,
+          56.299999999997105
+        ],
+        [
+          0.707106781186549,
+          0.707106781186546,
+          1.86448479468696e-16,
+          144.27564927611
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_78",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:77",
+      "definition_id": "0:1:1:4",
+      "name": "Socket button head screw M5x0.8 x 10",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          3.26679575562797e-15,
+          0.707106781186548,
+          -0.707106781186547,
+          90.90827009412469
+        ],
+        [
+          -1.0,
+          3.153898128098497e-15,
+          -1.46604873501344e-15,
+          39.9999999999972
+        ],
+        [
+          1.19348975147204e-15,
+          0.707106781186547,
+          0.707106781186548,
+          227.537472760826
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_79",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:78",
+      "definition_id": "0:1:1:7",
+      "name": "Spacer pivot motor",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -7.033503833047319e-18,
+          -0.707106781186542,
+          0.707106781186553,
+          110.530483272051
+        ],
+        [
+          1.0,
+          4.165584655122957e-15,
+          4.17553153163459e-15,
+          -35.500000000000696
+        ],
+        [
+          -5.898059818321138e-15,
+          0.707106781186553,
+          0.707106781186542,
+          80.636038969322
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_80",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:79",
+      "definition_id": "0:1:1:10",
+      "name": "Hex socket head cap screw M3x0.50 x 20",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -3.574112861418988e-15,
+          -0.7071067811865416,
+          0.7071067811865536,
+          160.863392931589
+        ],
+        [
+          1.0,
+          -5.490828956801053e-15,
+          -4.362700747301587e-16,
+          5.17638090204874
+        ],
+        [
+          4.191091917959969e-15,
+          0.7071067811865536,
+          0.7071067811865416,
+          201.42297035692698
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_81",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:80",
+      "definition_id": "0:1:1:30",
+      "name": "Socket button head screw M5x0.8 x 25",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -3.2239155597061715e-15,
+          -0.7071067811865466,
+          0.7071067811865486,
+          126.61716254404502
+        ],
+        [
+          1.0,
+          -1.769372505168826e-15,
+          2.789932603313288e-15,
+          14.999999999997799
+        ],
+        [
+          -7.216449660063532e-16,
+          0.7071067811865486,
+          0.7071067811865466,
+          96.7227182413159
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_82",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:81",
+      "definition_id": "0:1:1:3",
+      "name": "M3x15mm",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -7.617354813119066e-15,
+          -0.7071067811865536,
+          -0.7071067811865416,
+          62.6239988466631
+        ],
+        [
+          -1.0,
+          1.4904189201135032e-16,
+          1.0623524594109693e-14,
+          30.743901834345397
+        ],
+        [
+          -7.406577748074996e-15,
+          0.7071067811865416,
+          -0.7071067811865536,
+          135.61359120657502
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_83",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:82",
+      "definition_id": "0:1:1:27",
+      "name": "Hex socket head cap screw M4x0.70 x 16",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -3.9862181071807285e-15,
+          -0.7071067811865546,
+          0.7071067811865406,
+          63.8614357137397
+        ],
+        [
+          1.0,
+          -1.3859724863271962e-15,
+          4.251391223425027e-15,
+          35.499999999997605
+        ],
+        [
+          -2.0261570199409083e-15,
+          0.7071067811865406,
+          0.7071067811865546,
+          111.74873734153
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_84",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:83",
+      "definition_id": "0:1:1:27",
+      "name": "Hex socket head cap screw M4x0.70 x 16",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -3.9862181071807285e-15,
+          -0.7071067811865546,
+          0.7071067811865406,
+          85.6006571809401
+        ],
+        [
+          1.0,
+          -1.3859724863271962e-15,
+          4.251391223425027e-15,
+          -17.750000000000302
+        ],
+        [
+          -2.0261570199409083e-15,
+          0.7071067811865406,
+          0.7071067811865546,
+          90.0095158743294
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_85",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:84",
+      "definition_id": "0:1:1:32",
+      "name": "Harmonic skirt",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.707106781186549,
+          9.419564873401433e-15,
+          0.707106781186546,
+          23.5563491861068
+        ],
+        [
+          1.21099460294506e-14,
+          -1.0,
+          1.21133036616689e-15,
+          -1.9522946403673402e-12
+        ],
+        [
+          0.707106781186546,
+          7.706485041053814e-15,
+          -0.707106781186549,
+          217.107647738324
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_86",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:85",
+      "definition_id": "0:1:1:9",
+      "name": "Socket button head screw M5x0.8 x 8",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          3.0755424924015247e-15,
+          -0.707106781186548,
+          0.707106781186547,
+          128.738482887604
+        ],
+        [
+          -1.0,
+          -2.989222415146707e-15,
+          1.36025148926228e-15,
+          14.999999999997799
+        ],
+        [
+          1.151856388048605e-15,
+          -0.707106781186547,
+          -0.707106781186548,
+          76.57017497749929
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_87",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:86",
+      "definition_id": "0:1:1:3",
+      "name": "M3x15mm",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.707106781186548,
+          -6.701356807008745e-14,
+          -0.707106781186547,
+          70.0477272147549
+        ],
+        [
+          9.69417105643555e-14,
+          -1.0,
+          -2.1702137366253e-15,
+          38.9703532230211
+        ],
+        [
+          -0.707106781186547,
+          -7.008271376967125e-14,
+          0.707106781186548,
+          160.36143571373702
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_88",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:87",
+      "definition_id": "0:1:1:21",
+      "name": "Socket button head screw M6x1 x 16",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.707106781186546,
+          0.707106781186549,
+          -1.96484461029003e-15,
+          103.459415460187
+        ],
+        [
+          -1.5211939320881525e-15,
+          1.2575159637396871e-15,
+          1.0,
+          56.299999999997105
+        ],
+        [
+          0.707106781186549,
+          0.707106781186546,
+          1.86448479468696e-16,
+          214.986327394765
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_89",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:88",
+      "definition_id": "0:1:1:21",
+      "name": "Socket button head screw M6x1 x 16",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.707106781186546,
+          -0.707106781186549,
+          2.71351683455097e-15,
+          174.170093578838
+        ],
+        [
+          1.0318589770560684e-16,
+          -3.94067820685529e-15,
+          -1.0,
+          -56.299999999998604
+        ],
+        [
+          0.707106781186549,
+          -0.707106781186546,
+          2.85944373053187e-15,
+          144.275649276111
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_90",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:89",
+      "definition_id": "0:1:1:33",
+      "name": "Hex socket head cap screw M3x0.50 x 10",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.027986379230194487,
+          0.7065527316326682,
+          0.7071067811865466,
+          106.110173055269
+        ],
+        [
+          0.9992164556066757,
+          -0.0395787170690564,
+          -1.2871648191747893e-15,
+          -1.75126265847295
+        ],
+        [
+          0.02798637923019259,
+          0.7065527316326662,
+          -0.7071067811865486,
+          183.695959492892
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_91",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:90",
+      "definition_id": "0:1:1:9",
+      "name": "Socket button head screw M5x0.8 x 8",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          3.0755424924015247e-15,
+          -0.707106781186548,
+          0.707106781186547,
+          128.738482887604
+        ],
+        [
+          -1.0,
+          -2.989222415146707e-15,
+          1.36025148926228e-15,
+          -15.0000000000023
+        ],
+        [
+          1.151856388048605e-15,
+          -0.707106781186547,
+          -0.707106781186548,
+          76.57017497749929
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_92",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:91",
+      "definition_id": "0:1:1:9",
+      "name": "Socket button head screw M5x0.8 x 8",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          3.0755424924015247e-15,
+          -0.707106781186548,
+          0.707106781186547,
+          114.596347263873
+        ],
+        [
+          -1.0,
+          -2.989222415146707e-15,
+          1.36025148926228e-15,
+          29.9999999999979
+        ],
+        [
+          1.151856388048605e-15,
+          -0.707106781186547,
+          -0.707106781186548,
+          62.4280393537683
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_93",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:92",
+      "definition_id": "0:1:1:34",
+      "name": "R plate",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.707106781186546,
+          0.707106781186549,
+          -8.01668562766773e-16,
+          102.04520189781199
+        ],
+        [
+          -6.533707074908862e-16,
+          4.803598465020314e-16,
+          1.0,
+          -52.9999999999987
+        ],
+        [
+          0.707106781186549,
+          0.707106781186546,
+          1.22337153024144e-16,
+          144.27564927611
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_94",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:93",
+      "definition_id": "0:1:1:9",
+      "name": "Socket button head screw M5x0.8 x 8",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.3218454784062221e-15,
+          -0.7071067811865426,
+          0.7071067811865526,
+          185.307025382528
+        ],
+        [
+          1.0,
+          -1.5725359628020967e-15,
+          2.968358401215438e-16,
+          -30.000000000000302
+        ],
+        [
+          9.020562075079389e-16,
+          0.7071067811865526,
+          0.7071067811865426,
+          155.412581079798
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_95",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:94",
+      "definition_id": "0:1:1:35",
+      "name": "180_80T_16T <1>",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_96",
+      "parent_occurrence_id": "occ_95",
+      "label_id": "0:1:1:35:1",
+      "definition_id": "0:1:1:36",
+      "name": "Belt 180mm",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.5048197532851508,
+          -0.49513333223802475,
+          -0.70710678118654,
+          75.8822509939102
+        ],
+        [
+          -0.7002242736339921,
+          -0.7139229416496912,
+          -1.88737914186277e-15,
+          -6.15826833971767e-13
+        ],
+        [
+          -0.5048197532851383,
+          0.49513333223801614,
+          -0.707106781186555,
+          123.769552621702
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_97",
+      "parent_occurrence_id": "occ_95",
+      "label_id": "0:1:1:35:2",
+      "definition_id": "0:1:1:37",
+      "name": "GT2-16T-5B",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.13111835791147317,
+          0.6948438502416276,
+          -0.70710678118654,
+          95.2676886466473
+        ],
+        [
+          0.982657596743239,
+          -0.18542936003449334,
+          -3.33066907387547e-16,
+          -25.9082981244583
+        ],
+        [
+          -0.13111835791147083,
+          -0.6948438502416129,
+          -0.707106781186555,
+          105.798328531338
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_98",
+      "parent_occurrence_id": "occ_95",
+      "label_id": "0:1:1:35:3",
+      "definition_id": "0:1:1:38",
+      "name": "GT2-80T-8B",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.3064488450875748,
+          0.6372512105476935,
+          -0.707106781186541,
+          77.29646455628331
+        ],
+        [
+          0.9012093045952126,
+          -0.43338411289641576,
+          1.66533453693774e-16,
+          -3.8980461004066e-13
+        ],
+        [
+          -0.3064488450875689,
+          -0.6372512105476819,
+          -0.707106781186554,
+          125.18376618407501
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_99",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:95",
+      "definition_id": "0:1:1:13",
+      "name": "Main plate",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -3.842832369869545e-15,
+          0.7071067811865466,
+          -0.7071067811865486,
+          61.0330085889937
+        ],
+        [
+          1.0,
+          1.294396537015701e-15,
+          -4.1401891183801476e-15,
+          -1.03233128729709e-12
+        ],
+        [
+          -2.0122792321331645e-15,
+          -0.7071067811865486,
+          -0.7071067811865466,
+          108.920310216783
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_100",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:96",
+      "definition_id": "0:1:1:4",
+      "name": "Socket button head screw M5x0.8 x 10",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          3.26679575562797e-15,
+          0.707106781186548,
+          -0.707106781186547,
+          20.1975919754708
+        ],
+        [
+          -1.0,
+          3.153898128098497e-15,
+          -1.46604873501344e-15,
+          39.9999999999972
+        ],
+        [
+          1.19348975147204e-15,
+          0.707106781186547,
+          0.707106781186548,
+          156.826794642172
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_101",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:97",
+      "definition_id": "0:1:1:2",
+      "name": "Hex socket head cap screw M3x0.50 x 6",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.3218454784062221e-15,
+          -0.7071067811865426,
+          0.7071067811865526,
+          125.73327906756198
+        ],
+        [
+          1.0,
+          -1.5725359628020967e-15,
+          2.968358401215438e-16,
+          -44.000000000000696
+        ],
+        [
+          9.020562075079389e-16,
+          0.7071067811865526,
+          0.7071067811865426,
+          215.33988078535802
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_102",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:98",
+      "definition_id": "0:1:1:33",
+      "name": "Hex socket head cap screw M3x0.50 x 10",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.49999999999993505,
+          -0.5000000000000657,
+          0.707106781186547,
+          76.41168824543381
+        ],
+        [
+          -0.7071067811866393,
+          -0.7071067811864559,
+          -9.99200722162641e-16,
+          38.970353223021
+        ],
+        [
+          0.49999999999993533,
+          -0.5000000000000641,
+          -0.707106781186548,
+          153.997474683058
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_103",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:99",
+      "definition_id": "0:1:1:27",
+      "name": "Hex socket head cap screw M4x0.70 x 16",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -3.9862181071807285e-15,
+          -0.7071067811865546,
+          0.7071067811865406,
+          42.1222142465396
+        ],
+        [
+          1.0,
+          -1.3859724863271962e-15,
+          4.251391223425027e-15,
+          -17.7500000000004
+        ],
+        [
+          -2.0261570199409083e-15,
+          0.7071067811865406,
+          0.7071067811865546,
+          133.48795880872999
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_104",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:100",
+      "definition_id": "0:1:1:39",
+      "name": "Axe 35x8mm",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.3064488450875748,
+          0.6372512105476935,
+          -0.707106781186541,
+          77.29646455628331
+        ],
+        [
+          0.9012093045952126,
+          -0.43338411289641576,
+          1.66533453693773e-16,
+          -3.8941832795907795e-13
+        ],
+        [
+          -0.3064488450875689,
+          -0.6372512105476819,
+          -0.707106781186554,
+          125.18376618407501
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_105",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:101",
+      "definition_id": "0:1:1:4",
+      "name": "Socket button head screw M5x0.8 x 10",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          3.26679575562797e-15,
+          0.707106781186548,
+          -0.707106781186547,
+          20.1975919754709
+        ],
+        [
+          -1.0,
+          3.153898128098497e-15,
+          -1.46604873501344e-15,
+          14.9999999999977
+        ],
+        [
+          1.19348975147204e-15,
+          0.707106781186547,
+          0.707106781186548,
+          156.826794642172
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_106",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:102",
+      "definition_id": "0:1:1:32",
+      "name": "Harmonic skirt",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -2.9902295917150552e-16,
+          -0.7071067811865516,
+          0.7071067811865436,
+          23.5563491861062
+        ],
+        [
+          1.0,
+          -8.38711498925831e-17,
+          3.3901117442869776e-16,
+          -5.3776427755281e-13
+        ],
+        [
+          -1.8041124150159048e-16,
+          0.7071067811865436,
+          0.7071067811865516,
+          71.4436508138968
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_107",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:103",
+      "definition_id": "0:1:1:21",
+      "name": "Socket button head screw M6x1 x 16",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.707106781186546,
+          0.707106781186549,
+          -1.96484461029003e-15,
+          103.459415460186
+        ],
+        [
+          -1.5211939320881525e-15,
+          1.2575159637396871e-15,
+          1.0,
+          56.2999999999972
+        ],
+        [
+          0.707106781186549,
+          0.707106781186546,
+          1.86448479468696e-16,
+          73.564971157455
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_108",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:104",
+      "definition_id": "0:1:1:3",
+      "name": "M3x15mm",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.337603285267628e-14,
+          -0.7071067811865486,
+          -0.7071067811865466,
+          62.623998846663405
+        ],
+        [
+          1.0,
+          2.0596126914289476e-14,
+          -1.6795598432866289e-15,
+          30.7439018343451
+        ],
+        [
+          1.575128916186942e-14,
+          -0.7071067811865466,
+          0.7071067811865486,
+          152.93770734564498
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_109",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:105",
+      "definition_id": "0:1:1:2",
+      "name": "Hex socket head cap screw M3x0.50 x 6",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.35355339059324004,
+          -0.6123724356958221,
+          0.7071067811865406,
+          51.9675403904154
+        ],
+        [
+          0.8660254037844699,
+          -0.4999999999999459,
+          1.609823385706479e-15,
+          -9.99999999999953
+        ],
+        [
+          0.35355339059323104,
+          0.6123724356958111,
+          0.7071067811865546,
+          124.34973944603999
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_110",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:106",
+      "definition_id": "0:1:1:4",
+      "name": "Socket button head screw M5x0.8 x 10",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -3.850042314316545e-15,
+          0.7071067811865546,
+          -0.7071067811865406,
+          20.1975919754715
+        ],
+        [
+          1.0,
+          1.299494737626249e-15,
+          -4.145287318990537e-15,
+          -15.000000000000501
+        ],
+        [
+          -2.0122792321330954e-15,
+          -0.7071067811865406,
+          -0.7071067811865546,
+          131.724503910049
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_111",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:107",
+      "definition_id": "0:1:1:40",
+      "name": "Polar viewfinder",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.7071067811865516,
+          0.7071067811865436,
+          7.67649110543645e-16,
+          114.77312395917
+        ],
+        [
+          -2.4128511950426493e-16,
+          1.3269049027787399e-15,
+          -1.0,
+          -52.9999999999986
+        ],
+        [
+          -0.7071067811865436,
+          0.7071067811865516,
+          1.1088777989454e-15,
+          157.003571337469
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_112",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:108",
+      "definition_id": "0:1:1:41",
+      "name": "150_60T_16T <1>",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_113",
+      "parent_occurrence_id": "occ_112",
+      "label_id": "0:1:1:41:1",
+      "definition_id": "0:1:1:42",
+      "name": "Belt 150mm",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.4910671556482778,
+          -0.5087760299419699,
+          -0.707106781186546,
+          75.8822509939111
+        ],
+        [
+          0.719517961754274,
+          0.6944738315537708,
+          2.52575738102223e-15,
+          -1.9526511413821303e-12
+        ],
+        [
+          0.4910671556482732,
+          -0.5087760299419702,
+          0.707106781186549,
+          164.78174593052
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_114",
+      "parent_occurrence_id": "occ_112",
+      "label_id": "0:1:1:41:2",
+      "definition_id": "0:1:1:37",
+      "name": "GT2-16T-5B",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.026282820888548393,
+          0.7066181524176481,
+          -0.7071067811865546,
+          93.7767082227871
+        ],
+        [
+          -0.9993089745680668,
+          0.03716952175800942,
+          1.0477729794899891e-15,
+          25.1831286613973
+        ],
+        [
+          0.02628282088855039,
+          0.7066181524176621,
+          0.7071067811865406,
+          181.261989597022
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_115",
+      "parent_occurrence_id": "occ_112",
+      "label_id": "0:1:1:41:3",
+      "definition_id": "0:1:1:43",
+      "name": "GT2-60T-8B",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.49730089851507203,
+          -0.5026846092094964,
+          -0.707106781186546,
+          77.29646455628419
+        ],
+        [
+          0.7109033919402873,
+          0.7032896752603399,
+          -4.9960036108132e-16,
+          -1.86274588036445e-12
+        ],
+        [
+          0.4973008985150704,
+          -0.5026846092094939,
+          0.707106781186549,
+          163.367532368146
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_116",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:109",
+      "definition_id": "0:1:1:6",
+      "name": "Hex socket head cap screw M4x0.70 x 10",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -2.3997434059155337e-16,
+          -0.7071067811865416,
+          0.7071067811865536,
+          116.89444430273
+        ],
+        [
+          1.0,
+          4.197132167171225e-15,
+          4.536507134257267e-15,
+          -25.0000000000007
+        ],
+        [
+          -6.175615574477425e-15,
+          0.7071067811865536,
+          0.7071067811865416,
+          87.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_117",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:110",
+      "definition_id": "0:1:1:27",
+      "name": "Hex socket head cap screw M4x0.70 x 16",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          2.8028114359128012e-15,
+          -0.7071067811865486,
+          0.7071067811865466,
+          63.861435713739894
+        ],
+        [
+          -1.0,
+          -3.198708628201076e-15,
+          7.650653172412135e-16,
+          -35.5000000000011
+        ],
+        [
+          1.7208456881689968e-15,
+          -0.7071067811865466,
+          -0.7071067811865486,
+          176.80256121069098
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_118",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:111",
+      "definition_id": "0:1:1:8",
+      "name": "Hex socket head cap screw M6x1.00 x 10",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -5.0798456392883085e-15,
+          -0.707106781186549,
+          -0.707106781186546,
+          28.1525432638196
+        ],
+        [
+          1.0,
+          -6.2849114359840254e-15,
+          -8.99075161859315e-16,
+          -19.000000000001698
+        ],
+        [
+          -3.808361351794061e-15,
+          -0.707106781186546,
+          0.707106781186549,
+          239.38151134569998
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_119",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:112",
+      "definition_id": "0:1:1:18",
+      "name": "Pulley spacer",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.3675126684504381,
+          0.6040980371830723,
+          0.707106781186546,
+          61.033008588993596
+        ],
+        [
+          0.8543236371872647,
+          -0.5197414000665361,
+          1.08246744900953e-15,
+          -1.8933807402744997e-12
+        ],
+        [
+          0.3675126684504379,
+          0.6040980371830689,
+          -0.707106781186549,
+          179.630988335437
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_120",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:113",
+      "definition_id": "0:1:1:2",
+      "name": "Hex socket head cap screw M3x0.50 x 6",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.35355339059324004,
+          -0.6123724356958221,
+          0.7071067811865406,
+          76.4624378182485
+        ],
+        [
+          0.8660254037844699,
+          -0.4999999999999459,
+          1.609823385706479e-15,
+          9.99999999999876
+        ],
+        [
+          0.35355339059323104,
+          0.6123724356958111,
+          0.7071067811865546,
+          99.8548420182068
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_121",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:114",
+      "definition_id": "0:1:1:44",
+      "name": "ZXS-17-100 <2>",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_122",
+      "parent_occurrence_id": "occ_121",
+      "label_id": "0:1:1:44:1",
+      "definition_id": "0:1:1:45",
+      "name": "1715063_1715063_1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.707106781186546,
+          0.707106781186549,
+          1.09339977805211e-14,
+          29.213203435599198
+        ],
+        [
+          1.1187380856615499e-15,
+          1.4344269866508683e-14,
+          -1.0,
+          -1.9431434868794697e-12
+        ],
+        [
+          -0.707106781186549,
+          0.707106781186546,
+          9.35186320703518e-15,
+          211.450793488832
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_123",
+      "parent_occurrence_id": "occ_121",
+      "label_id": "0:1:1:44:2",
+      "definition_id": "0:1:1:46",
+      "name": "CSF-17-2A-R OLDHAM COUPLING",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.707106781186546,
+          0.707106781186549,
+          1.09339977805211e-14,
+          29.213203435599198
+        ],
+        [
+          1.1187380856615499e-15,
+          1.4344269866508683e-14,
+          -1.0,
+          -1.9431434868794697e-12
+        ],
+        [
+          -0.707106781186549,
+          0.707106781186546,
+          9.35186320703518e-15,
+          211.450793488832
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_124",
+      "parent_occurrence_id": "occ_121",
+      "label_id": "0:1:1:44:3",
+      "definition_id": "0:1:1:47",
+      "name": "CSF-17-2UH OUTPUT",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.7071115423778291,
+          -0.6167757565894071,
+          -0.34580476098459406,
+          29.2129475611246
+        ],
+        [
+          3.775134067664783e-06,
+          -0.4890417829030271,
+          0.8722603593886271,
+          -0.000131015684489811
+        ],
+        [
+          -0.7071020199531296,
+          -0.6167866735416656,
+          -0.34580476098459206,
+          211.450718888428
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_125",
+      "parent_occurrence_id": "occ_121",
+      "label_id": "0:1:1:44:4",
+      "definition_id": "0:1:1:48",
+      "name": "CSF-17-2UH HOUSING",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.707106781186546,
+          0.707106781186549,
+          1.09339977805211e-14,
+          29.213203435599198
+        ],
+        [
+          1.1187380856615499e-15,
+          1.4344269866508683e-14,
+          -1.0,
+          -1.9431434868794697e-12
+        ],
+        [
+          -0.707106781186549,
+          0.707106781186546,
+          9.35186320703518e-15,
+          211.450793488832
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_126",
+      "parent_occurrence_id": "occ_121",
+      "label_id": "0:1:1:44:5",
+      "definition_id": "0:1:1:49",
+      "name": "1715063_1715063",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.707106781186546,
+          0.707106781186549,
+          1.09339977805211e-14,
+          29.213203435599198
+        ],
+        [
+          1.1187380856615499e-15,
+          1.4344269866508683e-14,
+          -1.0,
+          -1.9431434868794697e-12
+        ],
+        [
+          -0.707106781186549,
+          0.707106781186546,
+          9.35186320703518e-15,
+          211.450793488832
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_127",
+      "parent_occurrence_id": "occ_121",
+      "label_id": "0:1:1:44:6",
+      "definition_id": "0:1:1:50",
+      "name": "CSF-17-2A-R OLDHAM COUPLING",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.707106781186546,
+          0.707106781186549,
+          1.09339977805211e-14,
+          29.213203435599198
+        ],
+        [
+          1.1187380856615499e-15,
+          1.4344269866508683e-14,
+          -1.0,
+          -1.9431434868794697e-12
+        ],
+        [
+          -0.707106781186549,
+          0.707106781186546,
+          9.35186320703518e-15,
+          211.450793488832
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_128",
+      "parent_occurrence_id": "occ_121",
+      "label_id": "0:1:1:44:7",
+      "definition_id": "0:1:1:51",
+      "name": "17 WG BEARING",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.707106781186546,
+          0.707106781186549,
+          1.09339977805211e-14,
+          29.213203435599198
+        ],
+        [
+          1.1187380856615499e-15,
+          1.4344269866508683e-14,
+          -1.0,
+          -1.9431434868794697e-12
+        ],
+        [
+          -0.707106781186549,
+          0.707106781186546,
+          9.35186320703518e-15,
+          211.450793488832
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_129",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:115",
+      "definition_id": "0:1:1:2",
+      "name": "Hex socket head cap screw M3x0.50 x 6",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.353553390593273,
+          -0.6123724356957956,
+          0.707106781186547,
+          76.4624378182487
+        ],
+        [
+          -0.866025403784441,
+          -0.49999999999999606,
+          2.80331313717852e-15,
+          9.99999999999794
+        ],
+        [
+          0.35355339059326907,
+          -0.6123724356957967,
+          -0.707106781186548,
+          188.696456534013
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_130",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:116",
+      "definition_id": "0:1:1:33",
+      "name": "Hex socket head cap screw M3x0.50 x 10",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.08239963512943829,
+          0.7022893279343964,
+          0.70710678118654,
+          106.110173055268
+        ],
+        [
+          -0.9931870922746989,
+          0.11653068153464469,
+          2.42861286636753e-16,
+          1.75126265846952
+        ],
+        [
+          -0.08239963512943621,
+          -0.7022893279343815,
+          0.707106781186555,
+          104.855339059328
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_131",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:117",
+      "definition_id": "0:1:1:39",
+      "name": "Axe 35x8mm",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.39240953209462953,
+          -0.5882301922897815,
+          -0.707106781186548,
+          77.29646455628419
+        ],
+        [
+          0.8318831157335416,
+          0.5549508822927081,
+          -2.77555756156289e-15,
+          -1.86248677296416e-12
+        ],
+        [
+          0.3924095320946333,
+          -0.5882301922897801,
+          0.707106781186547,
+          163.367532368146
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_132",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:118",
+      "definition_id": "0:1:1:52",
+      "name": "T plate",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -3.0960881235701148e-15,
+          0.7071067811865456,
+          -0.7071067811865496,
+          147.653589284344
+        ],
+        [
+          1.0,
+          1.5808540795875824e-15,
+          -2.797675735067538e-15,
+          -1.38100009243161e-12
+        ],
+        [
+          -8.604228440845084e-16,
+          -0.7071067811865496,
+          -0.7071067811865456,
+          189.176929881456
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_133",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:119",
+      "definition_id": "0:1:1:5",
+      "name": "Socket button head screw M4x0.7 x 16",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          2.3586818262422154e-16,
+          -0.7071067811865441,
+          -0.7071067811865511,
+          -0.27314933988094897
+        ],
+        [
+          1.0,
+          -2.9477565935739874e-17,
+          3.6304554873520606e-16,
+          -5.750608322863121e-13
+        ],
+        [
+          -2.775557561562895e-16,
+          -0.7071067811865511,
+          0.7071067811865441,
+          100.930003589376
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_134",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:120",
+      "definition_id": "0:1:1:33",
+      "name": "Hex socket head cap screw M3x0.50 x 10",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.053149961882557106,
+          0.7051064327829472,
+          0.7071067811865406,
+          76.4116882454336
+        ],
+        [
+          -0.9971710801581471,
+          0.07516539693392445,
+          1.0408340855860792e-16,
+          -38.9703532230236
+        ],
+        [
+          -0.053149961882555906,
+          -0.7051064327829332,
+          0.7071067811865546,
+          134.553823869163
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_135",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:121",
+      "definition_id": "0:1:1:4",
+      "name": "Socket button head screw M5x0.8 x 10",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -3.850042314316545e-15,
+          0.7071067811865546,
+          -0.7071067811865406,
+          90.9082700941248
+        ],
+        [
+          1.0,
+          1.299494737626249e-15,
+          -4.145287318990537e-15,
+          -39.999999999999396
+        ],
+        [
+          -2.0122792321330954e-15,
+          -0.7071067811865406,
+          -0.7071067811865546,
+          61.013825791395696
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_136",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:122",
+      "definition_id": "0:1:1:4",
+      "name": "Socket button head screw M5x0.8 x 10",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -3.850042314316545e-15,
+          0.7071067811865546,
+          -0.7071067811865406,
+          20.1975919754714
+        ],
+        [
+          1.0,
+          1.299494737626249e-15,
+          -4.145287318990537e-15,
+          14.9999999999983
+        ],
+        [
+          -2.0122792321330954e-15,
+          -0.7071067811865406,
+          -0.7071067811865546,
+          131.724503910049
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_137",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:123",
+      "definition_id": "0:1:1:53",
+      "name": "17HM19-1684D-B025",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.7022893279343965,
+          0.082399635129437,
+          0.70710678118654,
+          98.0961157713932
+        ],
+        [
+          -0.11653068153464291,
+          -0.9931870922746991,
+          1.66533453693773e-16,
+          -25.9082981244583
+        ],
+        [
+          0.7022893279343816,
+          -0.08239963512943502,
+          0.707106781186555,
+          108.626755656084
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_138",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:124",
+      "definition_id": "0:1:1:31",
+      "name": "Motor support",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.027986379230176987,
+          0.7065527316326703,
+          0.707106781186545,
+          92.3624946604138
+        ],
+        [
+          0.9992164556066766,
+          -0.03957871706903363,
+          7.7715611723761e-16,
+          25.1831286613973
+        ],
+        [
+          0.02798637923017789,
+          0.7065527316326653,
+          -0.70710678118655,
+          182.676203159396
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_139",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:125",
+      "definition_id": "0:1:1:21",
+      "name": "Socket button head screw M6x1 x 16",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.707106781186546,
+          -0.707106781186549,
+          2.71351683455097e-15,
+          103.459415460185
+        ],
+        [
+          1.0318589770560684e-16,
+          -3.94067820685529e-15,
+          -1.0,
+          -56.2999999999987
+        ],
+        [
+          0.707106781186549,
+          -0.707106781186546,
+          2.85944373053187e-15,
+          73.5649711574569
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_140",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:126",
+      "definition_id": "0:1:1:5",
+      "name": "Socket button head screw M4x0.7 x 16",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.7071067811865516,
+          0.7071067811865436,
+          5.88784672006387e-17,
+          26.3847763108522
+        ],
+        [
+          -3.469446951953615e-16,
+          -4.302114220422486e-16,
+          1.0,
+          37.699999999999
+        ],
+        [
+          0.7071067811865436,
+          0.7071067811865516,
+          5.49532360539322e-16,
+          74.27207793864291
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_141",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:127",
+      "definition_id": "0:1:1:17",
+      "name": "Socket button head screw M5x0.8 x 16",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.707106781186547,
+          4.9272158463560436e-17,
+          -0.707106781186548,
+          13.3447776559493
+        ],
+        [
+          3.8765713766560695e-16,
+          1.0,
+          -3.17975782919043e-16,
+          6.74999999999962
+        ],
+        [
+          0.707106781186548,
+          -4.989578231738746e-16,
+          -0.707106781186547,
+          77.766135047527
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_142",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:128",
+      "definition_id": "0:1:1:27",
+      "name": "Hex socket head cap screw M4x0.70 x 16",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          2.8028114359128012e-15,
+          -0.7071067811865486,
+          0.7071067811865466,
+          42.1222142465394
+        ],
+        [
+          -1.0,
+          -3.198708628201076e-15,
+          7.650653172412135e-16,
+          -17.7500000000015
+        ],
+        [
+          1.7208456881689968e-15,
+          -0.7071067811865466,
+          -0.7071067811865486,
+          155.06333974349
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_143",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:129",
+      "definition_id": "0:1:1:27",
+      "name": "Hex socket head cap screw M4x0.70 x 16",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -3.9862181071807285e-15,
+          -0.7071067811865546,
+          0.7071067811865406,
+          63.86143571374001
+        ],
+        [
+          1.0,
+          -1.3859724863271962e-15,
+          4.251391223425027e-15,
+          -35.5
+        ],
+        [
+          -2.0261570199409083e-15,
+          0.7071067811865406,
+          0.7071067811865546,
+          111.74873734153
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_144",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:130",
+      "definition_id": "0:1:1:3",
+      "name": "M3x15mm",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.707106781186548,
+          -2.461092926234786e-14,
+          -0.707106781186547,
+          87.7262895787857
+        ],
+        [
+          3.48695180342663e-14,
+          1.0,
+          6.44080888491073e-17,
+          -30.743901834348797
+        ],
+        [
+          0.707106781186547,
+          -2.4702016055124765e-14,
+          0.707106781186548,
+          178.039998077767
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_145",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:131",
+      "definition_id": "0:1:1:27",
+      "name": "Hex socket head cap screw M4x0.70 x 16",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          2.8028114359128012e-15,
+          -0.7071067811865486,
+          0.7071067811865466,
+          85.6006571809402
+        ],
+        [
+          -1.0,
+          -3.198708628201076e-15,
+          7.650653172412135e-16,
+          17.749999999997797
+        ],
+        [
+          1.7208456881689968e-15,
+          -0.7071067811865466,
+          -0.7071067811865486,
+          198.541782677891
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_146",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:132",
+      "definition_id": "0:1:1:6",
+      "name": "Hex socket head cap screw M4x0.70 x 10",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -2.3997434059155337e-16,
+          -0.7071067811865416,
+          0.7071067811865536,
+          116.89444430273
+        ],
+        [
+          1.0,
+          4.197132167171225e-15,
+          4.536507134257267e-15,
+          -46.0000000000007
+        ],
+        [
+          -6.175615574477425e-15,
+          0.7071067811865536,
+          0.7071067811865416,
+          87.000000000001
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_147",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:133",
+      "definition_id": "0:1:1:4",
+      "name": "Socket button head screw M5x0.8 x 10",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -8.542678957989767e-15,
+          -0.7071067811865496,
+          -0.7071067811865456,
+          19.6672618895807
+        ],
+        [
+          1.0,
+          -1.125546536951735e-14,
+          -8.257070718710104e-16,
+          11.6913429510879
+        ],
+        [
+          -7.374952818402363e-15,
+          -0.7071067811865456,
+          0.7071067811865496,
+          211.450793488832
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_148",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:134",
+      "definition_id": "0:1:1:27",
+      "name": "Hex socket head cap screw M4x0.70 x 16",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          2.8028114359128012e-15,
+          -0.7071067811865486,
+          0.7071067811865466,
+          63.8614357137397
+        ],
+        [
+          -1.0,
+          -3.198708628201076e-15,
+          7.650653172412135e-16,
+          35.4999999999974
+        ],
+        [
+          1.7208456881689968e-15,
+          -0.7071067811865466,
+          -0.7071067811865486,
+          176.80256121069098
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_149",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:135",
+      "definition_id": "0:1:1:4",
+      "name": "Socket button head screw M5x0.8 x 10",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          3.26679575562797e-15,
+          0.707106781186548,
+          -0.707106781186547,
+          90.908270094125
+        ],
+        [
+          -1.0,
+          3.153898128098497e-15,
+          -1.46604873501344e-15,
+          -40.000000000001
+        ],
+        [
+          1.19348975147204e-15,
+          0.707106781186547,
+          0.707106781186548,
+          227.537472760826
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_150",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:136",
+      "definition_id": "0:1:1:54",
+      "name": "ZXS-17-100 <1>",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_151",
+      "parent_occurrence_id": "occ_150",
+      "label_id": "0:1:1:54:1",
+      "definition_id": "0:1:1:45",
+      "name": "1715063_1715063_1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.7071067811865406,
+          -0.7071067811865546,
+          6.8910096994104e-15,
+          29.213203435598402
+        ],
+        [
+          2.7219302938483915e-16,
+          -9.473166345965804e-15,
+          -1.0,
+          -4.06826234911298e-13
+        ],
+        [
+          0.7071067811865546,
+          0.7071067811865406,
+          -6.50607062567081e-15,
+          77.1005050633891
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_152",
+      "parent_occurrence_id": "occ_150",
+      "label_id": "0:1:1:54:2",
+      "definition_id": "0:1:1:51",
+      "name": "17 WG BEARING",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.7071067811865406,
+          -0.7071067811865546,
+          6.8910096994104e-15,
+          29.213203435598402
+        ],
+        [
+          2.7219302938483915e-16,
+          -9.473166345965804e-15,
+          -1.0,
+          -4.06826234911298e-13
+        ],
+        [
+          0.7071067811865546,
+          0.7071067811865406,
+          -6.50607062567081e-15,
+          77.1005050633891
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_153",
+      "parent_occurrence_id": "occ_150",
+      "label_id": "0:1:1:54:3",
+      "definition_id": "0:1:1:49",
+      "name": "1715063_1715063",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.7071067811865406,
+          -0.7071067811865546,
+          6.8910096994104e-15,
+          29.213203435598402
+        ],
+        [
+          2.7219302938483915e-16,
+          -9.473166345965804e-15,
+          -1.0,
+          -4.06826234911298e-13
+        ],
+        [
+          0.7071067811865546,
+          0.7071067811865406,
+          -6.50607062567081e-15,
+          77.1005050633891
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_154",
+      "parent_occurrence_id": "occ_150",
+      "label_id": "0:1:1:54:4",
+      "definition_id": "0:1:1:50",
+      "name": "CSF-17-2A-R OLDHAM COUPLING",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.7071067811865406,
+          -0.7071067811865546,
+          6.8910096994104e-15,
+          29.213203435598402
+        ],
+        [
+          2.7219302938483915e-16,
+          -9.473166345965804e-15,
+          -1.0,
+          -4.06826234911298e-13
+        ],
+        [
+          0.7071067811865546,
+          0.7071067811865406,
+          -6.50607062567081e-15,
+          77.1005050633891
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_155",
+      "parent_occurrence_id": "occ_150",
+      "label_id": "0:1:1:54:5",
+      "definition_id": "0:1:1:46",
+      "name": "CSF-17-2A-R OLDHAM COUPLING",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.7071067811865406,
+          -0.7071067811865546,
+          6.8910096994104e-15,
+          29.213203435598402
+        ],
+        [
+          2.7219302938483915e-16,
+          -9.473166345965804e-15,
+          -1.0,
+          -4.06826234911298e-13
+        ],
+        [
+          0.7071067811865546,
+          0.7071067811865406,
+          -6.50607062567081e-15,
+          77.1005050633891
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_156",
+      "parent_occurrence_id": "occ_150",
+      "label_id": "0:1:1:54:6",
+      "definition_id": "0:1:1:47",
+      "name": "CSF-17-2UH OUTPUT",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.7071067811654723,
+          5.458476129672043e-06,
+          -0.7071067811865546,
+          29.213112798563
+        ],
+        [
+          -7.719450972843977e-06,
+          0.9999999999702052,
+          -3.7189659175557875e-16,
+          0.000267902839643025
+        ],
+        [
+          0.7071067811654863,
+          5.458476130198092e-06,
+          0.7071067811865406,
+          77.1004144263537
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_157",
+      "parent_occurrence_id": "occ_150",
+      "label_id": "0:1:1:54:7",
+      "definition_id": "0:1:1:48",
+      "name": "CSF-17-2UH HOUSING",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.7071067811865406,
+          -0.7071067811865546,
+          6.8910096994104e-15,
+          29.213203435598402
+        ],
+        [
+          2.7219302938483915e-16,
+          -9.473166345965804e-15,
+          -1.0,
+          -4.06826234911298e-13
+        ],
+        [
+          0.7071067811865546,
+          0.7071067811865406,
+          -6.50607062567081e-15,
+          77.1005050633891
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_158",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:137",
+      "definition_id": "0:1:1:25",
+      "name": "M-MRJR-538X-X1-REVT1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          6.958813541217157e-16,
+          0.707106781186542,
+          0.707106781186553,
+          143.94127868311497
+        ],
+        [
+          -1.0,
+          1.2869217316094051e-15,
+          -3.02796882807908e-16,
+          -32.0000000000005
+        ],
+        [
+          -1.12410081243297e-15,
+          -0.707106781186553,
+          0.707106781186542,
+          197.48543456039698
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_159",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:138",
+      "definition_id": "0:1:1:55",
+      "name": "ASM_Base <1>",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_160",
+      "parent_occurrence_id": "occ_159",
+      "label_id": "0:1:1:55:1",
+      "definition_id": "0:1:1:56",
+      "name": "Cone point hex socket set screw M3x0.5 x 3",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.029557150685341087,
+          0.9943091539198099,
+          -0.10235077564257003,
+          -11.857734031023401
+        ],
+        [
+          0.960741337069538,
+          2.0469493885981515e-15,
+          0.27744564016368406,
+          0.8385973923465939
+        ],
+        [
+          0.27586673972989295,
+          -0.10653312363425593,
+          -0.9552739059973993,
+          31.207091281915197
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_161",
+      "parent_occurrence_id": "occ_159",
+      "label_id": "0:1:1:55:2",
+      "definition_id": "0:1:1:57",
+      "name": "Vis serrage M6x30",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          1.3123270074490296e-16,
+          2.23620616851315e-16,
+          40.0
+        ],
+        [
+          2.2362061685131495e-16,
+          -2.6674888658473005e-16,
+          1.0,
+          5.0
+        ],
+        [
+          1.31232700744903e-16,
+          1.0,
+          2.6674888658473e-16,
+          12.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_162",
+      "parent_occurrence_id": "occ_159",
+      "label_id": "0:1:1:55:3",
+      "definition_id": "0:1:1:58",
+      "name": "Lateral R",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          3.28010344938646e-17,
+          -1.0,
+          -1.16666720102113e-16,
+          1.17713730768329e-12
+        ],
+        [
+          1.0,
+          3.280103449386461e-17,
+          -4.47042816596987e-17,
+          50.0
+        ],
+        [
+          4.4704281659698705e-17,
+          -1.16666720102113e-16,
+          1.0,
+          7.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_163",
+      "parent_occurrence_id": "occ_159",
+      "label_id": "0:1:1:55:4",
+      "definition_id": "0:1:1:59",
+      "name": "Socket button head screw M4x0.7 x 12",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.8660254037844388,
+          -0.4999999999999999,
+          -6.39357233228244e-18,
+          4.00000000000045
+        ],
+        [
+          0.4999999999999999,
+          0.8660254037844388,
+          9.1513255824423e-18,
+          -6.92820323027577
+        ],
+        [
+          9.613332694687667e-19,
+          -1.1122066598838677e-17,
+          1.0,
+          17.2
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_164",
+      "parent_occurrence_id": "occ_159",
+      "label_id": "0:1:1:55:5",
+      "definition_id": "0:1:1:59",
+      "name": "Socket button head screw M4x0.7 x 12",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.8660254037844388,
+          -0.4999999999999999,
+          -6.39357233228244e-18,
+          4.00000000000045
+        ],
+        [
+          0.4999999999999999,
+          0.8660254037844388,
+          9.1513255824423e-18,
+          6.92820323027576
+        ],
+        [
+          9.613332694687667e-19,
+          -1.1122066598838677e-17,
+          1.0,
+          17.2
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_165",
+      "parent_occurrence_id": "occ_159",
+      "label_id": "0:1:1:55:6",
+      "definition_id": "0:1:1:60",
+      "name": "Rotation Alt",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.707106781186547,
+          -3.9476350025006027e-16,
+          -0.707106781186548,
+          29.213203435598402
+        ],
+        [
+          3.87657137665609e-16,
+          1.0,
+          -9.45937033649118e-16,
+          -4.07071178501282e-13
+        ],
+        [
+          0.707106781186548,
+          -9.429934818874976e-16,
+          -0.707106781186547,
+          77.1005050633891
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_166",
+      "parent_occurrence_id": "occ_159",
+      "label_id": "0:1:1:55:7",
+      "definition_id": "0:1:1:61",
+      "name": "Vis serrage M6x16",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -7.68470822342979e-31,
+          -1.0,
+          4.93038065763113e-30,
+          3.46944695195361e-15
+        ],
+        [
+          1.0,
+          -7.68470822342979e-31,
+          -1.92264469847792e-18,
+          43.0
+        ],
+        [
+          1.92264469847792e-18,
+          4.93038065763113e-30,
+          1.0,
+          1.00000000000003
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_167",
+      "parent_occurrence_id": "occ_159",
+      "label_id": "0:1:1:55:8",
+      "definition_id": "0:1:1:8",
+      "name": "Hex socket head cap screw M6x1.00 x 10",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.94130317759708e-16,
+          1.0,
+          -1.03064920188275e-16,
+          -17.9999999999997
+        ],
+        [
+          1.0,
+          -1.94130317759708e-16,
+          4.47042816596986e-17,
+          -25.0
+        ],
+        [
+          4.470428165969858e-17,
+          -1.0306492018827501e-16,
+          -1.0,
+          7.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_168",
+      "parent_occurrence_id": "occ_159",
+      "label_id": "0:1:1:55:9",
+      "definition_id": "0:1:1:61",
+      "name": "Vis serrage M6x16",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          7.6995146625439e-31,
+          5.02898827078376e-30,
+          -6.93889390390723e-15
+        ],
+        [
+          -7.6995146625439e-31,
+          1.0,
+          -1.92264469847812e-18,
+          -43.0
+        ],
+        [
+          -5.02898827078376e-30,
+          1.92264469847812e-18,
+          1.0,
+          1.00000000000003
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_169",
+      "parent_occurrence_id": "occ_159",
+      "label_id": "0:1:1:55:10",
+      "definition_id": "0:1:1:62",
+      "name": "Barell 60mm",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.10653312363425797,
+          -0.9943091539198098,
+          1.56563675127721e-16,
+          -19.999999999999698
+        ],
+        [
+          1.091405820046951e-18,
+          -1.5734281801570958e-16,
+          -1.0,
+          30.0
+        ],
+        [
+          0.9943091539198098,
+          0.10653312363425797,
+          -1.56770270871161e-17,
+          35.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_170",
+      "parent_occurrence_id": "occ_159",
+      "label_id": "0:1:1:55:11",
+      "definition_id": "0:1:1:8",
+      "name": "Hex socket head cap screw M6x1.00 x 10",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.9271301738312e-16,
+          1.0,
+          -1.03064636175856e-16,
+          8.00000000000029
+        ],
+        [
+          1.0,
+          1.9271301738312e-16,
+          4.47044899428945e-17,
+          25.0
+        ],
+        [
+          4.4704489942894516e-17,
+          -1.0306463617585598e-16,
+          -1.0,
+          7.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_171",
+      "parent_occurrence_id": "occ_159",
+      "label_id": "0:1:1:55:12",
+      "definition_id": "0:1:1:63",
+      "name": "Button M8",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          1.1608667676306306e-16,
+          2.30559510755215e-16,
+          8.0000000000013
+        ],
+        [
+          -2.3055951075521503e-16,
+          3.1373721376036993e-16,
+          1.0,
+          42.0
+        ],
+        [
+          1.16086676763063e-16,
+          -1.0,
+          3.1373721376037e-16,
+          65.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_172",
+      "parent_occurrence_id": "occ_159",
+      "label_id": "0:1:1:55:13",
+      "definition_id": "0:1:1:64",
+      "name": "Lateral L",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.78835229575306e-16,
+          -1.0,
+          -1.16666720102115e-16,
+          3.3702659942269e-13
+        ],
+        [
+          1.0,
+          -1.78835229575306e-16,
+          1.08068695715687e-17,
+          -50.0
+        ],
+        [
+          -1.0806869571568721e-17,
+          -1.16666720102115e-16,
+          1.0,
+          7.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_173",
+      "parent_occurrence_id": "occ_159",
+      "label_id": "0:1:1:55:14",
+      "definition_id": "0:1:1:8",
+      "name": "Hex socket head cap screw M6x1.00 x 10",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.9271301738312e-16,
+          1.0,
+          -1.03064636175856e-16,
+          -17.9999999999997
+        ],
+        [
+          1.0,
+          1.9271301738312e-16,
+          4.47044899428945e-17,
+          25.0
+        ],
+        [
+          4.4704489942894516e-17,
+          -1.0306463617585598e-16,
+          -1.0,
+          7.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_174",
+      "parent_occurrence_id": "occ_159",
+      "label_id": "0:1:1:55:15",
+      "definition_id": "0:1:1:8",
+      "name": "Hex socket head cap screw M6x1.00 x 10",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.94130317759708e-16,
+          1.0,
+          -1.03064920188275e-16,
+          8.00000000000027
+        ],
+        [
+          1.0,
+          -1.94130317759708e-16,
+          4.47042816596986e-17,
+          -25.0
+        ],
+        [
+          4.470428165969858e-17,
+          -1.0306492018827501e-16,
+          -1.0,
+          7.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_175",
+      "parent_occurrence_id": "occ_159",
+      "label_id": "0:1:1:55:16",
+      "definition_id": "0:1:1:65",
+      "name": "Base tripod",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_176",
+      "parent_occurrence_id": "occ_159",
+      "label_id": "0:1:1:55:17",
+      "definition_id": "0:1:1:66",
+      "name": "Hex socket head cap screw M5x0.80 x 14",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          -7.06052220996647e-16,
+          -1.17802484816728e-16,
+          8.00000000000133
+        ],
+        [
+          -1.178024848167279e-16,
+          1.3127733315412607e-16,
+          -1.0,
+          -20.0000000000005
+        ],
+        [
+          7.06052220996647e-16,
+          1.0,
+          1.31277333154126e-16,
+          45.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_177",
+      "parent_occurrence_id": "occ_159",
+      "label_id": "0:1:1:55:18",
+      "definition_id": "0:1:1:67",
+      "name": "Base Az",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.95865041235684e-16,
+          -1.0,
+          -1.01848837032822e-18,
+          2.98247594157123e-13
+        ],
+        [
+          1.0,
+          1.95865041235684e-16,
+          -4.47042816596987e-17,
+          -4.91722807990639e-16
+        ],
+        [
+          4.47042816596987e-17,
+          -1.0184883703282114e-18,
+          1.0,
+          7.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_178",
+      "parent_occurrence_id": "occ_159",
+      "label_id": "0:1:1:55:19",
+      "definition_id": "0:1:1:68",
+      "name": "Setting Alt",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -8.91740394538973e-17,
+          -1.0,
+          -3.80052049217951e-17,
+          8.00000000000133
+        ],
+        [
+          1.0806869572328303e-17,
+          3.80052049217951e-17,
+          -1.0,
+          11.9999999999996
+        ],
+        [
+          1.0,
+          -8.91740394538973e-17,
+          1.08068695723283e-17,
+          65.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_179",
+      "parent_occurrence_id": "occ_159",
+      "label_id": "0:1:1:55:20",
+      "definition_id": "0:1:1:69",
+      "name": "Plain washer large grade A M6",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.10653312363425797,
+          -4.866998160012695e-16,
+          -0.9943091539198098,
+          -26.7613022466544
+        ],
+        [
+          1.091405820046922e-18,
+          1.0,
+          -4.893684657451619e-16,
+          1.32260495825012e-13
+        ],
+        [
+          0.9943091539198098,
+          5.104875646642245e-17,
+          0.10653312363425797,
+          35.7244252407129
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_180",
+      "parent_occurrence_id": "occ_159",
+      "label_id": "0:1:1:55:21",
+      "definition_id": "0:1:1:70",
+      "name": "Blocage M6",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.029557150685340403,
+          -0.10235077564256927,
+          -0.9943091539198101,
+          -9.0625993068818
+        ],
+        [
+          0.960741337069538,
+          0.2774456401636841,
+          -2.4910629115026903e-15,
+          1.31956981712026e-13
+        ],
+        [
+          0.27586673972989306,
+          -0.9552739059973994,
+          0.10653312363425502,
+          33.828135640023206
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_181",
+      "parent_occurrence_id": "occ_159",
+      "label_id": "0:1:1:55:22",
+      "definition_id": "0:1:1:71",
+      "name": "BTR 4",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.40547122267033203,
+          -0.9141078096079401,
+          -4.27011305257947e-16,
+          -25.9999999999995
+        ],
+        [
+          1.3824891287747961e-17,
+          4.732668250774748e-16,
+          -1.0,
+          27.0
+        ],
+        [
+          0.9141078096079401,
+          0.40547122267033203,
+          2.04533519306581e-16,
+          21.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_182",
+      "parent_occurrence_id": "occ_159",
+      "label_id": "0:1:1:55:23",
+      "definition_id": "0:1:1:57",
+      "name": "Vis serrage M6x30",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          8.21586042792998e-16,
+          1.0,
+          -5.4627918338299e-16,
+          40.0
+        ],
+        [
+          9.994517422831926e-17,
+          -5.462791833829901e-16,
+          -1.0,
+          -5.0
+        ],
+        [
+          -1.0,
+          8.215860427929979e-16,
+          -9.99451742283197e-17,
+          12.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_183",
+      "parent_occurrence_id": "occ_159",
+      "label_id": "0:1:1:55:24",
+      "definition_id": "0:1:1:63",
+      "name": "Button M8",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -3.36502712626582e-15,
+          -1.0,
+          2.0975393261418e-17,
+          8.00000000000032
+        ],
+        [
+          2.2814815018251096e-16,
+          -2.097539326141877e-17,
+          -1.0,
+          -42.0
+        ],
+        [
+          1.0,
+          -3.36502712626582e-15,
+          2.28148150182511e-16,
+          65.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_184",
+      "parent_occurrence_id": "occ_159",
+      "label_id": "0:1:1:55:25",
+      "definition_id": "0:1:1:8",
+      "name": "Hex socket head cap screw M6x1.00 x 10",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.004221393423881801,
+          -0.9999910898790852,
+          -1.31425735393755e-24,
+          41.0
+        ],
+        [
+          0.9999910898790852,
+          -0.004221393423881801,
+          -1.92266677199475e-18,
+          0.0
+        ],
+        [
+          1.922649635253335e-18,
+          -8.117647113258434e-21,
+          1.0,
+          19.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_185",
+      "parent_occurrence_id": "occ_159",
+      "label_id": "0:1:1:55:26",
+      "definition_id": "0:1:1:72",
+      "name": "Az Hold",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.8660254037844393,
+          0.4999999999999991,
+          3.22077230483486e-23,
+          2.96637714392034e-13
+        ],
+        [
+          0.4999999999999991,
+          -0.8660254037844393,
+          1.92261075352493e-18,
+          0.0
+        ],
+        [
+          9.613332694688212e-19,
+          -1.6650136502802084e-18,
+          -1.0,
+          17.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_186",
+      "parent_occurrence_id": "occ_159",
+      "label_id": "0:1:1:55:27",
+      "definition_id": "0:1:1:73",
+      "name": "Ecrou barillet",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.10653312363425897,
+          0.9943091539198096,
+          -8.38317759957949e-17,
+          8.00000000000134
+        ],
+        [
+          -3.254283323443382e-16,
+          1.191789015442193e-16,
+          1.0,
+          -9.99999999999987
+        ],
+        [
+          0.9943091539198098,
+          -0.10653312363425894,
+          3.36272870447639e-16,
+          32.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_187",
+      "parent_occurrence_id": "occ_159",
+      "label_id": "0:1:1:55:28",
+      "definition_id": "0:1:1:74",
+      "name": "Magnet 3x3mm",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.10653312363425502,
+          -0.9943091539198101,
+          1.16345339860247e-15,
+          -19.999999999999698
+        ],
+        [
+          2.9497502739166946e-17,
+          -1.1669518810342105e-15,
+          -1.0,
+          31.0
+        ],
+        [
+          0.9943091539198101,
+          0.10653312363425502,
+          -9.49893920261156e-17,
+          35.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_188",
+      "parent_occurrence_id": "occ_159",
+      "label_id": "0:1:1:55:29",
+      "definition_id": "0:1:1:75",
+      "name": "Vis serrage M6x50",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.10652690984198211,
+          0.0011506132235935033,
+          -0.9943091539198098,
+          22.1587081262003
+        ],
+        [
+          -0.010800520855312303,
+          -0.9999416726735886,
+          -1.3682631416767098e-16,
+          1.38299457413619e-13
+        ],
+        [
+          -0.9942511585252352,
+          0.010739056753538822,
+          0.10653312363425797,
+          30.4829955579074
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_189",
+      "parent_occurrence_id": "occ_159",
+      "label_id": "0:1:1:55:30",
+      "definition_id": "0:1:1:74",
+      "name": "Magnet 3x3mm",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.10653312363425502,
+          0.9943091539198101,
+          -1.08946189232102e-15,
+          -19.999999999999698
+        ],
+        [
+          1.1211370828256294e-16,
+          1.083685154187326e-15,
+          1.0,
+          -31.0
+        ],
+        [
+          0.9943091539198101,
+          -0.10653312363425502,
+          3.97267808639756e-18,
+          35.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_190",
+      "parent_occurrence_id": "occ_159",
+      "label_id": "0:1:1:55:31",
+      "definition_id": "0:1:1:76",
+      "name": "Tige filetee M8x96",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          2.99093370444335e-15,
+          2.09753932614177e-17,
+          8.0000000000003
+        ],
+        [
+          2.0975393261417015e-17,
+          2.2821617300177705e-16,
+          -1.0,
+          48.0000000000013
+        ],
+        [
+          -2.99093370444335e-15,
+          1.0,
+          2.28216173001777e-16,
+          65.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_191",
+      "parent_occurrence_id": "occ_159",
+      "label_id": "0:1:1:55:32",
+      "definition_id": "0:1:1:66",
+      "name": "Hex socket head cap screw M5x0.80 x 14",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          -3.20748394080703e-15,
+          1.71578912572013e-16,
+          8.00000000000134
+        ],
+        [
+          -1.7157891257200948e-16,
+          1.1012027553926505e-15,
+          1.0,
+          19.999999999999698
+        ],
+        [
+          -3.20748394080703e-15,
+          -1.0,
+          1.10120275539265e-15,
+          45.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_192",
+      "parent_occurrence_id": "occ_159",
+      "label_id": "0:1:1:55:33",
+      "definition_id": "0:1:1:59",
+      "name": "Socket button head screw M4x0.7 x 12",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.8660254037844388,
+          -0.4999999999999999,
+          -6.39357233228244e-18,
+          -8.0
+        ],
+        [
+          0.4999999999999999,
+          0.8660254037844388,
+          9.1513255824423e-18,
+          0.0
+        ],
+        [
+          9.613332694687667e-19,
+          -1.1122066598838677e-17,
+          1.0,
+          17.2
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_193",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:139",
+      "definition_id": "0:1:1:77",
+      "name": "17HM19-1684D-B025",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.7022893279343965,
+          0.082399635129437,
+          0.70710678118654,
+          98.0961157713932
+        ],
+        [
+          -0.11653068153464291,
+          -0.9931870922746991,
+          1.66533453693773e-16,
+          -25.9082981244583
+        ],
+        [
+          0.7022893279343816,
+          -0.08239963512943502,
+          0.707106781186555,
+          108.626755656084
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_194",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:140",
+      "definition_id": "0:1:1:17",
+      "name": "Socket button head screw M5x0.8 x 16",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.707106781186547,
+          4.9272158463560436e-17,
+          -0.707106781186548,
+          29.8788334197364
+        ],
+        [
+          3.8765713766560695e-16,
+          1.0,
+          -3.17975782919043e-16,
+          6.749999999999609
+        ],
+        [
+          0.707106781186548,
+          -4.989578231738746e-16,
+          -0.707106781186547,
+          61.2320792837399
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_195",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:141",
+      "definition_id": "0:1:1:27",
+      "name": "Hex socket head cap screw M4x0.70 x 16",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          2.8028114359128012e-15,
+          -0.7071067811865486,
+          0.7071067811865466,
+          85.6006571809403
+        ],
+        [
+          -1.0,
+          -3.198708628201076e-15,
+          7.650653172412135e-16,
+          -17.7500000000015
+        ],
+        [
+          1.7208456881689968e-15,
+          -0.7071067811865466,
+          -0.7071067811865486,
+          198.541782677891
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_196",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:142",
+      "definition_id": "0:1:1:2",
+      "name": "Hex socket head cap screw M3x0.50 x 6",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.35355339059324004,
+          -0.6123724356958221,
+          0.7071067811865406,
+          64.2149891043329
+        ],
+        [
+          0.8660254037844699,
+          -0.4999999999999459,
+          1.609823385706479e-15,
+          19.999999999999797
+        ],
+        [
+          0.35355339059323104,
+          0.6123724356958111,
+          0.7071067811865546,
+          112.102290732122
+        ]
+      ]
+    }
+  ],
+  "external_references": [],
+  "external_resolution_status": "no_external_references",
+  "hierarchy_truncated": false,
+  "validity_checked": true,
+  "errors": [],
+  "assembly_sequence_available": false,
+  "assembly_feasibility": "not_evaluated"
+}

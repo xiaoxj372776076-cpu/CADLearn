@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "policy": "Offline restoration from a checked-in publisher archive; no network, source programs or original replacement",
+  "collection": {
+    "path": "datasets/legacy-local/collection.json",
+    "bytes": 3719908,
+    "sha256": "0a8c4d06af890226355fc7f1f56730365b78314e50ce3a1d6e220de5a62d8229"
+  },
+  "recipes": [
+    {
+      "archive": {
+        "path": "datasets/legacy-local/originals/a1cf81917dbeb55c13b23a490763297f85e4aeef5c0f2c45274a4969b5103b25.zip",
+        "bytes": 32088462,
+        "sha256": "a1cf81917dbeb55c13b23a490763297f85e4aeef5c0f2c45274a4969b5103b25"
+      },
+      "member": "V0.2R1 Master Assembly v63.step",
+      "target": {
+        "path": "datasets/legacy-local/originals/d5a9d40db82c55eee20203608a5a4e784b54b87ae339861af577c5aeb182d61f.step",
+        "bytes": 179234641,
+        "sha256": "d5a9d40db82c55eee20203608a5a4e784b54b87ae339861af577c5aeb182d61f"
+      },
+      "source_url": "https://github.com/VoronDesign/Voron-0/blob/a0d5d1bc91d1b3bc0af6109384d8704f2bf97d10/CAD/V0.2R1_Master_Assembly_STEP.zip",
+      "rights_status": "Repository-level GPL-3.0 declaration; third-party rights and intended reuse remain subject to review"
+    }
+  ]
+}

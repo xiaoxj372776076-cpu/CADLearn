@@ -1,0 +1,50 @@
+# Copyright (C) 2026 Mitsubishi Electric Research Laboratories (MERL)
+#
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+import json
+import os
+
+
+def load_mesh_paths(result_project_folder: str) -> tuple[list[str], list[int]]:
+    """
+    Return a list of object paths and object ids. always sorted.
+    """
+    # 1) gather mesh file paths, sorted by part index
+    mesh_folder = os.path.abspath(os.path.join(result_project_folder, "mesh"))
+    obj_files = [fn for fn in os.listdir(mesh_folder) if fn.startswith("part") and fn.endswith(".obj")]
+    obj_files.sort(key=lambda fn: int(fn[len("part") : -len(".obj")]))
+    part_indices = [int(fn[len("part") : -len(".obj")]) for fn in obj_files]
+
+    obj_paths = [os.path.abspath(os.path.join(mesh_folder, f"part{p}.obj")) for p in part_indices]
+
+    return obj_paths, part_indices
+
+
+def create_order(
+    asap_result_dir,
+    asap_log_dir,
+    ManualPA_dataset_dir,
+    raw_dataset_dir,
+    project_id,
+):
+    mesh_paths, part_indices = load_mesh_paths(os.path.join(asap_result_dir, project_id))
+
+    # copy order info from stats
+    stats_json_path = os.path.join(asap_log_dir, project_id, "stats.json")
+    with open(stats_json_path, "r") as f:
+        stats = json.load(f)
+    disassemble_order = [int(i) for i in stats["sequence"]]
+    first_item = [item for item in part_indices if item not in disassemble_order][-1]
+    disassemble_order.append(first_item)
+    assemble_order = disassemble_order[::-1]
+    assemble_order = [f"{i:03d}" for i in assemble_order]
+    order_json_path = os.path.join(ManualPA_dataset_dir, str(int(project_id)), "order.json")
+    with open(order_json_path, "w") as f:
+        f.write(json.dumps(assemble_order))
+    order_json_path_raw = os.path.join(raw_dataset_dir, project_id, "assemble", "order.json")
+    os.makedirs(os.path.dirname(order_json_path_raw), exist_ok=True)
+    with open(order_json_path_raw, "w") as f:
+        f.write(json.dumps(assemble_order))
+
+    return assemble_order

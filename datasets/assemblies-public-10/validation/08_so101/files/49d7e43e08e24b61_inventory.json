@@ -1,0 +1,243 @@
+{
+  "sha256": "b7f9d59f7991f425fff784eab07f0bf65471903dd6d6177e7cb109bebcd02b35",
+  "size_bytes": 870092,
+  "status": "ok",
+  "read_status": "IFSelect_RetDone",
+  "transfer_status": true,
+  "input_units": {
+    "length": [
+      "millimetre"
+    ],
+    "angle": [
+      "radian"
+    ],
+    "solid_angle": [
+      "steradian"
+    ]
+  },
+  "input_units_scope": "root_file",
+  "output_length_unit": "mm",
+  "step_root_count": 1,
+  "free_shape_count": 1,
+  "assembly_definition_count": 2,
+  "leaf_definition_count": 3,
+  "geometric_leaf_definition_count": 1,
+  "leaf_occurrence_count": 3,
+  "occurrence_count": 5,
+  "definitions": [
+    {
+      "definition_id": "0:1:1:1",
+      "name": "Wrist_Roll_Follower_SO101 v1",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 1,
+      "shells": 1,
+      "faces": 237,
+      "edges": 656,
+      "vertices": 428,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:2",
+      "name": "Wrist_Roll_SO101 v6",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 0,
+      "shells": 0,
+      "faces": 0,
+      "edges": 0,
+      "vertices": 0,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:3",
+      "name": "Wiring_holder v1",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 0,
+      "shells": 0,
+      "faces": 0,
+      "edges": 0,
+      "vertices": 0,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:4",
+      "name": "Wiring_holder v1 (1)",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 0,
+      "shells": 0,
+      "faces": 0,
+      "edges": 0,
+      "vertices": 0,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:5",
+      "name": "SOLID",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 237,
+      "edges": 656,
+      "vertices": 428,
+      "valid": true
+    }
+  ],
+  "occurrences": [
+    {
+      "occurrence_id": "occ_1",
+      "parent_occurrence_id": null,
+      "label_id": "0:1:1:1",
+      "definition_id": "0:1:1:1",
+      "name": "Wrist_Roll_Follower_SO101 v1",
+      "is_reference": false,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_2",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:1",
+      "definition_id": "0:1:1:2",
+      "name": "Wrist_Roll_SO101 v6:1",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          -1.06443647302889e-14,
+          -5.55111512312578e-17,
+          -7.10542735760101e-14
+        ],
+        [
+          1.06443647302889e-14,
+          1.0,
+          -1.13383305418726e-30,
+          -10.7509030098009
+        ],
+        [
+          5.55111512312578e-17,
+          5.429521138835262e-31,
+          1.0,
+          0.949706453478565
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_3",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:2:1",
+      "definition_id": "0:1:1:3",
+      "name": "Wiring_holder v1:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.9135454576426012,
+          -0.40673664307579965,
+          1.0535477472104509e-14,
+          3.124564110770218
+        ],
+        [
+          9.625505989479532e-15,
+          -4.2832142802023535e-15,
+          -1.0,
+          -5.912463579968548
+        ],
+        [
+          0.40673664307579965,
+          0.9135454576426012,
+          2.135044278124501e-18,
+          -6.834992190022205
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_4",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:2:2",
+      "definition_id": "0:1:1:4",
+      "name": "Wiring_holder v1 (1):1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.9135454576426012,
+          0.40673664307579965,
+          1.0535477472104509e-14,
+          36.87543454812498
+        ],
+        [
+          -9.602927570174458e-15,
+          4.33392624025818e-15,
+          -1.0,
+          -5.912463579968188
+        ],
+        [
+          -0.40673664307579965,
+          -0.9135454576426012,
+          -5.3376106953132946e-17,
+          52.83840485111016
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_5",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:2",
+      "definition_id": "0:1:1:5",
+      "name": "=>[0:1:1:5]",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    }
+  ],
+  "external_references": [],
+  "external_resolution_status": "no_external_references",
+  "hierarchy_truncated": false,
+  "validity_checked": true,
+  "errors": [],
+  "assembly_sequence_available": false,
+  "assembly_feasibility": "not_evaluated"
+}

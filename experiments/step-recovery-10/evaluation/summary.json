@@ -1,0 +1,35 @@
+{
+  "experiment_id": "step-recovery-10",
+  "completed_at": "2026-11-30T11:03:12.859912+08:00",
+  "requested_samples": 10,
+  "evaluated_samples": 10,
+  "completed_samples": 10,
+  "failed_samples": 0,
+  "metric_failures": 0,
+  "step_roundtrips_passed": 10,
+  "frozen_programs": 10,
+  "frozen_at": "2026-11-30T10:51:54.016329+08:00",
+  "surface_samples_requested_total": 128,
+  "environment": {
+    "python": "3.12.9",
+    "platform": "macOS-14.8-arm64-arm-64bit",
+    "cadquery": "2.8.0",
+    "cadquery-ocp": "7.9.3.1.1",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "Pillow": "13.0.0"
+  },
+  "evaluator_sha256": {
+    "experiment.py": "7f843732f511ce04392c6b1f8cf7f4ef47642f97e3ef0f768d73746b8b36686f",
+    "geometry.py": "34d45c99f75498ed4a71a9cd13acf4ad369cd61415020fd6b21c1f6b8924fe47",
+    "metrics.py": "eeef4b31f20785b8d63f7bb4ddc90a566538a3c6003431d084b3306667f91f33",
+    "program_policy.py": "5c386ef48e36b379d124d920423065de991b9f19dff7db446d4421fbe2480c3d"
+  },
+  "material_comparisons_completed": 9,
+  "surface_only_samples": 1,
+  "within_tolerance_samples": 10,
+  "full_manufacturing_models_verified": 0,
+  "training_approved": false,
+  "scope": "Independent geometry-only programs in native coordinates; no unique feature-history claim."
+}

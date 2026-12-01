@@ -1,0 +1,28 @@
+{
+  "completed_at": "2026-11-29T05:16:38.252527+08:00",
+  "requested_pairs": 11,
+  "built_models": 11,
+  "comparisons_completed": 11,
+  "step_roundtrips_passed": 11,
+  "standalone_program_rebuilds_passed": 11,
+  "boolean_volume_comparisons": 3,
+  "voxel_occupancy_comparisons": 7,
+  "sampling_fallback_comparisons": 1,
+  "close_single_solid_baselines": 3,
+  "failed_records": 0,
+  "complete_manufacturing_models_verified": 0,
+  "training_approved_models": 0,
+  "samples_per_shape": 5000,
+  "grid_longest_axis_resolution": 64,
+  "thresholds": {
+    "single_solid_iou_at_least": 0.98,
+    "maximum_aligned_bbox_error_mm_at_most": 0.1
+  },
+  "scope": "Drawing-only, manually transcribed parametric baselines. References are used only after build/export freeze for rigid-pose evaluation. No scale fitting, hidden geometry reconstruction or assembly-process labels.",
+  "cadquery_version": "2.8.0",
+  "evaluator_sha256": {
+    "run_validation.py": "994ef7ee7f60d052aae7fb312c118355aa13421055c69b9c1d4b3632039ce475",
+    "geometry.py": "cb70b573c1220b3aec3e702fe38d91df6196df3dcb14780558713622d540e54b",
+    "circular_pose.py": "cfb1661b859c828c63c4b48951132ca7b502bd6d731e25b9ed2d26eecfeca447"
+  }
+}

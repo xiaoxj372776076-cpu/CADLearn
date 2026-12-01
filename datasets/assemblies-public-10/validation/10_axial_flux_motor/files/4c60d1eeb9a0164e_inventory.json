@@ -1,0 +1,1666 @@
+{
+  "sha256": "df9d4086d9c34daf79fb60140d91a8898872d03038d3c1405f3e53cacf5e29b9",
+  "size_bytes": 479110,
+  "status": "ok",
+  "read_status": "IFSelect_RetDone",
+  "transfer_status": true,
+  "input_units": {
+    "length": [
+      "millimetre"
+    ],
+    "angle": [
+      "radian"
+    ],
+    "solid_angle": [
+      "steradian"
+    ]
+  },
+  "input_units_scope": "root_file",
+  "output_length_unit": "mm",
+  "step_root_count": 1,
+  "free_shape_count": 1,
+  "assembly_definition_count": 1,
+  "leaf_definition_count": 9,
+  "geometric_leaf_definition_count": 9,
+  "leaf_occurrence_count": 51,
+  "occurrence_count": 52,
+  "definitions": [
+    {
+      "definition_id": "0:1:1:1",
+      "name": "assembly",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 81,
+      "shells": 81,
+      "faces": 1603,
+      "edges": 3311,
+      "vertices": 1826,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:2",
+      "name": "motor15",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 53,
+      "edges": 150,
+      "vertices": 100,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:3",
+      "name": "core",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 6,
+      "edges": 9,
+      "vertices": 6,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:4",
+      "name": "plate",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 8,
+      "edges": 18,
+      "vertices": 12,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:5",
+      "name": "shaft",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 3,
+      "edges": 3,
+      "vertices": 2,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:6",
+      "name": "shaftmount",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 10,
+      "edges": 21,
+      "vertices": 14,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:7",
+      "name": "DIN 625 T1 - 626 - 6 x 19 x 6",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 7,
+      "shells": 7,
+      "faces": 29,
+      "edges": 75,
+      "vertices": 50,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:8",
+      "name": "coil",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 4,
+      "shells": 4,
+      "faces": 188,
+      "edges": 376,
+      "vertices": 188,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:9",
+      "name": "magnet",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 5,
+      "edges": 8,
+      "vertices": 5,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:10",
+      "name": "ANSI B18.3.4M - M3 x 0.5 x 3(2)",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 15,
+      "edges": 36,
+      "vertices": 24,
+      "valid": true
+    }
+  ],
+  "occurrences": [
+    {
+      "occurrence_id": "occ_1",
+      "parent_occurrence_id": null,
+      "label_id": "0:1:1:1",
+      "definition_id": "0:1:1:1",
+      "name": "assembly",
+      "is_reference": false,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_2",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:1",
+      "definition_id": "0:1:1:2",
+      "name": "motor15:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          7.77156117237609e-16,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          3.46906357300273
+        ],
+        [
+          -7.77156117237609e-16,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_3",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:2",
+      "definition_id": "0:1:1:2",
+      "name": "motor15:2",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          -0.0,
+          -1.27675647831893e-15,
+          0.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          3.46906357300273
+        ],
+        [
+          -1.27675647831893e-15,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_4",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:3",
+      "definition_id": "0:1:1:3",
+      "name": "core:2",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.9989940808148033,
+          -1.8077723551909481e-31,
+          0.044842240097770915,
+          1.56544238458747e-14
+        ],
+        [
+          -1.1162329377419806e-19,
+          -1.0,
+          2.486740392945671e-18,
+          11.2690635730027
+        ],
+        [
+          0.044842240097770915,
+          -2.48924437161573e-18,
+          -0.9989940808148033,
+          20.4999999999999
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_5",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:4",
+      "definition_id": "0:1:1:3",
+      "name": "core:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.9989940808148033,
+          0.0,
+          -0.044842240097770915,
+          2.31201152891588e-14
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -4.33093642699727
+        ],
+        [
+          0.044842240097770915,
+          0.0,
+          0.9989940808148033,
+          -20.5
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_6",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:5",
+      "definition_id": "0:1:1:3",
+      "name": "core:3",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.4606625213201309,
+          2.155748862046549e-18,
+          0.8875753722647898,
+          -17.7535207775809
+        ],
+        [
+          -1.11623293774246e-19,
+          -1.0,
+          2.4867403929456798e-18,
+          11.2690635730027
+        ],
+        [
+          0.8875753722647898,
+          -1.2446221858080682e-18,
+          -0.4606625213201309,
+          10.25
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_7",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:6",
+      "definition_id": "0:1:1:3",
+      "name": "core:4",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.4606625213201309,
+          0.0,
+          -0.8875753722647898,
+          17.753520777581
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -4.33093642699727
+        ],
+        [
+          0.8875753722647898,
+          0.0,
+          0.4606625213201309,
+          -10.25
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_8",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:7",
+      "definition_id": "0:1:1:3",
+      "name": "core:5",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.5383315594946722,
+          2.155748862046757e-18,
+          0.8427331321670191,
+          -17.7535207775809
+        ],
+        [
+          -1.1162329377422191e-19,
+          -1.0,
+          2.4867403929456705e-18,
+          11.2690635730027
+        ],
+        [
+          0.8427331321670191,
+          1.244622185807687e-18,
+          0.5383315594946722,
+          -10.2499999999999
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_9",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:8",
+      "definition_id": "0:1:1:3",
+      "name": "core:6",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.5383315594946722,
+          0.0,
+          -0.8427331321670191,
+          17.7535207775809
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -4.33093642699727
+        ],
+        [
+          0.8427331321670191,
+          0.0,
+          -0.5383315594946722,
+          10.25
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_10",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:9",
+      "definition_id": "0:1:1:3",
+      "name": "core:7",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.9989940808148033,
+          1.800249507145897e-31,
+          -0.04484224009777081,
+          -1.80684609277844e-14
+        ],
+        [
+          -1.1162329377419705e-19,
+          -1.0,
+          2.486740392945671e-18,
+          11.2690635730027
+        ],
+        [
+          -0.04484224009777081,
+          2.48924437161573e-18,
+          0.9989940808148033,
+          -20.4999999999999
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_11",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:10",
+      "definition_id": "0:1:1:3",
+      "name": "core:8",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.9989940808148033,
+          0.0,
+          0.04484224009777081,
+          -2.03175001486305e-14
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -4.33093642699727
+        ],
+        [
+          -0.04484224009777081,
+          0.0,
+          -0.9989940808148033,
+          20.5
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_12",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:11",
+      "definition_id": "0:1:1:3",
+      "name": "core:9",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.4606625213201309,
+          -2.1557488620465833e-18,
+          -0.8875753722647898,
+          17.7535207775809
+        ],
+        [
+          -1.1162329377417206e-19,
+          -1.0,
+          2.4867403929456798e-18,
+          11.2690635730027
+        ],
+        [
+          -0.8875753722647898,
+          1.2446221858080025e-18,
+          0.4606625213201309,
+          -10.25
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_13",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:12",
+      "definition_id": "0:1:1:3",
+      "name": "core:10",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.4606625213201309,
+          0.0,
+          0.8875753722647898,
+          -17.753520777581
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -4.33093642699727
+        ],
+        [
+          -0.8875753722647898,
+          0.0,
+          -0.4606625213201309,
+          10.25
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_14",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:13",
+      "definition_id": "0:1:1:3",
+      "name": "core:11",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.5383315594946722,
+          -2.155748862046722e-18,
+          -0.8427331321670191,
+          17.753520777581
+        ],
+        [
+          -1.1162329377417203e-19,
+          -1.0,
+          2.4867403929456605e-18,
+          11.2690635730027
+        ],
+        [
+          -0.8427331321670191,
+          -1.2446221858077238e-18,
+          -0.5383315594946722,
+          10.2499999999999
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_15",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:14",
+      "definition_id": "0:1:1:3",
+      "name": "core:12",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.5383315594946722,
+          0.0,
+          0.8427331321670191,
+          -17.7535207775809
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -4.33093642699727
+        ],
+        [
+          -0.8427331321670191,
+          0.0,
+          0.5383315594946722,
+          -10.25
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_16",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:15",
+      "definition_id": "0:1:1:4",
+      "name": "plate:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.716894765724866,
+          0.697181393093856,
+          3.5612726761799e-17,
+          5.95512217001346e-16
+        ],
+        [
+          -2.5530577408723447e-17,
+          -2.4828530455661985e-17,
+          1.0,
+          -7.83093642699727
+        ],
+        [
+          0.697181393093856,
+          -0.716894765724866,
+          -1.60237371373018e-31,
+          2.09542822808846e-31
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_17",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:16",
+      "definition_id": "0:1:1:5",
+      "name": "shaft:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.46010933134388193,
+          -0.8878622659006778,
+          -2.64672096445055e-17,
+          0.0
+        ],
+        [
+          -1.2177810132071838e-17,
+          -2.349923672703889e-17,
+          1.0,
+          14.6690635730027
+        ],
+        [
+          -0.8878622659006778,
+          0.46010933134388193,
+          -8.0118685686509e-32,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_18",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:17",
+      "definition_id": "0:1:1:4",
+      "name": "plate:2",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.716894765724866,
+          -0.697181393093856,
+          -2.62944057566132e-17,
+          -2.6467209644504e-18
+        ],
+        [
+          -1.8850321854762835e-17,
+          -1.833197043596962e-17,
+          1.0,
+          14.7690635730027
+        ],
+        [
+          -0.697181393093856,
+          0.716894765724866,
+          -1.50068461266653e-30,
+          1.80127461167254e-31
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_19",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:18",
+      "definition_id": "0:1:1:6",
+      "name": "shaftmount:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.9999028410149436,
+          -0.013939459467443795,
+          8.47596448911267e-19,
+          4.76409773601078e-17
+        ],
+        [
+          -8.475140973005524e-19,
+          1.1815036344415378e-20,
+          1.0,
+          12.8690635730027
+        ],
+        [
+          -0.013939459467443795,
+          -0.9999028410149436,
+          6.74827796920059e-32,
+          2.29917907464939e-31
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_20",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:19",
+      "definition_id": "0:1:1:6",
+      "name": "shaftmount:2",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.9999028410149436,
+          0.013939459467443995,
+          1.18989171159178e-20,
+          5.45224518676788e-16
+        ],
+        [
+          1.1897761029207505e-20,
+          1.6586447284680583e-22,
+          -1.0,
+          -5.93093642699727
+        ],
+        [
+          -0.013939459467443995,
+          0.9999028410149436,
+          2.99436026973663e-33,
+          4.221361995071e-31
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_21",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:20",
+      "definition_id": "0:1:1:7",
+      "name": "DIN 625 - T1 626 - 6 x 19 x 6:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.0,
+          -1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          -4.53093642699728
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_22",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:21",
+      "definition_id": "0:1:1:7",
+      "name": "DIN 625 - T1 626 - 6 x 19 x 6:2",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.0,
+          -1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          5.46906357300273
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_23",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:22",
+      "definition_id": "0:1:1:8",
+      "name": "coil:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          -6.39158459208166e-17,
+          -3.21179544153941e-10,
+          2.28428387316625e-14
+        ],
+        [
+          6.39158459208166e-17,
+          1.0,
+          -2.05284622570614e-26,
+          -3.13093642698948
+        ],
+        [
+          3.21179544153941e-10,
+          -5.1848503954073623e-42,
+          1.0,
+          -20.5
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_24",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:23",
+      "definition_id": "0:1:1:8",
+      "name": "coil:2",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.5000000002781498,
+          3.2589908268624054e-17,
+          0.8660254036238488,
+          -17.7535207775809
+        ],
+        [
+          1.2846367711394096e-16,
+          1.0,
+          -1.1180012324832498e-16,
+          -3.13093642698948
+        ],
+        [
+          -0.8660254036238488,
+          1.6715286947886413e-16,
+          0.5000000002781498,
+          -10.25
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_25",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:24",
+      "definition_id": "0:1:1:8",
+      "name": "coil:3",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.4999999997218499,
+          2.2560141664750494e-16,
+          0.8660254039450288,
+          -17.753520777581
+        ],
+        [
+          2.5755933957200495e-16,
+          1.0,
+          -1.1180012328978798e-16,
+          -3.13093642698948
+        ],
+        [
+          -0.8660254039450288,
+          1.671528694788636e-16,
+          -0.4999999997218499,
+          10.25
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_26",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:25",
+      "definition_id": "0:1:1:8",
+      "name": "coil:4",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          3.22107170836945e-16,
+          3.21179666618621e-10,
+          -2.57664707884473e-14
+        ],
+        [
+          3.22107170836945e-16,
+          1.0,
+          -1.03454250107785e-25,
+          -3.13093642698948
+        ],
+        [
+          -3.21179666618621e-10,
+          2.3637092195264904e-32,
+          -1.0,
+          20.5
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_27",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:26",
+      "definition_id": "0:1:1:8",
+      "name": "coil:5",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.5000000002781498,
+          2.256014166475047e-16,
+          -0.8660254036238488,
+          17.7535207775809
+        ],
+        [
+          2.5755933964382083e-16,
+          1.0,
+          1.1180012312434198e-16,
+          -3.13093642698948
+        ],
+        [
+          0.8660254036238488,
+          -1.6715286947886369e-16,
+          -0.5000000002781498,
+          10.25
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_28",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:27",
+      "definition_id": "0:1:1:8",
+      "name": "coil:6",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.4999999997218499,
+          3.25899082686239e-17,
+          -0.8660254039450288,
+          17.753520777581
+        ],
+        [
+          1.28463677185757e-16,
+          1.0,
+          1.1180012316580498e-16,
+          -3.13093642698948
+        ],
+        [
+          0.8660254039450288,
+          -1.6715286947886423e-16,
+          0.4999999997218499,
+          -10.2499999999999
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_29",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:28",
+      "definition_id": "0:1:1:9",
+      "name": "magnet:2",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.5929247816109879,
+          0.8052578489847598,
+          8.01627783462028e-16,
+          -6.40247693794104
+        ],
+        [
+          -4.75304978442522e-16,
+          -6.455170645970545e-16,
+          1.0,
+          13.2690635730027
+        ],
+        [
+          0.8052578489847598,
+          -0.5929247816109879,
+          -1.62702561701834e-30,
+          -19.4745549129918
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_30",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:29",
+      "definition_id": "0:1:1:9",
+      "name": "magnet:3",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.988664419431499,
+          0.150142151810134,
+          5.59134988534697e-16,
+          -18.2978246987749
+        ],
+        [
+          -4.648992398316922e-16,
+          -6.62742942556094e-16,
+          1.0,
+          13.2690635730027
+        ],
+        [
+          0.150142151810134,
+          -0.988664419431499,
+          -5.85429394291318e-16,
+          -9.24335498035771
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_31",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:30",
+      "definition_id": "0:1:1:9",
+      "name": "magnet:4",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.8052578489847595,
+          -0.5929247816109884,
+          -2.62944057566195e-17,
+          -19.4745549129918
+        ],
+        [
+          -4.697218066134486e-16,
+          -6.822814460077934e-16,
+          1.0,
+          13.2690635730027
+        ],
+        [
+          -0.5929247816109884,
+          -0.8052578489847595,
+          -8.27922189218645e-16,
+          6.40247693794105
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_32",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:31",
+      "definition_id": "0:1:1:9",
+      "name": "magnet:5",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.150142151810134,
+          -0.988664419431499,
+          -6.11723800047935e-16,
+          -9.24335498035771
+        ],
+        [
+          -4.86947684572487e-16,
+          -6.926871846186234e-16,
+          1.0,
+          13.2690635730027
+        ],
+        [
+          -0.988664419431499,
+          -0.150142151810134,
+          -5.85429394291314e-16,
+          18.2978246987749
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_33",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:32",
+      "definition_id": "0:1:1:9",
+      "name": "magnet:6",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.5929247816109879,
+          -0.8052578489847598,
+          -8.54216594975262e-16,
+          6.40247693794104
+        ],
+        [
+          -5.064861880241872e-16,
+          -6.878646178368666e-16,
+          1.0,
+          13.2690635730027
+        ],
+        [
+          -0.8052578489847598,
+          0.5929247816109879,
+          2.16936748935778e-30,
+          19.4745549129918
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_34",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:33",
+      "definition_id": "0:1:1:9",
+      "name": "magnet:7",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.988664419431499,
+          -0.150142151810134,
+          -6.11723800047932e-16,
+          18.2978246987749
+        ],
+        [
+          -5.168919266350171e-16,
+          -6.706387398778286e-16,
+          1.0,
+          13.2690635730027
+        ],
+        [
+          -0.150142151810134,
+          0.988664419431499,
+          5.85429394291318e-16,
+          9.2433549803577
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_35",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:34",
+      "definition_id": "0:1:1:9",
+      "name": "magnet:8",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.8052578489847598,
+          0.5929247816109879,
+          -2.62944057566149e-17,
+          19.4745549129918
+        ],
+        [
+          -5.120693598532603e-16,
+          -6.511002364261277e-16,
+          1.0,
+          13.2690635730027
+        ],
+        [
+          0.5929247816109879,
+          0.8052578489847598,
+          8.27922189218645e-16,
+          -6.40247693794105
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_36",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:35",
+      "definition_id": "0:1:1:9",
+      "name": "magnet:9",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.150142151810134,
+          0.988664419431499,
+          5.591349885347e-16,
+          9.24335498035771
+        ],
+        [
+          -4.948434818942216e-16,
+          -6.406944978152983e-16,
+          1.0,
+          13.2690635730027
+        ],
+        [
+          0.988664419431499,
+          0.150142151810134,
+          5.85429394291314e-16,
+          -18.2978246987749
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_37",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:36",
+      "definition_id": "0:1:1:9",
+      "name": "magnet:10",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.23612346545795906,
+          0.9717230619163694,
+          1.22199918452082e-16,
+          19.4745549129918
+        ],
+        [
+          2.885426822358573e-17,
+          -1.1874447892418775e-16,
+          1.0,
+          -6.33093642699728
+        ],
+        [
+          0.9717230619163693,
+          0.2361234654579591,
+          -1.35585468084861e-31,
+          -6.40247693794105
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_38",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:37",
+      "definition_id": "0:1:1:9",
+      "name": "magnet:11",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.8540764701390106,
+          0.5201474628938297,
+          8.64049058857761e-17,
+          18.2978246987749
+        ],
+        [
+          2.884691525200159e-17,
+          -1.187498521848123e-16,
+          1.0,
+          -6.33093642699728
+        ],
+        [
+          0.5201474628938297,
+          0.8540764701390106,
+          8.64168048028918e-17,
+          9.2433549803577
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_39",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:38",
+      "definition_id": "0:1:1:9",
+      "name": "magnet:12",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.9717230619163694,
+          -0.2361234654579591,
+          -1.18989171157479e-20,
+          6.40247693794106
+        ],
+        [
+          2.8845515384957025e-17,
+          -1.1875885098990577e-16,
+          1.0,
+          -6.33093642699728
+        ],
+        [
+          -0.2361234654579591,
+          0.9717230619163694,
+          1.22211817369198e-16,
+          19.4745549129918
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_40",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:39",
+      "definition_id": "0:1:1:9",
+      "name": "magnet:13",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.5201474628938302,
+          -0.8540764701390103,
+          -8.64287037200076e-17,
+          -9.24335498035769
+        ],
+        [
+          2.8850888645581295e-17,
+          -1.1876620396149e-16,
+          1.0,
+          -6.33093642699728
+        ],
+        [
+          -0.8540764701390103,
+          0.5201474628938302,
+          8.64168048028919e-17,
+          18.2978246987749
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_41",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:40",
+      "definition_id": "0:1:1:9",
+      "name": "magnet:14",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.23612346545795906,
+          -0.9717230619163694,
+          -1.22223716286314e-16,
+          -19.4745549129918
+        ],
+        [
+          2.885988745067497e-17,
+          -1.1876760382853465e-16,
+          1.0,
+          -6.33093642699728
+        ],
+        [
+          -0.9717230619163693,
+          -0.2361234654579591,
+          1.29422492262822e-31,
+          6.40247693794107
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_42",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:41",
+      "definition_id": "0:1:1:9",
+      "name": "magnet:15",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.8540764701390103,
+          -0.5201474628938302,
+          -8.64287037200078e-17,
+          -18.2978246987749
+        ],
+        [
+          2.886724042225908e-17,
+          -1.187622305679103e-16,
+          1.0,
+          -6.33093642699728
+        ],
+        [
+          -0.5201474628938302,
+          -0.8540764701390103,
+          -8.64168048028918e-17,
+          -9.24335498035769
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_43",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:42",
+      "definition_id": "0:1:1:9",
+      "name": "magnet:16",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.9717230619163694,
+          0.2361234654579591,
+          -1.18989171160252e-20,
+          -6.40247693794107
+        ],
+        [
+          2.88686402893037e-17,
+          -1.1875323176281658e-16,
+          1.0,
+          -6.33093642699728
+        ],
+        [
+          0.2361234654579591,
+          -0.9717230619163694,
+          -1.22211817369198e-16,
+          -19.4745549129918
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_44",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:43",
+      "definition_id": "0:1:1:9",
+      "name": "magnet:17",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.5201474628938302,
+          0.8540764701390103,
+          8.64049058857759e-17,
+          9.24335498035769
+        ],
+        [
+          2.8863267028679367e-17,
+          -1.187458787912325e-16,
+          1.0,
+          -6.33093642699728
+        ],
+        [
+          0.8540764701390103,
+          -0.5201474628938302,
+          -8.6416804802892e-17,
+          -18.2978246987749
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_45",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:44",
+      "definition_id": "0:1:1:10",
+      "name": "Broached Hexagon Socket Button Head Cap Screw - Metric M3 x 0.5 x 3:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          7.65373797332954e-17,
+          -0.9999028410149436,
+          0.013939459467444492,
+          5.37671074293649
+        ],
+        [
+          1.0,
+          7.653789622101552e-17,
+          -4.964221612211129e-19,
+          -8.33093642699729
+        ],
+        [
+          -5.705229727485495e-19,
+          0.013939459467444494,
+          0.9999028410149435,
+          5.22886044820392
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_46",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:45",
+      "definition_id": "0:1:1:10",
+      "name": "Broached Hexagon Socket Button Head Cap Screw - Metric M3 x 0.5 x 3:2",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          7.65373797332956e-17,
+          -0.9999028410149436,
+          0.013939459467444492,
+          -5.22886044820392
+        ],
+        [
+          1.0,
+          7.653789622101573e-17,
+          -4.964221612211188e-19,
+          -8.33093642699728
+        ],
+        [
+          -5.705229727485465e-19,
+          0.013939459467444494,
+          0.9999028410149435,
+          5.37671074293649
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_47",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:46",
+      "definition_id": "0:1:1:10",
+      "name": "Broached Hexagon Socket Button Head Cap Screw - Metric M3 x 0.5 x 3:3",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          7.65373797332954e-17,
+          -0.9999028410149436,
+          0.013939459467444492,
+          -5.37671074293649
+        ],
+        [
+          1.0,
+          7.653789622101552e-17,
+          -4.964221612210938e-19,
+          -8.33093642699729
+        ],
+        [
+          -5.705229727485685e-19,
+          0.013939459467444494,
+          0.9999028410149435,
+          -5.22886044820393
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_48",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:47",
+      "definition_id": "0:1:1:10",
+      "name": "Broached Hexagon Socket Button Head Cap Screw - Metric M3 x 0.5 x 3:4",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          7.65373797332956e-17,
+          -0.9999028410149436,
+          0.013939459467444593,
+          5.22886044820392
+        ],
+        [
+          1.0,
+          7.653789622101573e-17,
+          -4.964221612211298e-19,
+          -8.33093642699728
+        ],
+        [
+          -5.705229727485432e-19,
+          0.013939459467444595,
+          0.9999028410149435,
+          -5.37671074293649
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_49",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:48",
+      "definition_id": "0:1:1:10",
+      "name": "Broached Hexagon Socket Button Head Cap Screw - Metric M3 x 0.5 x 3:5",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          3.06614521442027e-16,
+          0.9999028410149436,
+          0.013939459467443295,
+          -5.22886044820391
+        ],
+        [
+          -1.0,
+          3.0657677830446623e-16,
+          4.8445082350886886e-18,
+          15.2690635730027
+        ],
+        [
+          5.705229727510141e-19,
+          -0.013939459467443295,
+          0.9999028410149436,
+          5.37671074293648
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_50",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:49",
+      "definition_id": "0:1:1:10",
+      "name": "Broached Hexagon Socket Button Head Cap Screw - Metric M3 x 0.5 x 3:6",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          3.066145214420269e-16,
+          0.9999028410149436,
+          0.013939459467443195,
+          5.37671074293648
+        ],
+        [
+          -1.0,
+          3.0657677830446613e-16,
+          4.844508235089309e-18,
+          15.2690635730027
+        ],
+        [
+          5.705229727516665e-19,
+          -0.013939459467443195,
+          0.9999028410149436,
+          5.22886044820391
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_51",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:50",
+      "definition_id": "0:1:1:10",
+      "name": "Broached Hexagon Socket Button Head Cap Screw - Metric M3 x 0.5 x 3:7",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          2.7434760734732943e-16,
+          0.4878794944936419,
+          0.8729109913688958,
+          -5.37671074293649
+        ],
+        [
+          -1.0,
+          1.0592361378799448e-16,
+          2.5508860628311394e-16,
+          15.2690635730027
+        ],
+        [
+          3.199061356343896e-17,
+          -0.8729109913688958,
+          0.4878794944936419,
+          -5.22886044820391
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_52",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:51",
+      "definition_id": "0:1:1:10",
+      "name": "Broached Hexagon Socket Button Head Cap Screw - Metric M3 x 0.5 x 3:8",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.135102887140793e-16,
+          -0.4878794944936419,
+          -0.8729109913688958,
+          5.22886044820391
+        ],
+        [
+          -1.0,
+          -8.656587743624151e-17,
+          -8.165388326513289e-17,
+          15.2690635730027
+        ],
+        [
+          -3.572705060075203e-17,
+          0.8729109913688958,
+          -0.4878794944936419,
+          -5.37671074293648
+        ]
+      ]
+    }
+  ],
+  "external_references": [],
+  "external_resolution_status": "no_external_references",
+  "hierarchy_truncated": false,
+  "validity_checked": true,
+  "errors": [],
+  "assembly_sequence_available": false,
+  "assembly_feasibility": "not_evaluated"
+}

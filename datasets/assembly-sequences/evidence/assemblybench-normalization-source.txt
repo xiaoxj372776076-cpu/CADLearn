@@ -1,0 +1,269 @@
+# Copyright (C) 2026 Mitsubishi Electric Research Laboratories (MERL)
+#
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+import json
+import os
+import random
+
+import numpy as np
+from geometry.mesh_utils import mat_to_pose10dof, pose10dof_to_mat, save_point_cloud_as_ply
+
+random.seed(42)
+np.random.seed(42)
+
+
+def _pca_canonical(points: np.ndarray):
+    """Return R (3x3) and mu (3,), with stable axis directions."""
+    mu = points.mean(axis=0)
+    X = points - mu
+    U, S, Vt = np.linalg.svd(X, full_matrices=False)
+    R = Vt.copy()  # rows are axes so that x' = R @ (x - mu)
+
+    # Deterministic sign disambiguation:
+    # For each axis j, make the average projection non-negative.
+    proj = X @ R.T  # (N,3)
+    for j in range(3):
+        if proj[:, j].mean() < 0:  # or use sum() for same effect
+            R[j, :] *= -1.0
+            proj[:, j] *= -1.0
+
+    # Enforce right-handed basis
+    if np.linalg.det(R) < 0:
+        R[2, :] *= -1.0  # flip the last axis
+
+    return R.astype(np.float32), mu.astype(np.float32)
+
+
+def process_obj_to_normalized_pointcloud(
+    filepath,
+    scaling_factor=1.0,
+    n_random=10_000,
+    n_fps=1_000,
+    seed=None,
+):
+    """
+    Parameters
+    ----------
+    filepath : str
+        Path to an OBJ file.
+    scaling_factor : float
+        Isotropic scale applied AFTER centering and PCA rotation.
+        I.e., x_norm = s * (R @ (x - mu)). Default 1.0 (no scaling).
+    n_random : int
+        Number of vertices to randomly pre-sample from the mesh.
+    n_fps : int
+        Number of points to sample via FPS from the random subset.
+    seed : int or None
+        Optional random seed for reproducibility.
+
+    Returns
+    -------
+    normalized_points : np.ndarray, shape (n_fps, 3), dtype float32
+        Point cloud centered at origin, aligned to PCA axes, and scaled by `scaling_factor`.
+    T_input_to_normalized : np.ndarray, shape (4, 4), dtype float32
+        Homogeneous transform (column-vector convention) mapping original points to the
+        normalized-and-scaled space:
+            x_h = np.r_[x, 1]
+            x_norm = (T_input_to_normalized @ x_h)[:3]
+        With scaling: x_norm = s * (R @ (x - mu)) = (sR) @ x + (s * (-R @ mu)).
+    """
+    _rng = np.random.default_rng(seed)
+
+    # 1) Load vertices
+    import open3d as o3d
+
+    o3m = o3d.io.read_triangle_mesh(filepath)
+    pcd_rand = o3m.sample_points_poisson_disk(n_random)
+
+    # 2) FPS via Open3D
+    k = min(n_fps, len(pcd_rand.points))
+    pcd_fps = pcd_rand.farthest_point_down_sample(k)
+    P = np.asarray(pcd_fps.points)  # (k, 3)
+    non_downsampled_pts = np.asarray(pcd_rand.points)
+
+    # 4) PCA canonicalization (center at origin + align axes)
+    R, mu = _pca_canonical(non_downsampled_pts)  # x' = R @ (x - mu)
+
+    # 5) Apply scaling after rotation/centering
+    s = np.float32(scaling_factor)
+    P_norm = s * ((P - mu) @ R.T)  # (n_fps, 3)
+
+    # 6) Build 4x4 homogeneous transform from input -> normalized (with scale)
+    T = np.eye(4, dtype=np.float32)
+    T[:3, :3] = s * R.astype(np.float32, copy=False)
+    T[:3, 3] = s * (-R @ mu).astype(np.float32, copy=False)
+
+    return P_norm.astype(np.float32, copy=False), T
+
+
+def normalize_obj_with_transform(input_path, output_path, transform):
+    """
+    Apply a 4x4 homogeneous transform to all vertices in an OBJ file,
+    and write a new normalized OBJ file.
+
+    Parameters
+    ----------
+    input_path : str
+        Path to the original OBJ file.
+    output_path : str
+        Path where the normalized OBJ file will be written.
+    transform : np.ndarray, shape (4, 4)
+        Transformation matrix (from input to normalized coordinates).
+        Convention: x_norm = (transform @ [x; 1])[:3]
+    """
+    if transform.shape != (4, 4):
+        raise ValueError("Transform must be a 4x4 matrix.")
+
+    vertices = []
+    other_lines = []
+
+    # Read vertices + all other content (faces, etc.)
+    with open(input_path, "r", encoding="utf-8", errors="ignore") as f:
+        for line in f:
+            if line.startswith("v "):  # vertex line
+                parts = line.strip().split()
+                if len(parts) >= 4:
+                    v = np.array([float(parts[1]), float(parts[2]), float(parts[3]), 1.0], dtype=np.float32)
+                    vertices.append(v)
+            else:
+                other_lines.append(line.rstrip("\n"))
+
+    if not vertices:
+        raise ValueError("No vertices found in OBJ file.")
+
+    V = np.stack(vertices, axis=0)  # (N,4)
+    V_trans = (transform @ V.T).T  # (N,4)
+    V_trans = V_trans[:, :3] / V_trans[:, 3:4]  # handle homogeneous division
+
+    # Write new OBJ file
+    with open(output_path, "w", encoding="utf-8") as f:
+        # Write transformed vertices
+        for v in V_trans:
+            f.write(f"v {v[0]:.6f} {v[1]:.6f} {v[2]:.6f}\n")
+        # Write other lines (faces, normals, etc.)
+        for line in other_lines:
+            f.write(line + "\n")
+
+
+def normalization_pipeline(
+    raw_dataset_dir="AssembleFromManual/outputs/dataset",
+    ManualPA_working_dir="AssembleFromManual/outputs/ManualPA",
+    mesh_dir=None,
+    project_id="00161",
+    cam_name="cam_1",
+    use_existing_norm_matrix=False,
+) -> None:
+
+    norm_mat_dict_path = os.path.join(raw_dataset_dir, project_id, "assemble/pose", cam_name, "norm_mats.json")
+    unnorm_pose_dict_path = os.path.join(raw_dataset_dir, project_id, "assemble/pose", cam_name, "poses_unnorm.json")
+    norm_pose_dict_path = os.path.join(ManualPA_working_dir, str(int(project_id)), "poses.json")
+    unnorm_motion_json_path = os.path.join(
+        raw_dataset_dir, project_id, "assemble/pose", cam_name, "motions_unnorm.json"
+    )
+    norm_motion_json_path = os.path.join(ManualPA_working_dir, str(int(project_id)), "motions.json")
+    norm_obj_dir = os.path.join(ManualPA_working_dir, str(int(project_id)), "objs_normalized")
+    norm_pts_dir = os.path.join(ManualPA_working_dir, str(int(project_id)), "point_clouds_normalized")
+    os.makedirs(norm_pts_dir, exist_ok=True)
+    os.makedirs(norm_obj_dir, exist_ok=True)
+
+    with open(unnorm_pose_dict_path, "r") as f:
+        pose_dict = json.load(f)
+
+    final_stage = pose_dict[str(len(pose_dict) - 1)]
+
+    if use_existing_norm_matrix and os.path.exists(norm_mat_dict_path):
+        with open(norm_mat_dict_path, "r") as f:
+            norm_mat_dict = json.load(f)
+        # convert lists to np arrays
+        norm_mat_dict = {k: np.array(v, dtype=np.float64) for k, v in norm_mat_dict.items()}
+    else:
+        norm_mat_dict = {}
+        # calculate normalized mesh, point cloud, and norm mat
+        for part_name, part_pose in final_stage.items():
+            scaling_factor = part_pose[-1]
+            input_cad = os.path.join(mesh_dir, f"{part_name}.obj")
+            if not os.path.exists(input_cad):
+                input_cad = os.path.join(mesh_dir, f"{int(part_name):03d}.obj")
+            if not os.path.exists(input_cad):
+                raise FileNotFoundError(f"CAD file not found: {input_cad}")
+
+            part_id = int(part_name.split("part")[-1])
+            output_cad_path = os.path.join(norm_obj_dir, f"{part_id:03d}.obj")
+            output_pts_path = os.path.join(norm_pts_dir, f"{part_id:03d}.ply")
+
+            # Calculate transformation mat
+            norm_pts, norm_mat = process_obj_to_normalized_pointcloud(input_cad, scaling_factor=scaling_factor)
+            # save normalized point cloud
+            save_point_cloud_as_ply(norm_pts, output_pts_path)
+
+            # Normalize and save the mesh
+            normalize_obj_with_transform(input_cad, output_cad_path, norm_mat)
+            # Record the transform mat
+            norm_mat_dict[part_name] = norm_mat
+
+    # apply norm mat to assemble mat
+    updated_pose_dict = {}
+    for step_name, step_info in pose_dict.items():
+        updated_step = {}
+        for part_name, part_pose in step_info.items():
+            # part_pose is 10 DoF: [tx, ty, tz, qx, qy, qz, qw, sx, sy, sz]
+            part_pose_list = part_pose if isinstance(part_pose, list) else list(part_pose)
+            # part_pose_list is WXYZ format, need to convert to XYZW
+            tx, ty, tz, qw, qx, qy, qz, sx, sy, sz = part_pose_list
+            xyzw_pose_list = [tx, ty, tz, qx, qy, qz, qw, sx, sy, sz]
+            part_mat = pose10dof_to_mat(xyzw_pose_list)  # 4x4
+
+            if part_name not in norm_mat_dict:
+                # If a part didn't appear in final_stage (edge case), skip normalization adjustment
+                trans_mat = part_mat
+            else:
+                norm_mat = norm_mat_dict[part_name].astype(np.float64)  # 4x4 matrix
+                trans_mat = part_mat @ np.linalg.inv(norm_mat)
+
+            # Decompose back to 7-DoF
+            part_id = int(part_name.split("part")[-1])
+            xyzw_pose = mat_to_pose10dof(trans_mat)[:7]
+
+            # Convert to wxyz pose
+            tx, ty, tz, qx, qy, qz, qw = xyzw_pose
+            updated_step[f"{part_id:03d}"] = [tx, ty, tz, qw, qx, qy, qz]
+
+        updated_pose_dict[step_name] = updated_step
+
+    # save the new pose_dict
+    with open(norm_pose_dict_path, "w") as f:
+        json.dump({"0": updated_pose_dict}, f)
+
+    # save normalization mat dict
+    if not use_existing_norm_matrix:
+        with open(norm_mat_dict_path, "w") as f:
+            json.dump({k: v.tolist() for k, v in norm_mat_dict.items()}, f)
+
+    # apply norm mat to motion data
+    if os.path.exists(unnorm_motion_json_path):
+        with open(unnorm_motion_json_path, "r") as f:
+            motion_dict = json.load(f)
+
+        updated_motion_dict = {}
+        for part_name, frames in motion_dict.items():
+
+            norm_mat = norm_mat_dict[part_name].astype(np.float64)  # 4x4 matrix
+            updated_frames = []
+            for frame in frames:
+                part_pose_list = frame if isinstance(frame, list) else list(frame)
+                # part_pose_list is WXYZ format, need to convert to XYZW
+                tx, ty, tz, qw, qx, qy, qz, sx, sy, sz = part_pose_list
+                xyzw_pose_list = [tx, ty, tz, qx, qy, qz, qw, sx, sy, sz]
+                part_mat = pose10dof_to_mat(xyzw_pose_list)  # 4x4
+                trans_mat = part_mat @ np.linalg.inv(norm_mat)
+                xyzw_pose = mat_to_pose10dof(trans_mat)[:7]
+                # Convert to wxyz pose
+                tx, ty, tz, qx, qy, qz, qw = xyzw_pose
+                updated_frames.append([tx, ty, tz, qw, qx, qy, qz])
+            part_id = int(part_name.split("part")[-1])
+            updated_motion_dict[f"{part_id:03d}"] = updated_frames
+
+        # Save the updated motion dictionary
+        with open(norm_motion_json_path, "w") as f:
+            json.dump(updated_motion_dict, f)

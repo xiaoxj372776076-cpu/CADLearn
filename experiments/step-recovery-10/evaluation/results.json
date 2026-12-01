@@ -1,0 +1,2448 @@
+[
+  {
+    "id": "00_ball_knob",
+    "family": "ball_knob",
+    "title": "球头手柄",
+    "source_row_index": 16567,
+    "source_kind": "synthetic_cadquery_exported_to_step",
+    "input_step": "inputs/original/00_ball_knob.step",
+    "input_sha256": "4e9feda81ffbc2d553fa07ddabc628704cacc3ebf55094822f4e3b3b3bfa0bac",
+    "input_bytes": 9386,
+    "program_path": "models/00_ball_knob.py",
+    "status": "completed",
+    "frozen_program": {
+      "id": "00_ball_knob",
+      "program_path": "models/00_ball_knob.py",
+      "frozen_path": "outputs/frozen/00_ball_knob.py",
+      "program_sha256": "dadb4d0393feb7fbe3091999e55e3a474cb9ff467dc62ff7ea43bda0fe867f27",
+      "code_lines": 33,
+      "source_policy": {
+        "passed": true,
+        "sha256": "dadb4d0393feb7fbe3091999e55e3a474cb9ff467dc62ff7ea43bda0fe867f27",
+        "line_count": 33,
+        "scope": "Static source audit and trusted independent reconstruction; not an adversarial sandbox."
+      }
+    },
+    "built_before_reference_at": "2026-11-30T11:01:31.961011+08:00",
+    "evaluated_at": "2026-11-30T11:01:32.882692+08:00",
+    "duration_seconds": 1.038,
+    "parameters": {
+      "ball_radius": 14.71,
+      "stem_radius": 5.3,
+      "stem_length": 58.84,
+      "stem_bottom_z": -73.55
+    },
+    "recovery_notes": {
+      "method": "Analytic sphere and coaxial cylinder measured from STEP surfaces.",
+      "observations": "The input contains two solids, not one fused solid. The stem top is z=-14.71, exactly the sphere's bottom pole.",
+      "assumptions": "Dimensions are retained in the input's native coordinates and units.",
+      "limitations": "Point contact is intentional in this replica; it is not a mechanically joined knob. Geometry does not identify a unique feature history."
+    },
+    "builder_statistics": {
+      "valid": true,
+      "root_type": "COMPOUND",
+      "closed": true,
+      "solids": 2,
+      "faces": 4,
+      "edges": 4,
+      "vertices": 4,
+      "component_count": 2,
+      "bounds_mm": {
+        "min": [
+          -14.71,
+          -14.71,
+          -73.55
+        ],
+        "max": [
+          14.71,
+          14.71,
+          14.71
+        ],
+        "size": [
+          29.42,
+          29.42,
+          88.25999999999999
+        ]
+      },
+      "material_volume_mm3": 18525.43492139145,
+      "component_volume_sum_mm3": 18525.43492139145,
+      "union_component_count": 2,
+      "material_volume_status": "ok",
+      "material_volume_reason": null
+    },
+    "step_roundtrip": {
+      "passed": true,
+      "maximum_bbox_coordinate_error_mm": 0.0
+    },
+    "artifacts": {
+      "step": "outputs/00_ball_knob/reconstructed.step",
+      "stl": "outputs/00_ball_knob/reconstructed.stl",
+      "step_sha256": "2fc5f457792554eb97f46cbc4555d90e8a92289d6a9869a670ab4563c26110e2",
+      "stl_sha256": "2fba2b07abfaebb5066e6876c3267b3294c83004cbdc7ee4d43739e545756852"
+    },
+    "metrics": {
+      "coordinate_policy": "native_mm_no_registration_no_scaling",
+      "reference": {
+        "valid": true,
+        "root_type": "COMPOUND",
+        "closed": true,
+        "solids": 2,
+        "faces": 4,
+        "edges": 4,
+        "vertices": 4,
+        "component_count": 2,
+        "bounds_mm": {
+          "min": [
+            -14.71,
+            -14.71,
+            -73.55
+          ],
+          "max": [
+            14.71,
+            14.71,
+            14.71
+          ],
+          "size": [
+            29.42,
+            29.42,
+            88.25999999999999
+          ]
+        },
+        "material_volume_mm3": 18525.43492139147,
+        "component_volume_sum_mm3": 18525.43492139145,
+        "union_component_count": 2,
+        "material_volume_status": "ok",
+        "material_volume_reason": null
+      },
+      "reconstructed": {
+        "valid": true,
+        "root_type": "COMPOUND",
+        "closed": true,
+        "solids": 2,
+        "faces": 4,
+        "edges": 4,
+        "vertices": 4,
+        "component_count": 2,
+        "bounds_mm": {
+          "min": [
+            -14.71,
+            -14.71,
+            -73.55
+          ],
+          "max": [
+            14.71,
+            14.71,
+            14.71
+          ],
+          "size": [
+            29.42,
+            29.42,
+            88.25999999999999
+          ]
+        },
+        "material_volume_mm3": 18525.43492139147,
+        "component_volume_sum_mm3": 18525.43492139145,
+        "union_component_count": 2,
+        "material_volume_status": "ok",
+        "material_volume_reason": null
+      },
+      "status": "ok",
+      "bbox_max_coordinate_error_mm": 0.0,
+      "relative_volume_error": 0.0,
+      "reference_union_volume_mm3": 18525.43492139147,
+      "reconstructed_union_volume_mm3": 18525.43492139147,
+      "intersection_volume_mm3": 18525.434921391483,
+      "union_volume_mm3": 18525.434921391454,
+      "iou": 1.0000000000000016,
+      "reconstructed_minus_reference_mm3": 0.0,
+      "reference_minus_reconstructed_mm3": 0.0,
+      "symmetric_difference_volume_mm3": 0.0,
+      "boolean_status": "ok",
+      "boolean_method": "component_pair_common_and_positive_intersection_local_cuts",
+      "boolean_equivalence": "within_kernel_tolerance",
+      "intersection_topology": {
+        "root_type": "COMPOUND",
+        "solids": 2,
+        "faces": 4,
+        "reconstructed_union_component_count": 2,
+        "reference_union_component_count": 2,
+        "counting_scope": "aggregate of component-pair Common results, including zero-volume contacts",
+        "positive_volume_pairs": 2,
+        "pair_results": [
+          {
+            "reconstructed_component": 1,
+            "reference_component": 1,
+            "root_type": "COMPOUND",
+            "solids": 1,
+            "faces": 3,
+            "edges": 3,
+            "vertices": 3,
+            "material_volume_mm3": 5192.473346698638
+          },
+          {
+            "reconstructed_component": 1,
+            "reference_component": 2,
+            "root_type": "COMPOUND",
+            "solids": 0,
+            "faces": 0,
+            "edges": 0,
+            "vertices": 0,
+            "material_volume_mm3": 0.0
+          },
+          {
+            "reconstructed_component": 2,
+            "reference_component": 1,
+            "root_type": "COMPOUND",
+            "solids": 0,
+            "faces": 0,
+            "edges": 0,
+            "vertices": 0,
+            "material_volume_mm3": 0.0
+          },
+          {
+            "reconstructed_component": 2,
+            "reference_component": 2,
+            "root_type": "COMPOUND",
+            "solids": 1,
+            "faces": 1,
+            "edges": 1,
+            "vertices": 2,
+            "material_volume_mm3": 13332.961574692845
+          }
+        ],
+        "method": "component_pair_common_and_positive_intersection_local_cuts",
+        "component_policy": "non-overlapping Solid components of exact material unions"
+      },
+      "surface_status": "ok",
+      "surface_distance_mm": {
+        "max": 1.8829382497642657e-14,
+        "rms": 2.568756030765248e-15,
+        "p95": 2.5219419200973697e-15,
+        "count": 128
+      },
+      "surface_sampling": {
+        "method": "deterministic unique tessellation vertices to opposite exact BRep",
+        "mesh_tolerance_mm": 0.12,
+        "requested_count_total": 128,
+        "is_hausdorff": false,
+        "area_weighted": false,
+        "reconstructed_to_reference": {
+          "max": 1.8829382497642657e-14,
+          "rms": 2.568756030765248e-15,
+          "p95": 2.4415547304724337e-15,
+          "count": 64
+        },
+        "reference_to_reconstructed": {
+          "max": 1.8829382497642657e-14,
+          "rms": 2.568756030765248e-15,
+          "p95": 2.4415547304724337e-15,
+          "count": 64
+        },
+        "reconstructed_available_vertices": 4254,
+        "reference_available_vertices": 4254
+      },
+      "classification": "within_tolerance",
+      "within_tolerance": true,
+      "tolerances": {
+        "bbox_mm": 0.01,
+        "sampled_surface_mm": 0.01,
+        "relative_volume": 0.0001,
+        "iou_min": 0.9999
+      },
+      "qualification": "Numerical geometry comparison only; not manufacturing approval or proof of original feature history",
+      "errors": []
+    },
+    "source_integrity": {
+      "program_unchanged": true,
+      "input_unchanged": true
+    },
+    "evaluator_sha256": {
+      "experiment.py": "7f843732f511ce04392c6b1f8cf7f4ef47642f97e3ef0f768d73746b8b36686f",
+      "geometry.py": "34d45c99f75498ed4a71a9cd13acf4ad369cd61415020fd6b21c1f6b8924fe47",
+      "metrics.py": "eeef4b31f20785b8d63f7bb4ddc90a566538a3c6003431d084b3306667f91f33",
+      "program_policy.py": "5c386ef48e36b379d124d920423065de991b9f19dff7db446d4421fbe2480c3d"
+    }
+  },
+  {
+    "id": "01_bolt",
+    "family": "bolt",
+    "title": "六角头螺栓",
+    "source_row_index": 2250,
+    "source_kind": "synthetic_cadquery_exported_to_step",
+    "input_step": "inputs/original/01_bolt.step",
+    "input_sha256": "bdf3584ff744123829321cf5deb2adc7b0e3d498e96f7ecebd624c5b72017a7f",
+    "input_bytes": 43347,
+    "program_path": "models/01_bolt.py",
+    "status": "completed",
+    "frozen_program": {
+      "id": "01_bolt",
+      "program_path": "models/01_bolt.py",
+      "frozen_path": "outputs/frozen/01_bolt.py",
+      "program_sha256": "e2e6e3d2e12e78fddd6a64df4613ac43769449709772afab94c23c1badc3f1a0",
+      "code_lines": 35,
+      "source_policy": {
+        "passed": true,
+        "sha256": "e2e6e3d2e12e78fddd6a64df4613ac43769449709772afab94c23c1badc3f1a0",
+        "line_count": 35,
+        "scope": "Static source audit and trusted independent reconstruction; not an adversarial sandbox."
+      }
+    },
+    "built_before_reference_at": "2026-11-30T11:01:36.329007+08:00",
+    "evaluated_at": "2026-11-30T11:01:36.890867+08:00",
+    "duration_seconds": 0.723,
+    "parameters": {
+      "shank_radius": 3.21,
+      "shank_length": 32.1,
+      "head_corner_diameter": 12.36,
+      "head_height": 4.28,
+      "top_chamfer": 0.64
+    },
+    "recovery_notes": {
+      "method": "Cylinder plus a six-sided prism with a 45-degree top chamfer.",
+      "observations": "Shank z=0..32.1; head z=32.1..36.38; head flats end at z=35.74. A hex vertex lies on +X.",
+      "assumptions": "The head diameter is across corners, not across flats.",
+      "limitations": "No helical or cosmetic thread is present in the input geometry. This does not establish the original feature history."
+    },
+    "builder_statistics": {
+      "valid": true,
+      "root_type": "COMPOUND",
+      "closed": true,
+      "solids": 1,
+      "faces": 16,
+      "edges": 33,
+      "vertices": 20,
+      "component_count": 1,
+      "bounds_mm": {
+        "min": [
+          -6.180000000000001,
+          -5.352036995387834,
+          0.0
+        ],
+        "max": [
+          6.180000000000001,
+          5.352036995387833,
+          36.379999999999995
+        ],
+        "size": [
+          12.360000000000001,
+          10.704073990775667,
+          36.379999999999995
+        ]
+      },
+      "material_volume_mm3": 1456.5175159118826,
+      "component_volume_sum_mm3": 1456.5175159118826,
+      "union_component_count": 1,
+      "material_volume_status": "ok",
+      "material_volume_reason": null
+    },
+    "step_roundtrip": {
+      "passed": true,
+      "maximum_bbox_coordinate_error_mm": 1.2470025012589758e-12
+    },
+    "artifacts": {
+      "step": "outputs/01_bolt/reconstructed.step",
+      "stl": "outputs/01_bolt/reconstructed.stl",
+      "step_sha256": "938cad4676124a5d54ef99cbb41c5ca971843412e0d0880b02afe7a1f4910280",
+      "stl_sha256": "92cf6ccd0500b2dd4798fed45eb4c7ebdc984903ce7d11d7ac452c93d8e39921"
+    },
+    "metrics": {
+      "coordinate_policy": "native_mm_no_registration_no_scaling",
+      "reference": {
+        "valid": true,
+        "root_type": "SOLID",
+        "closed": true,
+        "solids": 1,
+        "faces": 16,
+        "edges": 33,
+        "vertices": 20,
+        "component_count": 1,
+        "bounds_mm": {
+          "min": [
+            -6.180000000001247,
+            -5.352036995388003,
+            0.0
+          ],
+          "max": [
+            6.180000000001248,
+            5.3520369953880005,
+            36.38000000000005
+          ],
+          "size": [
+            12.360000000002493,
+            10.704073990776003,
+            36.38000000000005
+          ]
+        },
+        "material_volume_mm3": 1456.5175159119158,
+        "component_volume_sum_mm3": 1456.5175159119158,
+        "union_component_count": 1,
+        "material_volume_status": "ok",
+        "material_volume_reason": null
+      },
+      "reconstructed": {
+        "valid": true,
+        "root_type": "SOLID",
+        "closed": true,
+        "solids": 1,
+        "faces": 16,
+        "edges": 33,
+        "vertices": 20,
+        "component_count": 1,
+        "bounds_mm": {
+          "min": [
+            -6.180000000001247,
+            -5.352036995388003,
+            0.0
+          ],
+          "max": [
+            6.180000000001248,
+            5.3520369953880005,
+            36.38000000000005
+          ],
+          "size": [
+            12.360000000002493,
+            10.704073990776003,
+            36.38000000000005
+          ]
+        },
+        "material_volume_mm3": 1456.5175159119158,
+        "component_volume_sum_mm3": 1456.5175159119158,
+        "union_component_count": 1,
+        "material_volume_status": "ok",
+        "material_volume_reason": null
+      },
+      "status": "ok",
+      "bbox_max_coordinate_error_mm": 0.0,
+      "relative_volume_error": 0.0,
+      "reference_union_volume_mm3": 1456.5175159119158,
+      "reconstructed_union_volume_mm3": 1456.5175159119158,
+      "intersection_volume_mm3": 1456.5175159119158,
+      "union_volume_mm3": 1456.5175159119158,
+      "iou": 1.0,
+      "reconstructed_minus_reference_mm3": 0.0,
+      "reference_minus_reconstructed_mm3": 0.0,
+      "symmetric_difference_volume_mm3": 0.0,
+      "boolean_status": "ok",
+      "boolean_method": "single_solid_common_and_bidirectional_cuts",
+      "boolean_equivalence": "within_kernel_tolerance",
+      "intersection_topology": {
+        "root_type": "COMPOUND",
+        "solids": 1,
+        "faces": 16,
+        "reconstructed_union_component_count": 1,
+        "reference_union_component_count": 1,
+        "method": "single_solid_common_and_bidirectional_cuts",
+        "component_policy": "non-overlapping Solid components of exact material unions"
+      },
+      "surface_status": "ok",
+      "surface_distance_mm": {
+        "max": 1.1404210908949608e-14,
+        "rms": 1.4389732493203971e-15,
+        "p95": 4.440892098500626e-16,
+        "count": 128
+      },
+      "surface_sampling": {
+        "method": "deterministic unique tessellation vertices to opposite exact BRep",
+        "mesh_tolerance_mm": 0.12,
+        "requested_count_total": 128,
+        "is_hausdorff": false,
+        "area_weighted": false,
+        "reconstructed_to_reference": {
+          "max": 1.1404210908949608e-14,
+          "rms": 1.4389732493203971e-15,
+          "p95": 4.440892098500626e-16,
+          "count": 64
+        },
+        "reference_to_reconstructed": {
+          "max": 1.1404210908949608e-14,
+          "rms": 1.4389732493203971e-15,
+          "p95": 4.440892098500626e-16,
+          "count": 64
+        },
+        "reconstructed_available_vertices": 270,
+        "reference_available_vertices": 270
+      },
+      "classification": "within_tolerance",
+      "within_tolerance": true,
+      "tolerances": {
+        "bbox_mm": 0.01,
+        "sampled_surface_mm": 0.01,
+        "relative_volume": 0.0001,
+        "iou_min": 0.9999
+      },
+      "qualification": "Numerical geometry comparison only; not manufacturing approval or proof of original feature history",
+      "errors": []
+    },
+    "source_integrity": {
+      "program_unchanged": true,
+      "input_unchanged": true
+    },
+    "evaluator_sha256": {
+      "experiment.py": "7f843732f511ce04392c6b1f8cf7f4ef47642f97e3ef0f768d73746b8b36686f",
+      "geometry.py": "34d45c99f75498ed4a71a9cd13acf4ad369cd61415020fd6b21c1f6b8924fe47",
+      "metrics.py": "eeef4b31f20785b8d63f7bb4ddc90a566538a3c6003431d084b3306667f91f33",
+      "program_policy.py": "5c386ef48e36b379d124d920423065de991b9f19dff7db446d4421fbe2480c3d"
+    }
+  },
+  {
+    "id": "02_helical_gear",
+    "family": "helical_gear",
+    "title": "斜齿轮轮廓",
+    "source_row_index": 1000,
+    "source_kind": "synthetic_cadquery_exported_to_step",
+    "input_step": "inputs/original/02_helical_gear.step",
+    "input_sha256": "6ed00cfb3bfb3286c2ebf35108ac90dcae2fd21882a2a5eacfec2d20d096b47a",
+    "input_bytes": 1548738,
+    "program_path": "models/02_helical_gear.py",
+    "status": "completed",
+    "frozen_program": {
+      "id": "02_helical_gear",
+      "program_path": "models/02_helical_gear.py",
+      "frozen_path": "outputs/frozen/02_helical_gear.py",
+      "program_sha256": "0f3fb49f01a5112452bd06a0c497f93c0f2e555ecfc6c285c47c4bf7de8254b5",
+      "code_lines": 145,
+      "source_policy": {
+        "passed": true,
+        "sha256": "0f3fb49f01a5112452bd06a0c497f93c0f2e555ecfc6c285c47c4bf7de8254b5",
+        "line_count": 145,
+        "scope": "Static source audit and trusted independent reconstruction; not an adversarial sandbox."
+      }
+    },
+    "built_before_reference_at": "2026-11-30T11:01:40.934286+08:00",
+    "evaluated_at": "2026-11-30T11:02:44.906689+08:00",
+    "duration_seconds": 65.164,
+    "parameters": {
+      "axis": "X",
+      "width": 11.65,
+      "tooth_count": 26,
+      "pitch_radius": 22.75,
+      "tip_radius": 24.5,
+      "root_radius": 20.9504,
+      "pressure_angle_degrees": 20.0,
+      "involute_segments": 5,
+      "coordinate_decimals": 3,
+      "end_rotation_degrees": 10.68,
+      "loft_vertex_shift": -13,
+      "satellite_hole_radius": 2.16,
+      "satellite_hole_pitch_radius": 15.8,
+      "bore_radius": 2.205,
+      "keyway_width": 0.83,
+      "keyway_top_z": 2.7055
+    },
+    "recovery_notes": {
+      "method": "Profile-based recovery from STEP end vertices: a compact involute-compatible fit generates 14 straight-edge vertices per tooth, repeated 26 times. The measured endpoint correspondence defines a ruled two-section loft.",
+      "observations": [
+        "The X-axis end faces are at x=0 and x=11.65; each outer wire has 364 line edges.",
+        "A pitch radius of 22.75, pressure angle of 20 degrees, and five involute segments reproduce all non-root start vertices after rounding to 0.001.",
+        "Root radius values in [20.9502769733, 20.9505] reproduce all quantized root vertices; 20.9504 is a representative fit inside that interval.",
+        "The end contour is the rounded start contour rotated by 10.68 degrees, then rounded again to 0.001. Both recovered endpoint vertex sets match STEP.",
+        "Every lateral outer face is a degree-(1,1) B-spline with two by two poles. Its end vertex is shifted by -13 indices relative to the rotated start list.",
+        "Four axial holes of radius 2.16 lie on radius 15.80 at the Y/Z cardinal points.",
+        "The axial bore has radius 2.205 and a +Z keyway, width 0.83, ending at z=2.7055."
+      ],
+      "assumptions": [
+        "STEP units are treated as millimeters; the original world orientation is retained.",
+        "The chosen involute-compatible formula is one editable parameterization of the measured polygon, not evidence of a unique generating algorithm.",
+        "Root-radius precision beyond the measured rounding interval is not identifiable."
+      ],
+      "limitations": [
+        "This preserves a faceted profile and ruled loft, including its nonuniform vertex correspondence; it is not a manufacturing-grade analytic helical gear.",
+        "Geometry equivalence cannot recover the original program or feature history."
+      ]
+    },
+    "builder_statistics": {
+      "valid": true,
+      "root_type": "COMPOUND",
+      "closed": true,
+      "solids": 1,
+      "faces": 374,
+      "edges": 1116,
+      "vertices": 744,
+      "component_count": 1,
+      "bounds_mm": {
+        "min": [
+          -1e-07,
+          -24.5000001,
+          -24.481000100000003
+        ],
+        "max": [
+          11.6500001,
+          24.5000001,
+          24.481000100000003
+        ],
+        "size": [
+          11.6500002,
+          49.0000002,
+          48.962000200000006
+        ]
+      },
+      "material_volume_mm3": 18075.633737775464,
+      "component_volume_sum_mm3": 18075.633737775464,
+      "union_component_count": 1,
+      "material_volume_status": "ok",
+      "material_volume_reason": null
+    },
+    "step_roundtrip": {
+      "passed": true,
+      "maximum_bbox_coordinate_error_mm": 0.0
+    },
+    "artifacts": {
+      "step": "outputs/02_helical_gear/reconstructed.step",
+      "stl": "outputs/02_helical_gear/reconstructed.stl",
+      "step_sha256": "aadad36c40f0969d1030516f812f66b6a1eab79d236e629919dae170fb9c5aa0",
+      "stl_sha256": "febf901954388f1b7d4d18f73ee0cbcfaef3872762d366e936eed42980f7edc2"
+    },
+    "metrics": {
+      "coordinate_policy": "native_mm_no_registration_no_scaling",
+      "reference": {
+        "valid": true,
+        "root_type": "SOLID",
+        "closed": true,
+        "solids": 1,
+        "faces": 374,
+        "edges": 1116,
+        "vertices": 744,
+        "component_count": 1,
+        "bounds_mm": {
+          "min": [
+            -1e-07,
+            -24.5000001,
+            -24.481000100000003
+          ],
+          "max": [
+            11.6500001,
+            24.5000001,
+            24.481000100000003
+          ],
+          "size": [
+            11.6500002,
+            49.0000002,
+            48.962000200000006
+          ]
+        },
+        "material_volume_mm3": 18075.63373777521,
+        "component_volume_sum_mm3": 18075.63373777521,
+        "union_component_count": 1,
+        "material_volume_status": "ok",
+        "material_volume_reason": null
+      },
+      "reconstructed": {
+        "valid": true,
+        "root_type": "SOLID",
+        "closed": true,
+        "solids": 1,
+        "faces": 374,
+        "edges": 1116,
+        "vertices": 744,
+        "component_count": 1,
+        "bounds_mm": {
+          "min": [
+            -1e-07,
+            -24.5000001,
+            -24.481000100000003
+          ],
+          "max": [
+            11.6500001,
+            24.5000001,
+            24.481000100000003
+          ],
+          "size": [
+            11.6500002,
+            49.0000002,
+            48.962000200000006
+          ]
+        },
+        "material_volume_mm3": 18075.63373777522,
+        "component_volume_sum_mm3": 18075.63373777522,
+        "union_component_count": 1,
+        "material_volume_status": "ok",
+        "material_volume_reason": null
+      },
+      "status": "ok",
+      "bbox_max_coordinate_error_mm": 0.0,
+      "relative_volume_error": 6.03792739972748e-16,
+      "reference_union_volume_mm3": 18075.63373777521,
+      "reconstructed_union_volume_mm3": 18075.63373777522,
+      "intersection_volume_mm3": 18075.633737775213,
+      "union_volume_mm3": 18075.633737775213,
+      "iou": 1.0,
+      "reconstructed_minus_reference_mm3": 0.0,
+      "reference_minus_reconstructed_mm3": 0.0,
+      "symmetric_difference_volume_mm3": 0.0,
+      "boolean_status": "ok",
+      "boolean_method": "single_solid_common_and_bidirectional_cuts",
+      "boolean_equivalence": "within_kernel_tolerance",
+      "intersection_topology": {
+        "root_type": "COMPOUND",
+        "solids": 1,
+        "faces": 378,
+        "reconstructed_union_component_count": 1,
+        "reference_union_component_count": 1,
+        "method": "single_solid_common_and_bidirectional_cuts",
+        "component_policy": "non-overlapping Solid components of exact material unions"
+      },
+      "surface_status": "ok",
+      "surface_distance_mm": {
+        "max": 3.972054645195637e-15,
+        "rms": 8.211840872596253e-16,
+        "p95": 1.7763568394002505e-15,
+        "count": 128
+      },
+      "surface_sampling": {
+        "method": "deterministic unique tessellation vertices to opposite exact BRep",
+        "mesh_tolerance_mm": 0.12,
+        "requested_count_total": 128,
+        "is_hausdorff": false,
+        "area_weighted": false,
+        "reconstructed_to_reference": {
+          "max": 3.972054645195637e-15,
+          "rms": 8.295407032780835e-16,
+          "p95": 1.7763568394002505e-15,
+          "count": 64
+        },
+        "reference_to_reconstructed": {
+          "max": 3.972054645195637e-15,
+          "rms": 8.127415529808663e-16,
+          "p95": 1.7763568394002505e-15,
+          "count": 64
+        },
+        "reconstructed_available_vertices": 7986,
+        "reference_available_vertices": 7986
+      },
+      "classification": "within_tolerance",
+      "within_tolerance": true,
+      "tolerances": {
+        "bbox_mm": 0.01,
+        "sampled_surface_mm": 0.01,
+        "relative_volume": 0.0001,
+        "iou_min": 0.9999
+      },
+      "qualification": "Numerical geometry comparison only; not manufacturing approval or proof of original feature history",
+      "errors": []
+    },
+    "source_integrity": {
+      "program_unchanged": true,
+      "input_unchanged": true
+    },
+    "evaluator_sha256": {
+      "experiment.py": "7f843732f511ce04392c6b1f8cf7f4ef47642f97e3ef0f768d73746b8b36686f",
+      "geometry.py": "34d45c99f75498ed4a71a9cd13acf4ad369cd61415020fd6b21c1f6b8924fe47",
+      "metrics.py": "eeef4b31f20785b8d63f7bb4ddc90a566538a3c6003431d084b3306667f91f33",
+      "program_policy.py": "5c386ef48e36b379d124d920423065de991b9f19dff7db446d4421fbe2480c3d"
+    }
+  },
+  {
+    "id": "03_hex_nut",
+    "family": "hex_nut",
+    "title": "六角螺母壳",
+    "source_row_index": 6493,
+    "source_kind": "synthetic_cadquery_exported_to_step",
+    "input_step": "inputs/original/03_hex_nut.step",
+    "input_sha256": "34b38a7862b7b663e3ecd6a284fd5ce1c75b707026f405b24a981444041aff75",
+    "input_bytes": 58768,
+    "program_path": "models/03_hex_nut.py",
+    "status": "completed",
+    "frozen_program": {
+      "id": "03_hex_nut",
+      "program_path": "models/03_hex_nut.py",
+      "frozen_path": "outputs/frozen/03_hex_nut.py",
+      "program_sha256": "981666c805b6662e456dcbe4806bdc43872982886472cee51588f84d86ee1b28",
+      "code_lines": 34,
+      "source_policy": {
+        "passed": true,
+        "sha256": "981666c805b6662e456dcbe4806bdc43872982886472cee51588f84d86ee1b28",
+        "line_count": 34,
+        "scope": "Static source audit and trusted independent reconstruction; not an adversarial sandbox."
+      }
+    },
+    "built_before_reference_at": "2026-11-30T11:02:49.436729+08:00",
+    "evaluated_at": "2026-11-30T11:02:49.923866+08:00",
+    "duration_seconds": 0.636,
+    "parameters": {
+      "corner_diameter": 20.78,
+      "height": 12.52,
+      "hole_radius": 6.955,
+      "top_fillet": 1.88
+    },
+    "recovery_notes": {
+      "method": "Six-sided annular extrusion; round all upper perimeter and bore edges; retain the resulting faces as a shell.",
+      "observations": "Input is an open Shell with 17 faces and zero solids. Upper exterior blends have radius 1.88, and the upper bore has a torus with major/minor radii 8.835/1.88.",
+      "assumptions": "Preserve the measured surface set rather than silently repairing the non-manifold upper rim.",
+      "limitations": "The opposing upper rounds overlap and leave incompatible top planar patches. This is not a watertight manufacturing solid; physical volume and solid Boolean IoU are undefined. Shell validity must not be confused with solid validity."
+    },
+    "builder_statistics": {
+      "valid": true,
+      "root_type": "SHELL",
+      "closed": false,
+      "solids": 0,
+      "faces": 17,
+      "edges": 42,
+      "vertices": 28,
+      "component_count": 0,
+      "bounds_mm": {
+        "min": [
+          -10.390000000000004,
+          -8.998003945320322,
+          0.0
+        ],
+        "max": [
+          10.390000000000002,
+          8.99800394532032,
+          12.520000000000003
+        ],
+        "size": [
+          20.78000000000001,
+          17.99600789064064,
+          12.520000000000003
+        ]
+      },
+      "material_volume_mm3": null,
+      "component_volume_sum_mm3": null,
+      "union_component_count": null,
+      "material_volume_status": "surface_only",
+      "material_volume_reason": "No solids: only surface/topological geometry is available"
+    },
+    "step_roundtrip": {
+      "passed": true,
+      "maximum_bbox_coordinate_error_mm": 1.836752971939859e-12
+    },
+    "artifacts": {
+      "step": "outputs/03_hex_nut/reconstructed.step",
+      "stl": "outputs/03_hex_nut/reconstructed.stl",
+      "step_sha256": "c8686b30d71f4a55573a7cf9a949e06d67e6e1906366a971304880b06b21d7b5",
+      "stl_sha256": "90118a48597115d3a94a4ee5351be5bde75203f153a9892cd71b77df8a01b5bb"
+    },
+    "metrics": {
+      "coordinate_policy": "native_mm_no_registration_no_scaling",
+      "reference": {
+        "valid": true,
+        "root_type": "SHELL",
+        "closed": false,
+        "solids": 0,
+        "faces": 17,
+        "edges": 42,
+        "vertices": 28,
+        "component_count": 0,
+        "bounds_mm": {
+          "min": [
+            -10.390000000001837,
+            -8.998003945320008,
+            0.0
+          ],
+          "max": [
+            10.390000000001839,
+            8.998003945320002,
+            12.52
+          ],
+          "size": [
+            20.780000000003675,
+            17.99600789064001,
+            12.52
+          ]
+        },
+        "material_volume_mm3": null,
+        "component_volume_sum_mm3": null,
+        "union_component_count": null,
+        "material_volume_status": "surface_only",
+        "material_volume_reason": "No solids: only surface/topological geometry is available"
+      },
+      "reconstructed": {
+        "valid": true,
+        "root_type": "SHELL",
+        "closed": false,
+        "solids": 0,
+        "faces": 17,
+        "edges": 42,
+        "vertices": 28,
+        "component_count": 0,
+        "bounds_mm": {
+          "min": [
+            -10.390000000001837,
+            -8.998003945320008,
+            0.0
+          ],
+          "max": [
+            10.390000000001839,
+            8.998003945320002,
+            12.52
+          ],
+          "size": [
+            20.780000000003675,
+            17.99600789064001,
+            12.52
+          ]
+        },
+        "material_volume_mm3": null,
+        "component_volume_sum_mm3": null,
+        "union_component_count": null,
+        "material_volume_status": "surface_only",
+        "material_volume_reason": "No solids: only surface/topological geometry is available"
+      },
+      "status": "surface_only",
+      "bbox_max_coordinate_error_mm": 0.0,
+      "relative_volume_error": null,
+      "reference_union_volume_mm3": null,
+      "reconstructed_union_volume_mm3": null,
+      "intersection_volume_mm3": null,
+      "union_volume_mm3": null,
+      "iou": null,
+      "reconstructed_minus_reference_mm3": null,
+      "reference_minus_reconstructed_mm3": null,
+      "symmetric_difference_volume_mm3": null,
+      "boolean_status": "skipped_no_material",
+      "boolean_method": null,
+      "boolean_equivalence": null,
+      "intersection_topology": null,
+      "surface_status": "ok",
+      "surface_distance_mm": {
+        "max": 5.17892563931115e-15,
+        "rms": 2.4054766869992106e-15,
+        "p95": 4.440892098500626e-15,
+        "count": 128
+      },
+      "surface_sampling": {
+        "method": "deterministic unique tessellation vertices to opposite exact BRep",
+        "mesh_tolerance_mm": 0.12,
+        "requested_count_total": 128,
+        "is_hausdorff": false,
+        "area_weighted": false,
+        "reconstructed_to_reference": {
+          "max": 4.440892098500626e-15,
+          "rms": 2.0335813416447083e-15,
+          "p95": 3.66205343881779e-15,
+          "count": 64
+        },
+        "reference_to_reconstructed": {
+          "max": 5.17892563931115e-15,
+          "rms": 2.727119929579171e-15,
+          "p95": 4.440892098500626e-15,
+          "count": 64
+        },
+        "reconstructed_available_vertices": 4716,
+        "reference_available_vertices": 4660
+      },
+      "classification": "within_tolerance",
+      "within_tolerance": true,
+      "tolerances": {
+        "bbox_mm": 0.01,
+        "sampled_surface_mm": 0.01,
+        "relative_volume": 0.0001,
+        "iou_min": 0.9999
+      },
+      "qualification": "Numerical geometry comparison only; not manufacturing approval or proof of original feature history",
+      "errors": [],
+      "boolean_note": "At least one input has no solid material; volume and IoU are intentionally skipped"
+    },
+    "source_integrity": {
+      "program_unchanged": true,
+      "input_unchanged": true
+    },
+    "evaluator_sha256": {
+      "experiment.py": "7f843732f511ce04392c6b1f8cf7f4ef47642f97e3ef0f768d73746b8b36686f",
+      "geometry.py": "34d45c99f75498ed4a71a9cd13acf4ad369cd61415020fd6b21c1f6b8924fe47",
+      "metrics.py": "eeef4b31f20785b8d63f7bb4ddc90a566538a3c6003431d084b3306667f91f33",
+      "program_policy.py": "5c386ef48e36b379d124d920423065de991b9f19dff7db446d4421fbe2480c3d"
+    }
+  },
+  {
+    "id": "04_hinge",
+    "family": "hinge",
+    "title": "铰链简化几何",
+    "source_row_index": 8530,
+    "source_kind": "synthetic_cadquery_exported_to_step",
+    "input_step": "inputs/original/04_hinge.step",
+    "input_sha256": "cfc692935165aea88bd72707778bb34d0f13cee68129a440facc1e528ca2216e",
+    "input_bytes": 57749,
+    "program_path": "models/04_hinge.py",
+    "status": "completed",
+    "frozen_program": {
+      "id": "04_hinge",
+      "program_path": "models/04_hinge.py",
+      "frozen_path": "outputs/frozen/04_hinge.py",
+      "program_sha256": "8ba923d3029460f2df61029815f11371e46bc0c58680bc8f39d8f695d1b189f3",
+      "code_lines": 87,
+      "source_policy": {
+        "passed": true,
+        "sha256": "8ba923d3029460f2df61029815f11371e46bc0c58680bc8f39d8f695d1b189f3",
+        "line_count": 87,
+        "scope": "Static source audit and trusted independent reconstruction; not an adversarial sandbox."
+      }
+    },
+    "built_before_reference_at": "2026-11-30T11:02:52.765746+08:00",
+    "evaluated_at": "2026-11-30T11:02:54.429468+08:00",
+    "duration_seconds": 1.827,
+    "parameters": {
+      "leaf_width": 68.61,
+      "leaf_thickness": 3.43,
+      "leaf_height": 102.92,
+      "hole_centres_xz": [
+        [
+          17.152,
+          -17.153
+        ],
+        [
+          17.152,
+          17.153
+        ]
+      ],
+      "hole_radius": 1.8,
+      "countersink_radius": 3.6,
+      "countersink_included_angle_deg": 82.0,
+      "barrel_axis_x": 40.31,
+      "barrel_outer_radius": 6.005,
+      "barrel_bore_radius": 3.0,
+      "barrel_z_intervals": [
+        [
+          3.43,
+          44.6
+        ],
+        [
+          -44.6,
+          -3.43
+        ]
+      ]
+    },
+    "recovery_notes": {
+      "method": "Analytic box, cylindrical bores, conical countersinks, and two annular extrusions recovered from STEP faces.",
+      "observations": [
+        "Three solids are present: a centred rectangular leaf and two hollow barrels sharing the Z axis at X=40.31, Y=0.",
+        "Both barrels have length 41.17 and radii 6.005/3.0. They only touch the leaf along a tangent and remain independent solids.",
+        "The two 1.8-radius holes run along Y at X=17.152, Z=+/-17.153. Their +Y entries have 3.6-radius, 82-degree countersinks.",
+        "All boundary surfaces are planar, cylindrical, or conical; there are no inferred blend or spline surfaces."
+      ],
+      "assumptions": [
+        "The measured cone half-angle is interpreted as 41 degrees, giving an 82-degree included angle.",
+        "The named hinge is reconstructed as the simplified three-solid STEP rather than a complete mechanical hinge."
+      ],
+      "limitations": [
+        "No second leaf, pin, or knuckle attachment is supplied by the STEP, so none is added.",
+        "The original feature ordering and the split semicylindrical seam faces cannot be uniquely inferred from geometry."
+      ]
+    },
+    "builder_statistics": {
+      "valid": true,
+      "root_type": "COMPOUND",
+      "closed": true,
+      "solids": 3,
+      "faces": 18,
+      "edges": 36,
+      "vertices": 24,
+      "component_count": 3,
+      "bounds_mm": {
+        "min": [
+          -34.305,
+          -6.005,
+          -51.46
+        ],
+        "max": [
+          46.315000000000005,
+          6.005,
+          51.46
+        ],
+        "size": [
+          80.62,
+          12.01,
+          102.92
+        ]
+      },
+      "material_volume_mm3": 31094.22241201732,
+      "component_volume_sum_mm3": 31094.22241201732,
+      "union_component_count": 3,
+      "material_volume_status": "ok",
+      "material_volume_reason": null
+    },
+    "step_roundtrip": {
+      "passed": true,
+      "maximum_bbox_coordinate_error_mm": 0.0
+    },
+    "artifacts": {
+      "step": "outputs/04_hinge/reconstructed.step",
+      "stl": "outputs/04_hinge/reconstructed.stl",
+      "step_sha256": "cad6a08fa59b73bcc1052e615ae8dc8932c03178a3dd4d5ecf3a510da1f37025",
+      "stl_sha256": "85c6497b20fc44f898f6d83db9c1b45e693914cb1fe826979f24b365d04bf7a6"
+    },
+    "metrics": {
+      "coordinate_policy": "native_mm_no_registration_no_scaling",
+      "reference": {
+        "valid": true,
+        "root_type": "COMPOUND",
+        "closed": true,
+        "solids": 3,
+        "faces": 20,
+        "edges": 40,
+        "vertices": 26,
+        "component_count": 3,
+        "bounds_mm": {
+          "min": [
+            -34.305,
+            -6.005000000000003,
+            -51.46
+          ],
+          "max": [
+            46.315000000000005,
+            6.005000000000003,
+            51.46
+          ],
+          "size": [
+            80.62,
+            12.010000000000005,
+            102.92
+          ]
+        },
+        "material_volume_mm3": 31094.222412017625,
+        "component_volume_sum_mm3": 31094.222412017636,
+        "union_component_count": 3,
+        "material_volume_status": "ok",
+        "material_volume_reason": null
+      },
+      "reconstructed": {
+        "valid": true,
+        "root_type": "COMPOUND",
+        "closed": true,
+        "solids": 3,
+        "faces": 18,
+        "edges": 36,
+        "vertices": 24,
+        "component_count": 3,
+        "bounds_mm": {
+          "min": [
+            -34.305,
+            -6.005,
+            -51.46
+          ],
+          "max": [
+            46.315000000000005,
+            6.005,
+            51.46
+          ],
+          "size": [
+            80.62,
+            12.01,
+            102.92
+          ]
+        },
+        "material_volume_mm3": 31094.222412017643,
+        "component_volume_sum_mm3": 31094.222412017523,
+        "union_component_count": 3,
+        "material_volume_status": "ok",
+        "material_volume_reason": null
+      },
+      "status": "ok",
+      "bbox_max_coordinate_error_mm": 2.6645352591003757e-15,
+      "relative_volume_error": 5.849927293383076e-16,
+      "reference_union_volume_mm3": 31094.222412017625,
+      "reconstructed_union_volume_mm3": 31094.222412017643,
+      "intersection_volume_mm3": 31094.22241201764,
+      "union_volume_mm3": 31094.222412017625,
+      "iou": 1.0000000000000004,
+      "reconstructed_minus_reference_mm3": 0.0,
+      "reference_minus_reconstructed_mm3": 0.0,
+      "symmetric_difference_volume_mm3": 0.0,
+      "boolean_status": "ok",
+      "boolean_method": "component_pair_common_and_positive_intersection_local_cuts",
+      "boolean_equivalence": "within_kernel_tolerance",
+      "intersection_topology": {
+        "root_type": "COMPOUND",
+        "solids": 3,
+        "faces": 24,
+        "reconstructed_union_component_count": 3,
+        "reference_union_component_count": 3,
+        "counting_scope": "aggregate of component-pair Common results, including zero-volume contacts",
+        "positive_volume_pairs": 3,
+        "pair_results": [
+          {
+            "reconstructed_component": 1,
+            "reference_component": 1,
+            "root_type": "COMPOUND",
+            "solids": 1,
+            "faces": 14,
+            "edges": 36,
+            "vertices": 26,
+            "material_volume_mm3": 24094.369265095334
+          },
+          {
+            "reconstructed_component": 1,
+            "reference_component": 2,
+            "root_type": "COMPOUND",
+            "solids": 0,
+            "faces": 0,
+            "edges": 0,
+            "vertices": 0,
+            "material_volume_mm3": 0.0
+          },
+          {
+            "reconstructed_component": 1,
+            "reference_component": 3,
+            "root_type": "COMPOUND",
+            "solids": 0,
+            "faces": 0,
+            "edges": 0,
+            "vertices": 0,
+            "material_volume_mm3": 0.0
+          },
+          {
+            "reconstructed_component": 2,
+            "reference_component": 1,
+            "root_type": "COMPOUND",
+            "solids": 0,
+            "faces": 0,
+            "edges": 0,
+            "vertices": 0,
+            "material_volume_mm3": 0.0
+          },
+          {
+            "reconstructed_component": 2,
+            "reference_component": 2,
+            "root_type": "COMPOUND",
+            "solids": 0,
+            "faces": 0,
+            "edges": 0,
+            "vertices": 0,
+            "material_volume_mm3": 0.0
+          },
+          {
+            "reconstructed_component": 2,
+            "reference_component": 3,
+            "root_type": "COMPOUND",
+            "solids": 1,
+            "faces": 5,
+            "edges": 9,
+            "vertices": 6,
+            "material_volume_mm3": 3499.9265734611527
+          },
+          {
+            "reconstructed_component": 3,
+            "reference_component": 1,
+            "root_type": "COMPOUND",
+            "solids": 0,
+            "faces": 0,
+            "edges": 0,
+            "vertices": 0,
+            "material_volume_mm3": 0.0
+          },
+          {
+            "reconstructed_component": 3,
+            "reference_component": 2,
+            "root_type": "COMPOUND",
+            "solids": 1,
+            "faces": 5,
+            "edges": 9,
+            "vertices": 6,
+            "material_volume_mm3": 3499.9265734611527
+          },
+          {
+            "reconstructed_component": 3,
+            "reference_component": 3,
+            "root_type": "COMPOUND",
+            "solids": 0,
+            "faces": 0,
+            "edges": 0,
+            "vertices": 0,
+            "material_volume_mm3": 0.0
+          }
+        ],
+        "method": "component_pair_common_and_positive_intersection_local_cuts",
+        "component_policy": "non-overlapping Solid components of exact material unions"
+      },
+      "surface_status": "ok",
+      "surface_distance_mm": {
+        "max": 3.756194901967e-15,
+        "rms": 1.3161782281775814e-15,
+        "p95": 2.7012892057857038e-15,
+        "count": 128
+      },
+      "surface_sampling": {
+        "method": "deterministic unique tessellation vertices to opposite exact BRep",
+        "mesh_tolerance_mm": 0.12,
+        "requested_count_total": 128,
+        "is_hausdorff": false,
+        "area_weighted": false,
+        "reconstructed_to_reference": {
+          "max": 3.756194901967e-15,
+          "rms": 1.4301636430898547e-15,
+          "p95": 3.102144159366227e-15,
+          "count": 64
+        },
+        "reference_to_reconstructed": {
+          "max": 3.552713678800501e-15,
+          "rms": 1.1913363129869374e-15,
+          "p95": 2.6645352591003757e-15,
+          "count": 64
+        },
+        "reconstructed_available_vertices": 2276,
+        "reference_available_vertices": 2276
+      },
+      "classification": "within_tolerance",
+      "within_tolerance": true,
+      "tolerances": {
+        "bbox_mm": 0.01,
+        "sampled_surface_mm": 0.01,
+        "relative_volume": 0.0001,
+        "iou_min": 0.9999
+      },
+      "qualification": "Numerical geometry comparison only; not manufacturing approval or proof of original feature history",
+      "errors": []
+    },
+    "source_integrity": {
+      "program_unchanged": true,
+      "input_unchanged": true
+    },
+    "evaluator_sha256": {
+      "experiment.py": "7f843732f511ce04392c6b1f8cf7f4ef47642f97e3ef0f768d73746b8b36686f",
+      "geometry.py": "34d45c99f75498ed4a71a9cd13acf4ad369cd61415020fd6b21c1f6b8924fe47",
+      "metrics.py": "eeef4b31f20785b8d63f7bb4ddc90a566538a3c6003431d084b3306667f91f33",
+      "program_policy.py": "5c386ef48e36b379d124d920423065de991b9f19dff7db446d4421fbe2480c3d"
+    }
+  },
+  {
+    "id": "05_knob",
+    "family": "knob",
+    "title": "锥台旋钮",
+    "source_row_index": 15285,
+    "source_kind": "synthetic_cadquery_exported_to_step",
+    "input_step": "inputs/original/05_knob.step",
+    "input_sha256": "47f62cb993a67d168f2891147f2ca92f441283b65efe00901cc3168932fb3242",
+    "input_bytes": 7388,
+    "program_path": "models/05_knob.py",
+    "status": "completed",
+    "frozen_program": {
+      "id": "05_knob",
+      "program_path": "models/05_knob.py",
+      "frozen_path": "outputs/frozen/05_knob.py",
+      "program_sha256": "092954fe5e4285825d9fc54d41d6f8b13cdbd51d5115ea2a8fa1151b7d2203fb",
+      "code_lines": 30,
+      "source_policy": {
+        "passed": true,
+        "sha256": "092954fe5e4285825d9fc54d41d6f8b13cdbd51d5115ea2a8fa1151b7d2203fb",
+        "line_count": 30,
+        "scope": "Static source audit and trusted independent reconstruction; not an adversarial sandbox."
+      }
+    },
+    "built_before_reference_at": "2026-11-30T11:02:57.356454+08:00",
+    "evaluated_at": "2026-11-30T11:02:57.727845+08:00",
+    "duration_seconds": 0.532,
+    "parameters": {
+      "large_radius": 9.38,
+      "small_radius": 5.160211124915,
+      "length": 25.78
+    },
+    "recovery_notes": {
+      "method": "Analytic conical frustum measured from one cone and two circular planar caps.",
+      "observations": "Large cap is at x=0; small cap is at x=25.78. The cone half-angle is 0.162245807265 radians.",
+      "assumptions": "The measured small radius is retained rather than rounded to a nominal dimension.",
+      "limitations": "There is no hole, grip feature, or fillet in the input. Equivalent cone geometry does not recover a unique feature history."
+    },
+    "builder_statistics": {
+      "valid": true,
+      "root_type": "SOLID",
+      "closed": true,
+      "solids": 1,
+      "faces": 3,
+      "edges": 3,
+      "vertices": 2,
+      "component_count": 1,
+      "bounds_mm": {
+        "min": [
+          0.0,
+          -9.38,
+          -9.38
+        ],
+        "max": [
+          25.78,
+          9.38,
+          9.38
+        ],
+        "size": [
+          25.78,
+          18.76,
+          18.76
+        ]
+      },
+      "material_volume_mm3": 4400.874567756564,
+      "component_volume_sum_mm3": 4400.874567756564,
+      "union_component_count": 1,
+      "material_volume_status": "ok",
+      "material_volume_reason": null
+    },
+    "step_roundtrip": {
+      "passed": true,
+      "maximum_bbox_coordinate_error_mm": 0.0
+    },
+    "artifacts": {
+      "step": "outputs/05_knob/reconstructed.step",
+      "stl": "outputs/05_knob/reconstructed.stl",
+      "step_sha256": "3592cbc7d2420eeecec2ea3cffdb0ea5ac0bcf0d2546ffa0df900e5a755cc22a",
+      "stl_sha256": "071c0a876cd3c8d78380b97b1db9ebfa347b7ea3597b1a8dd894c996a53039ff"
+    },
+    "metrics": {
+      "coordinate_policy": "native_mm_no_registration_no_scaling",
+      "reference": {
+        "valid": true,
+        "root_type": "SOLID",
+        "closed": true,
+        "solids": 1,
+        "faces": 3,
+        "edges": 3,
+        "vertices": 2,
+        "component_count": 1,
+        "bounds_mm": {
+          "min": [
+            0.0,
+            -9.38,
+            -9.38
+          ],
+          "max": [
+            25.78,
+            9.38,
+            9.38
+          ],
+          "size": [
+            25.78,
+            18.76,
+            18.76
+          ]
+        },
+        "material_volume_mm3": 4400.874567760719,
+        "component_volume_sum_mm3": 4400.874567760719,
+        "union_component_count": 1,
+        "material_volume_status": "ok",
+        "material_volume_reason": null
+      },
+      "reconstructed": {
+        "valid": true,
+        "root_type": "SOLID",
+        "closed": true,
+        "solids": 1,
+        "faces": 3,
+        "edges": 3,
+        "vertices": 2,
+        "component_count": 1,
+        "bounds_mm": {
+          "min": [
+            0.0,
+            -9.38,
+            -9.38
+          ],
+          "max": [
+            25.78,
+            9.38,
+            9.38
+          ],
+          "size": [
+            25.78,
+            18.76,
+            18.76
+          ]
+        },
+        "material_volume_mm3": 4400.874567760849,
+        "component_volume_sum_mm3": 4400.874567760849,
+        "union_component_count": 1,
+        "material_volume_status": "ok",
+        "material_volume_reason": null
+      },
+      "status": "ok",
+      "bbox_max_coordinate_error_mm": 0.0,
+      "relative_volume_error": 2.9346041488628436e-14,
+      "reference_union_volume_mm3": 4400.874567760719,
+      "reconstructed_union_volume_mm3": 4400.874567760849,
+      "intersection_volume_mm3": 4400.874567760942,
+      "union_volume_mm3": 4400.874567760626,
+      "iou": 1.000000000000072,
+      "reconstructed_minus_reference_mm3": 0.0,
+      "reference_minus_reconstructed_mm3": 0.0,
+      "symmetric_difference_volume_mm3": 0.0,
+      "boolean_status": "ok",
+      "boolean_method": "single_solid_common_and_bidirectional_cuts",
+      "boolean_equivalence": "within_kernel_tolerance",
+      "intersection_topology": {
+        "root_type": "COMPOUND",
+        "solids": 1,
+        "faces": 4,
+        "reconstructed_union_component_count": 1,
+        "reference_union_component_count": 1,
+        "method": "single_solid_common_and_bidirectional_cuts",
+        "component_policy": "non-overlapping Solid components of exact material unions"
+      },
+      "surface_status": "ok",
+      "surface_distance_mm": {
+        "max": 8.140289677804162e-15,
+        "rms": 3.0652181465527572e-15,
+        "p95": 7.201205397996613e-15,
+        "count": 128
+      },
+      "surface_sampling": {
+        "method": "deterministic unique tessellation vertices to opposite exact BRep",
+        "mesh_tolerance_mm": 0.12,
+        "requested_count_total": 128,
+        "is_hausdorff": false,
+        "area_weighted": false,
+        "reconstructed_to_reference": {
+          "max": 7.377764055609925e-15,
+          "rms": 2.939747796306593e-15,
+          "p95": 6.401512423434892e-15,
+          "count": 64
+        },
+        "reference_to_reconstructed": {
+          "max": 8.140289677804162e-15,
+          "rms": 3.1857506911281003e-15,
+          "p95": 7.307830184762147e-15,
+          "count": 64
+        },
+        "reconstructed_available_vertices": 882,
+        "reference_available_vertices": 882
+      },
+      "classification": "within_tolerance",
+      "within_tolerance": true,
+      "tolerances": {
+        "bbox_mm": 0.01,
+        "sampled_surface_mm": 0.01,
+        "relative_volume": 0.0001,
+        "iou_min": 0.9999
+      },
+      "qualification": "Numerical geometry comparison only; not manufacturing approval or proof of original feature history",
+      "errors": []
+    },
+    "source_integrity": {
+      "program_unchanged": true,
+      "input_unchanged": true
+    },
+    "evaluator_sha256": {
+      "experiment.py": "7f843732f511ce04392c6b1f8cf7f4ef47642f97e3ef0f768d73746b8b36686f",
+      "geometry.py": "34d45c99f75498ed4a71a9cd13acf4ad369cd61415020fd6b21c1f6b8924fe47",
+      "metrics.py": "eeef4b31f20785b8d63f7bb4ddc90a566538a3c6003431d084b3306667f91f33",
+      "program_policy.py": "5c386ef48e36b379d124d920423065de991b9f19dff7db446d4421fbe2480c3d"
+    }
+  },
+  {
+    "id": "06_pipe_elbow",
+    "family": "pipe_elbow",
+    "title": "带法兰弯管",
+    "source_row_index": 4948,
+    "source_kind": "synthetic_cadquery_exported_to_step",
+    "input_step": "inputs/original/06_pipe_elbow.step",
+    "input_sha256": "13855229a7aa6dd9d99886225b16faa9c68172c08ff61052ab5c7d4546c87849",
+    "input_bytes": 36153,
+    "program_path": "models/06_pipe_elbow.py",
+    "status": "completed",
+    "frozen_program": {
+      "id": "06_pipe_elbow",
+      "program_path": "models/06_pipe_elbow.py",
+      "frozen_path": "outputs/frozen/06_pipe_elbow.py",
+      "program_sha256": "a4090f1eae6e67c5d8923b65b85df850a3adaa51ca3e1acf7b9862785c5bf65a",
+      "code_lines": 95,
+      "source_policy": {
+        "passed": true,
+        "sha256": "a4090f1eae6e67c5d8923b65b85df850a3adaa51ca3e1acf7b9862785c5bf65a",
+        "line_count": 95,
+        "scope": "Static source audit and trusted independent reconstruction; not an adversarial sandbox."
+      }
+    },
+    "built_before_reference_at": "2026-11-30T11:03:00.739321+08:00",
+    "evaluated_at": "2026-11-30T11:03:02.092126+08:00",
+    "duration_seconds": 1.57,
+    "parameters": {
+      "bend_radius": 29.87,
+      "bend_start_z": 27.88,
+      "bend_angle_deg": 90.0,
+      "pipe_outer_radius": 13.94,
+      "bore_radius": 10.94,
+      "collar_radius": 17.44,
+      "flange_radius": 27.88,
+      "inlet_straight_length": 26.486,
+      "outlet_straight_length": 27.183,
+      "collar_length": 7.697,
+      "flange_thickness": 5.53
+    },
+    "recovery_notes": {
+      "method": "Annular profile revolved through 90 degrees about the measured bend axis, joined to analytic annular straight sections and stepped end flanges.",
+      "observations": [
+        "The curved surfaces are exact concentric tori with major radius 29.87 and minor radii 13.94/10.94.",
+        "The bend axis is parallel to Y through (29.87, 0, 27.88). Its centreline runs from (0, 0, 27.88) to (29.87, 0, 57.75).",
+        "Straight tube, collar, and flange radii are 13.94, 17.44, and 27.88. The bore remains 10.94 through both ends.",
+        "The inlet straight length is 26.486 and the outlet straight length is 27.183; the 0.697 asymmetry is retained.",
+        "Both collars have length 7.697 and both flanges have thickness 5.53. No bolt holes, threads, or blends are visible."
+      ],
+      "assumptions": [
+        "Circular face intervals differing from pi/2 by STEP round-off are treated as exactly 90 degrees.",
+        "The measured straight lengths are independent rather than constrained to match each other."
+      ],
+      "limitations": [
+        "This represents the supplied smooth-bore stepped flange geometry, not a standardised fitting with unobserved bolt holes or threads.",
+        "The source feature history is ambiguous; revolve plus annular extrusions is one editable equivalent construction."
+      ]
+    },
+    "builder_statistics": {
+      "valid": true,
+      "root_type": "COMPOUND",
+      "closed": true,
+      "solids": 1,
+      "faces": 16,
+      "edges": 28,
+      "vertices": 18,
+      "component_count": 1,
+      "bounds_mm": {
+        "min": [
+          -27.88,
+          -27.88,
+          -11.833000000000002
+        ],
+        "max": [
+          70.28,
+          27.88,
+          85.63
+        ],
+        "size": [
+          98.16,
+          55.76,
+          97.463
+        ]
+      },
+      "material_volume_mm3": 55357.52088411981,
+      "component_volume_sum_mm3": 55357.52088411981,
+      "union_component_count": 1,
+      "material_volume_status": "ok",
+      "material_volume_reason": null
+    },
+    "step_roundtrip": {
+      "passed": true,
+      "maximum_bbox_coordinate_error_mm": 0.0
+    },
+    "artifacts": {
+      "step": "outputs/06_pipe_elbow/reconstructed.step",
+      "stl": "outputs/06_pipe_elbow/reconstructed.stl",
+      "step_sha256": "9a6a827fb75dc33fb55f94891938998b3de0a82e735cb10ce0bd8e856c7f6cd5",
+      "stl_sha256": "f5ea6abcd25b3f6f6083780596b65d3e82abd298510cb2a079d29268bef01a6f"
+    },
+    "metrics": {
+      "coordinate_policy": "native_mm_no_registration_no_scaling",
+      "reference": {
+        "valid": true,
+        "root_type": "SOLID",
+        "closed": true,
+        "solids": 1,
+        "faces": 16,
+        "edges": 26,
+        "vertices": 16,
+        "component_count": 1,
+        "bounds_mm": {
+          "min": [
+            -27.88,
+            -27.88,
+            -11.833000000000002
+          ],
+          "max": [
+            70.28,
+            27.88,
+            85.63
+          ],
+          "size": [
+            98.16,
+            55.76,
+            97.463
+          ]
+        },
+        "material_volume_mm3": 55357.52088412535,
+        "component_volume_sum_mm3": 55357.52088412535,
+        "union_component_count": 1,
+        "material_volume_status": "ok",
+        "material_volume_reason": null
+      },
+      "reconstructed": {
+        "valid": true,
+        "root_type": "SOLID",
+        "closed": true,
+        "solids": 1,
+        "faces": 16,
+        "edges": 28,
+        "vertices": 18,
+        "component_count": 1,
+        "bounds_mm": {
+          "min": [
+            -27.88,
+            -27.88,
+            -11.833000000000002
+          ],
+          "max": [
+            70.28,
+            27.88,
+            85.63
+          ],
+          "size": [
+            98.16,
+            55.76,
+            97.463
+          ]
+        },
+        "material_volume_mm3": 55357.52088411846,
+        "component_volume_sum_mm3": 55357.52088411846,
+        "union_component_count": 1,
+        "material_volume_status": "ok",
+        "material_volume_reason": null
+      },
+      "status": "ok",
+      "bbox_max_coordinate_error_mm": 0.0,
+      "relative_volume_error": 1.2446966104306916e-13,
+      "reference_union_volume_mm3": 55357.52088412535,
+      "reconstructed_union_volume_mm3": 55357.52088411846,
+      "intersection_volume_mm3": 55357.52088411824,
+      "union_volume_mm3": 55357.52088412556,
+      "iou": 0.9999999999998678,
+      "reconstructed_minus_reference_mm3": 0.0,
+      "reference_minus_reconstructed_mm3": 0.0,
+      "symmetric_difference_volume_mm3": 0.0,
+      "boolean_status": "ok",
+      "boolean_method": "single_solid_common_and_bidirectional_cuts",
+      "boolean_equivalence": "within_kernel_tolerance",
+      "intersection_topology": {
+        "root_type": "COMPOUND",
+        "solids": 1,
+        "faces": 20,
+        "reconstructed_union_component_count": 1,
+        "reference_union_component_count": 1,
+        "method": "single_solid_common_and_bidirectional_cuts",
+        "component_policy": "non-overlapping Solid components of exact material unions"
+      },
+      "surface_status": "ok",
+      "surface_distance_mm": {
+        "max": 9.904965736495796e-14,
+        "rms": 1.579382471182583e-14,
+        "p95": 2.535648724980598e-14,
+        "count": 128
+      },
+      "surface_sampling": {
+        "method": "deterministic unique tessellation vertices to opposite exact BRep",
+        "mesh_tolerance_mm": 0.12,
+        "requested_count_total": 128,
+        "is_hausdorff": false,
+        "area_weighted": false,
+        "reconstructed_to_reference": {
+          "max": 9.904965736495796e-14,
+          "rms": 1.3967312384171917e-14,
+          "p95": 1.4710973467280725e-14,
+          "count": 64
+        },
+        "reference_to_reconstructed": {
+          "max": 9.904965736495796e-14,
+          "rms": 1.742997368955898e-14,
+          "p95": 2.5827371489582292e-14,
+          "count": 64
+        },
+        "reconstructed_available_vertices": 9828,
+        "reference_available_vertices": 9828
+      },
+      "classification": "within_tolerance",
+      "within_tolerance": true,
+      "tolerances": {
+        "bbox_mm": 0.01,
+        "sampled_surface_mm": 0.01,
+        "relative_volume": 0.0001,
+        "iou_min": 0.9999
+      },
+      "qualification": "Numerical geometry comparison only; not manufacturing approval or proof of original feature history",
+      "errors": []
+    },
+    "source_integrity": {
+      "program_unchanged": true,
+      "input_unchanged": true
+    },
+    "evaluator_sha256": {
+      "experiment.py": "7f843732f511ce04392c6b1f8cf7f4ef47642f97e3ef0f768d73746b8b36686f",
+      "geometry.py": "34d45c99f75498ed4a71a9cd13acf4ad369cd61415020fd6b21c1f6b8924fe47",
+      "metrics.py": "eeef4b31f20785b8d63f7bb4ddc90a566538a3c6003431d084b3306667f91f33",
+      "program_policy.py": "5c386ef48e36b379d124d920423065de991b9f19dff7db446d4421fbe2480c3d"
+    }
+  },
+  {
+    "id": "07_spacer_ring",
+    "family": "spacer_ring",
+    "title": "薄隔圈",
+    "source_row_index": 1584,
+    "source_kind": "synthetic_cadquery_exported_to_step",
+    "input_step": "inputs/original/07_spacer_ring.step",
+    "input_sha256": "1b7929ab99d9f957d5b948cbc97af5a68876496c305dd6dc988e9dcba9cad058",
+    "input_bytes": 10143,
+    "program_path": "models/07_spacer_ring.py",
+    "status": "completed",
+    "frozen_program": {
+      "id": "07_spacer_ring",
+      "program_path": "models/07_spacer_ring.py",
+      "frozen_path": "outputs/frozen/07_spacer_ring.py",
+      "program_sha256": "5652ccd8e463e149452e89cab9ad9ff737e4589dd8b0aec596ecd53f45d3ef48",
+      "code_lines": 43,
+      "source_policy": {
+        "passed": true,
+        "sha256": "5652ccd8e463e149452e89cab9ad9ff737e4589dd8b0aec596ecd53f45d3ef48",
+        "line_count": 43,
+        "scope": "Static source audit and trusted independent reconstruction; not an adversarial sandbox."
+      }
+    },
+    "built_before_reference_at": "2026-11-30T11:03:05.005039+08:00",
+    "evaluated_at": "2026-11-30T11:03:05.368919+08:00",
+    "duration_seconds": 0.51,
+    "parameters": {
+      "outer_radius": 10.34,
+      "inner_radius": 6.46,
+      "thickness": 0.86,
+      "axis": "Z",
+      "base_z": 0.0
+    },
+    "recovery_notes": {
+      "method": "Analytic annular extrusion measured from STEP circles and planes.",
+      "observations": [
+        "Two coaxial cylindrical faces have radii 10.34 and 6.46.",
+        "The planar annular ends lie at z=0 and z=0.86.",
+        "The source contains four faces and no chamfers or fillets."
+      ],
+      "assumptions": [
+        "STEP coordinate units are treated as millimeters."
+      ],
+      "limitations": [
+        "Equivalent geometry does not identify a unique original feature history."
+      ]
+    },
+    "builder_statistics": {
+      "valid": true,
+      "root_type": "SOLID",
+      "closed": true,
+      "solids": 1,
+      "faces": 4,
+      "edges": 6,
+      "vertices": 4,
+      "component_count": 1,
+      "bounds_mm": {
+        "min": [
+          -10.34,
+          -10.34,
+          0.0
+        ],
+        "max": [
+          10.34,
+          10.34,
+          0.86
+        ],
+        "size": [
+          20.68,
+          20.68,
+          0.86
+        ]
+      },
+      "material_volume_mm3": 176.11215495717346,
+      "component_volume_sum_mm3": 176.11215495717346,
+      "union_component_count": 1,
+      "material_volume_status": "ok",
+      "material_volume_reason": null
+    },
+    "step_roundtrip": {
+      "passed": true,
+      "maximum_bbox_coordinate_error_mm": 0.0
+    },
+    "artifacts": {
+      "step": "outputs/07_spacer_ring/reconstructed.step",
+      "stl": "outputs/07_spacer_ring/reconstructed.stl",
+      "step_sha256": "8290e43478ba06a5fec1330b1b942069858512b25ad2ecae58d02df6354359a4",
+      "stl_sha256": "bde227427cf55334c13f5a58671b4adabc6f2f05c7d3d0dc79c4f1051a3873af"
+    },
+    "metrics": {
+      "coordinate_policy": "native_mm_no_registration_no_scaling",
+      "reference": {
+        "valid": true,
+        "root_type": "SOLID",
+        "closed": true,
+        "solids": 1,
+        "faces": 4,
+        "edges": 6,
+        "vertices": 4,
+        "component_count": 1,
+        "bounds_mm": {
+          "min": [
+            -10.34,
+            -10.34,
+            0.0
+          ],
+          "max": [
+            10.34,
+            10.34,
+            0.86
+          ],
+          "size": [
+            20.68,
+            20.68,
+            0.86
+          ]
+        },
+        "material_volume_mm3": 176.1121549571774,
+        "component_volume_sum_mm3": 176.1121549571774,
+        "union_component_count": 1,
+        "material_volume_status": "ok",
+        "material_volume_reason": null
+      },
+      "reconstructed": {
+        "valid": true,
+        "root_type": "SOLID",
+        "closed": true,
+        "solids": 1,
+        "faces": 4,
+        "edges": 6,
+        "vertices": 4,
+        "component_count": 1,
+        "bounds_mm": {
+          "min": [
+            -10.34,
+            -10.34,
+            0.0
+          ],
+          "max": [
+            10.34,
+            10.34,
+            0.86
+          ],
+          "size": [
+            20.68,
+            20.68,
+            0.86
+          ]
+        },
+        "material_volume_mm3": 176.11215495717735,
+        "component_volume_sum_mm3": 176.11215495717735,
+        "union_component_count": 1,
+        "material_volume_status": "ok",
+        "material_volume_reason": null
+      },
+      "status": "ok",
+      "bbox_max_coordinate_error_mm": 0.0,
+      "relative_volume_error": 3.227682886205656e-16,
+      "reference_union_volume_mm3": 176.1121549571774,
+      "reconstructed_union_volume_mm3": 176.11215495717735,
+      "intersection_volume_mm3": 176.11215495717735,
+      "union_volume_mm3": 176.1121549571774,
+      "iou": 0.9999999999999997,
+      "reconstructed_minus_reference_mm3": 0.0,
+      "reference_minus_reconstructed_mm3": 0.0,
+      "symmetric_difference_volume_mm3": 0.0,
+      "boolean_status": "ok",
+      "boolean_method": "single_solid_common_and_bidirectional_cuts",
+      "boolean_equivalence": "within_kernel_tolerance",
+      "intersection_topology": {
+        "root_type": "COMPOUND",
+        "solids": 1,
+        "faces": 4,
+        "reconstructed_union_component_count": 1,
+        "reference_union_component_count": 1,
+        "method": "single_solid_common_and_bidirectional_cuts",
+        "component_policy": "non-overlapping Solid components of exact material unions"
+      },
+      "surface_status": "ok",
+      "surface_distance_mm": {
+        "max": 5.37943028362551e-14,
+        "rms": 2.508770653267331e-14,
+        "p95": 4.7708072517477165e-14,
+        "count": 128
+      },
+      "surface_sampling": {
+        "method": "deterministic unique tessellation vertices to opposite exact BRep",
+        "mesh_tolerance_mm": 0.12,
+        "requested_count_total": 128,
+        "is_hausdorff": false,
+        "area_weighted": false,
+        "reconstructed_to_reference": {
+          "max": 5.345924927998952e-14,
+          "rms": 2.528431162888065e-14,
+          "p95": 4.8731663724740285e-14,
+          "count": 64
+        },
+        "reference_to_reconstructed": {
+          "max": 5.37943028362551e-14,
+          "rms": 2.4889548481094006e-14,
+          "p95": 4.754804326185922e-14,
+          "count": 64
+        },
+        "reconstructed_available_vertices": 504,
+        "reference_available_vertices": 504
+      },
+      "classification": "within_tolerance",
+      "within_tolerance": true,
+      "tolerances": {
+        "bbox_mm": 0.01,
+        "sampled_surface_mm": 0.01,
+        "relative_volume": 0.0001,
+        "iou_min": 0.9999
+      },
+      "qualification": "Numerical geometry comparison only; not manufacturing approval or proof of original feature history",
+      "errors": []
+    },
+    "source_integrity": {
+      "program_unchanged": true,
+      "input_unchanged": true
+    },
+    "evaluator_sha256": {
+      "experiment.py": "7f843732f511ce04392c6b1f8cf7f4ef47642f97e3ef0f768d73746b8b36686f",
+      "geometry.py": "34d45c99f75498ed4a71a9cd13acf4ad369cd61415020fd6b21c1f6b8924fe47",
+      "metrics.py": "eeef4b31f20785b8d63f7bb4ddc90a566538a3c6003431d084b3306667f91f33",
+      "program_policy.py": "5c386ef48e36b379d124d920423065de991b9f19dff7db446d4421fbe2480c3d"
+    }
+  },
+  {
+    "id": "08_tee_nut",
+    "family": "tee_nut",
+    "title": "法兰筒形螺母",
+    "source_row_index": 16521,
+    "source_kind": "synthetic_cadquery_exported_to_step",
+    "input_step": "inputs/original/08_tee_nut.step",
+    "input_sha256": "258996c2e315a1d1b8072e2becf35ca38c9e173d3c2a59484c5b4588fac69a76",
+    "input_bytes": 13416,
+    "program_path": "models/08_tee_nut.py",
+    "status": "completed",
+    "frozen_program": {
+      "id": "08_tee_nut",
+      "program_path": "models/08_tee_nut.py",
+      "frozen_path": "outputs/frozen/08_tee_nut.py",
+      "program_sha256": "534afc618d88d3376897097e31a3f55e31cb30cd9e5220e3b362ea9a6cca95a9",
+      "code_lines": 59,
+      "source_policy": {
+        "passed": true,
+        "sha256": "534afc618d88d3376897097e31a3f55e31cb30cd9e5220e3b362ea9a6cca95a9",
+        "line_count": 59,
+        "scope": "Static source audit and trusted independent reconstruction; not an adversarial sandbox."
+      }
+    },
+    "built_before_reference_at": "2026-11-30T11:03:08.247220+08:00",
+    "evaluated_at": "2026-11-30T11:03:08.688561+08:00",
+    "duration_seconds": 0.544,
+    "parameters": {
+      "flange_radius": 9.435,
+      "flange_thickness": 1.13,
+      "sleeve_radius": 3.775,
+      "sleeve_length": 8.49,
+      "bore_radius": 2.36,
+      "flange_underside_z": 0.0
+    },
+    "recovery_notes": {
+      "method": "Two concentric annular extrusions joined at the measured flange underside.",
+      "observations": [
+        "The STEP contains one solid bounded by three cylindrical and three planar surfaces.",
+        "A flange of radius 9.435 occupies Z=0 to 1.13; a sleeve of radius 3.775 occupies Z=-8.49 to 0.",
+        "The centred bore has radius 2.36 and is continuous through the 9.62 overall height.",
+        "No internal thread, prong, slot, chamfer, or fillet exists in the supplied geometry."
+      ],
+      "assumptions": [
+        "The supplied tee-nut label is descriptive only; reconstruction follows the plain flanged sleeve surfaces."
+      ],
+      "limitations": [
+        "The geometry does not establish a thread standard, nominal size, or manufactured anti-rotation mechanism.",
+        "Two annular extrusions reproduce the observed shape but do not claim the original modelling history."
+      ]
+    },
+    "builder_statistics": {
+      "valid": true,
+      "root_type": "COMPOUND",
+      "closed": true,
+      "solids": 1,
+      "faces": 6,
+      "edges": 9,
+      "vertices": 6,
+      "component_count": 1,
+      "bounds_mm": {
+        "min": [
+          -9.435,
+          -9.435,
+          -8.490000000000002
+        ],
+        "max": [
+          9.435,
+          9.435,
+          1.13
+        ],
+        "size": [
+          18.87,
+          18.87,
+          9.620000000000001
+        ]
+      },
+      "material_volume_mm3": 527.7874982588434,
+      "component_volume_sum_mm3": 527.7874982588434,
+      "union_component_count": 1,
+      "material_volume_status": "ok",
+      "material_volume_reason": null
+    },
+    "step_roundtrip": {
+      "passed": true,
+      "maximum_bbox_coordinate_error_mm": 0.0
+    },
+    "artifacts": {
+      "step": "outputs/08_tee_nut/reconstructed.step",
+      "stl": "outputs/08_tee_nut/reconstructed.stl",
+      "step_sha256": "8066b0ccc1fc4d2e06a7cfd967ac76b5410ae5a84a45bf55f1eec7a19a938280",
+      "stl_sha256": "dac949d2f14f37a8fb85315d5556dc5a2973bf20ea260a980db392377a5b2b62"
+    },
+    "metrics": {
+      "coordinate_policy": "native_mm_no_registration_no_scaling",
+      "reference": {
+        "valid": true,
+        "root_type": "SOLID",
+        "closed": true,
+        "solids": 1,
+        "faces": 6,
+        "edges": 9,
+        "vertices": 6,
+        "component_count": 1,
+        "bounds_mm": {
+          "min": [
+            -9.435,
+            -9.435,
+            -8.49
+          ],
+          "max": [
+            9.435,
+            9.435,
+            1.1300000000000008
+          ],
+          "size": [
+            18.87,
+            18.87,
+            9.620000000000001
+          ]
+        },
+        "material_volume_mm3": 527.7874982588523,
+        "component_volume_sum_mm3": 527.7874982588523,
+        "union_component_count": 1,
+        "material_volume_status": "ok",
+        "material_volume_reason": null
+      },
+      "reconstructed": {
+        "valid": true,
+        "root_type": "SOLID",
+        "closed": true,
+        "solids": 1,
+        "faces": 6,
+        "edges": 9,
+        "vertices": 6,
+        "component_count": 1,
+        "bounds_mm": {
+          "min": [
+            -9.435,
+            -9.435,
+            -8.490000000000002
+          ],
+          "max": [
+            9.435,
+            9.435,
+            1.13
+          ],
+          "size": [
+            18.87,
+            18.87,
+            9.620000000000001
+          ]
+        },
+        "material_volume_mm3": 527.7874982588523,
+        "component_volume_sum_mm3": 527.7874982588523,
+        "union_component_count": 1,
+        "material_volume_status": "ok",
+        "material_volume_reason": null
+      },
+      "status": "ok",
+      "bbox_max_coordinate_error_mm": 1.7763568394002505e-15,
+      "relative_volume_error": 0.0,
+      "reference_union_volume_mm3": 527.7874982588523,
+      "reconstructed_union_volume_mm3": 527.7874982588523,
+      "intersection_volume_mm3": 527.7874982588523,
+      "union_volume_mm3": 527.7874982588523,
+      "iou": 1.0,
+      "reconstructed_minus_reference_mm3": 0.0,
+      "reference_minus_reconstructed_mm3": 0.0,
+      "symmetric_difference_volume_mm3": 0.0,
+      "boolean_status": "ok",
+      "boolean_method": "single_solid_common_and_bidirectional_cuts",
+      "boolean_equivalence": "within_kernel_tolerance",
+      "intersection_topology": {
+        "root_type": "COMPOUND",
+        "solids": 1,
+        "faces": 6,
+        "reconstructed_union_component_count": 1,
+        "reference_union_component_count": 1,
+        "method": "single_solid_common_and_bidirectional_cuts",
+        "component_policy": "non-overlapping Solid components of exact material unions"
+      },
+      "surface_status": "ok",
+      "surface_distance_mm": {
+        "max": 4.4908626415742574e-14,
+        "rms": 1.640038899369503e-14,
+        "p95": 4.121669174127862e-14,
+        "count": 128
+      },
+      "surface_sampling": {
+        "method": "deterministic unique tessellation vertices to opposite exact BRep",
+        "mesh_tolerance_mm": 0.12,
+        "requested_count_total": 128,
+        "is_hausdorff": false,
+        "area_weighted": false,
+        "reconstructed_to_reference": {
+          "max": 3.351985355948273e-14,
+          "rms": 9.370593730447072e-15,
+          "p95": 1.7445503630656557e-14,
+          "count": 64
+        },
+        "reference_to_reconstructed": {
+          "max": 4.4908626415742574e-14,
+          "rms": 2.121644389213075e-14,
+          "p95": 4.384415093098064e-14,
+          "count": 64
+        },
+        "reconstructed_available_vertices": 756,
+        "reference_available_vertices": 756
+      },
+      "classification": "within_tolerance",
+      "within_tolerance": true,
+      "tolerances": {
+        "bbox_mm": 0.01,
+        "sampled_surface_mm": 0.01,
+        "relative_volume": 0.0001,
+        "iou_min": 0.9999
+      },
+      "qualification": "Numerical geometry comparison only; not manufacturing approval or proof of original feature history",
+      "errors": []
+    },
+    "source_integrity": {
+      "program_unchanged": true,
+      "input_unchanged": true
+    },
+    "evaluator_sha256": {
+      "experiment.py": "7f843732f511ce04392c6b1f8cf7f4ef47642f97e3ef0f768d73746b8b36686f",
+      "geometry.py": "34d45c99f75498ed4a71a9cd13acf4ad369cd61415020fd6b21c1f6b8924fe47",
+      "metrics.py": "eeef4b31f20785b8d63f7bb4ddc90a566538a3c6003431d084b3306667f91f33",
+      "program_policy.py": "5c386ef48e36b379d124d920423065de991b9f19dff7db446d4421fbe2480c3d"
+    }
+  },
+  {
+    "id": "09_washer",
+    "family": "washer",
+    "title": "圆角垫圈",
+    "source_row_index": 14606,
+    "source_kind": "synthetic_cadquery_exported_to_step",
+    "input_step": "inputs/original/09_washer.step",
+    "input_sha256": "849b252a760faa9e6abefc29f48de38eb641f9c1538689568eeb51cee0e3ca73",
+    "input_bytes": 15617,
+    "program_path": "models/09_washer.py",
+    "status": "completed",
+    "frozen_program": {
+      "id": "09_washer",
+      "program_path": "models/09_washer.py",
+      "frozen_path": "outputs/frozen/09_washer.py",
+      "program_sha256": "69603aa2f3a122ab85d49b1b39ff6c730cc4663b63942ba42618d920c68e7f42",
+      "code_lines": 48,
+      "source_policy": {
+        "passed": true,
+        "sha256": "69603aa2f3a122ab85d49b1b39ff6c730cc4663b63942ba42618d920c68e7f42",
+        "line_count": 48,
+        "scope": "Static source audit and trusted independent reconstruction; not an adversarial sandbox."
+      }
+    },
+    "built_before_reference_at": "2026-11-30T11:03:11.559123+08:00",
+    "evaluated_at": "2026-11-30T11:03:12.488376+08:00",
+    "duration_seconds": 1.095,
+    "parameters": {
+      "outer_radius": 46.53,
+      "inner_radius": 26.3,
+      "thickness": 8.09,
+      "end_fillet_radius": 0.4,
+      "axis": "X",
+      "base_x": 0.0,
+      "rounded_end": "+X"
+    },
+    "recovery_notes": {
+      "method": "Analytic annular extrusion with two measured toroidal edge fillets.",
+      "observations": [
+        "The coaxial cylindrical radii are 46.53 and 26.30, on the X axis.",
+        "The axial planar ends are x=0 and x=8.09.",
+        "Only the +X inner and outer circular edges have radius-0.40 fillets.",
+        "The fillet torus major radii are 26.70 and 46.13; tangency occurs at x=7.69."
+      ],
+      "assumptions": [
+        "STEP coordinate units are treated as millimeters."
+      ],
+      "limitations": [
+        "Equivalent geometry does not identify a unique original feature history."
+      ]
+    },
+    "builder_statistics": {
+      "valid": true,
+      "root_type": "COMPOUND",
+      "closed": true,
+      "solids": 1,
+      "faces": 6,
+      "edges": 10,
+      "vertices": 6,
+      "component_count": 1,
+      "bounds_mm": {
+        "min": [
+          0.0,
+          -46.53,
+          -46.53
+        ],
+        "max": [
+          8.09,
+          46.53,
+          46.53
+        ],
+        "size": [
+          8.09,
+          93.06,
+          93.06
+        ]
+      },
+      "material_volume_mm3": 37430.21462285828,
+      "component_volume_sum_mm3": 37430.21462285828,
+      "union_component_count": 1,
+      "material_volume_status": "ok",
+      "material_volume_reason": null
+    },
+    "step_roundtrip": {
+      "passed": true,
+      "maximum_bbox_coordinate_error_mm": 0.0
+    },
+    "artifacts": {
+      "step": "outputs/09_washer/reconstructed.step",
+      "stl": "outputs/09_washer/reconstructed.stl",
+      "step_sha256": "471da79767cc51290c7bd474e2b9f27b1e2f373ea80da2a94b4420b89149ab0a",
+      "stl_sha256": "cb7c2e72ea4e999a2598b70d84033340ae07e5fd0b5873dc08cddcfe9b3154cd"
+    },
+    "metrics": {
+      "coordinate_policy": "native_mm_no_registration_no_scaling",
+      "reference": {
+        "valid": true,
+        "root_type": "SOLID",
+        "closed": true,
+        "solids": 1,
+        "faces": 6,
+        "edges": 10,
+        "vertices": 6,
+        "component_count": 1,
+        "bounds_mm": {
+          "min": [
+            0.0,
+            -46.53,
+            -46.53
+          ],
+          "max": [
+            8.09,
+            46.53,
+            46.53
+          ],
+          "size": [
+            8.09,
+            93.06,
+            93.06
+          ]
+        },
+        "material_volume_mm3": 37430.214622859115,
+        "component_volume_sum_mm3": 37430.214622859115,
+        "union_component_count": 1,
+        "material_volume_status": "ok",
+        "material_volume_reason": null
+      },
+      "reconstructed": {
+        "valid": true,
+        "root_type": "SOLID",
+        "closed": true,
+        "solids": 1,
+        "faces": 6,
+        "edges": 10,
+        "vertices": 6,
+        "component_count": 1,
+        "bounds_mm": {
+          "min": [
+            0.0,
+            -46.53,
+            -46.53
+          ],
+          "max": [
+            8.09,
+            46.53,
+            46.53
+          ],
+          "size": [
+            8.09,
+            93.06,
+            93.06
+          ]
+        },
+        "material_volume_mm3": 37430.214622859115,
+        "component_volume_sum_mm3": 37430.214622859115,
+        "union_component_count": 1,
+        "material_volume_status": "ok",
+        "material_volume_reason": null
+      },
+      "status": "ok",
+      "bbox_max_coordinate_error_mm": 0.0,
+      "relative_volume_error": 0.0,
+      "reference_union_volume_mm3": 37430.214622859115,
+      "reconstructed_union_volume_mm3": 37430.214622859115,
+      "intersection_volume_mm3": 37430.214622859115,
+      "union_volume_mm3": 37430.214622859115,
+      "iou": 1.0,
+      "reconstructed_minus_reference_mm3": 0.0,
+      "reference_minus_reconstructed_mm3": 0.0,
+      "symmetric_difference_volume_mm3": 0.0,
+      "boolean_status": "ok",
+      "boolean_method": "single_solid_common_and_bidirectional_cuts",
+      "boolean_equivalence": "within_kernel_tolerance",
+      "intersection_topology": {
+        "root_type": "COMPOUND",
+        "solids": 1,
+        "faces": 6,
+        "reconstructed_union_component_count": 1,
+        "reference_union_component_count": 1,
+        "method": "single_solid_common_and_bidirectional_cuts",
+        "component_policy": "non-overlapping Solid components of exact material unions"
+      },
+      "surface_status": "ok",
+      "surface_distance_mm": {
+        "max": 2.2052745598292801e-13,
+        "rms": 7.85453191496295e-14,
+        "p95": 1.840325100779818e-13,
+        "count": 128
+      },
+      "surface_sampling": {
+        "method": "deterministic unique tessellation vertices to opposite exact BRep",
+        "mesh_tolerance_mm": 0.12,
+        "requested_count_total": 128,
+        "is_hausdorff": false,
+        "area_weighted": false,
+        "reconstructed_to_reference": {
+          "max": 2.2052745598292801e-13,
+          "rms": 8.589759713561266e-14,
+          "p95": 1.987580190356674e-13,
+          "count": 64
+        },
+        "reference_to_reconstructed": {
+          "max": 2.0275578500694521e-13,
+          "rms": 7.042966084656589e-14,
+          "p95": 1.6309108229504722e-13,
+          "count": 64
+        },
+        "reconstructed_available_vertices": 8568,
+        "reference_available_vertices": 8568
+      },
+      "classification": "within_tolerance",
+      "within_tolerance": true,
+      "tolerances": {
+        "bbox_mm": 0.01,
+        "sampled_surface_mm": 0.01,
+        "relative_volume": 0.0001,
+        "iou_min": 0.9999
+      },
+      "qualification": "Numerical geometry comparison only; not manufacturing approval or proof of original feature history",
+      "errors": []
+    },
+    "source_integrity": {
+      "program_unchanged": true,
+      "input_unchanged": true
+    },
+    "evaluator_sha256": {
+      "experiment.py": "7f843732f511ce04392c6b1f8cf7f4ef47642f97e3ef0f768d73746b8b36686f",
+      "geometry.py": "34d45c99f75498ed4a71a9cd13acf4ad369cd61415020fd6b21c1f6b8924fe47",
+      "metrics.py": "eeef4b31f20785b8d63f7bb4ddc90a566538a3c6003431d084b3306667f91f33",
+      "program_policy.py": "5c386ef48e36b379d124d920423065de991b9f19dff7db446d4421fbe2480c3d"
+    }
+  }
+]

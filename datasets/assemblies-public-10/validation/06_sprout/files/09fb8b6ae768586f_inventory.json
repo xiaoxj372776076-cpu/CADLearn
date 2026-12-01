@@ -1,0 +1,79 @@
+{
+  "sha256": "463f22189f691ff0a5680414c22234a213b8ee2f0063f6147c8e21c8e9f756f8",
+  "size_bytes": 46045,
+  "status": "ok",
+  "read_status": "IFSelect_RetDone",
+  "transfer_status": true,
+  "input_units": {
+    "length": [
+      "INCH"
+    ],
+    "angle": [
+      "radian"
+    ],
+    "solid_angle": [
+      "steradian"
+    ]
+  },
+  "input_units_scope": "root_file",
+  "output_length_unit": "mm",
+  "step_root_count": 1,
+  "free_shape_count": 1,
+  "assembly_definition_count": 0,
+  "leaf_definition_count": 1,
+  "geometric_leaf_definition_count": 1,
+  "leaf_occurrence_count": 1,
+  "occurrence_count": 1,
+  "definitions": [
+    {
+      "definition_id": "0:1:1:1",
+      "name": "safety_plate",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 18,
+      "edges": 48,
+      "vertices": 32,
+      "valid": true
+    }
+  ],
+  "occurrences": [
+    {
+      "occurrence_id": "occ_1",
+      "parent_occurrence_id": null,
+      "label_id": "0:1:1:1",
+      "definition_id": "0:1:1:1",
+      "name": "safety_plate",
+      "is_reference": false,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    }
+  ],
+  "external_references": [],
+  "external_resolution_status": "no_external_references",
+  "hierarchy_truncated": false,
+  "validity_checked": true,
+  "errors": [],
+  "assembly_sequence_available": false,
+  "assembly_feasibility": "not_evaluated"
+}

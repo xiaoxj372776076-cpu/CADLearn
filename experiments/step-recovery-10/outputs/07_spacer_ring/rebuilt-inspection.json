@@ -1,0 +1,118 @@
+{
+  "valid": true,
+  "root_type": "SOLID",
+  "closed": true,
+  "solids": 1,
+  "faces": 4,
+  "edges": 6,
+  "vertices": 4,
+  "component_count": 1,
+  "bounds_mm": {
+    "min": [
+      -10.34,
+      -10.34,
+      0.0
+    ],
+    "max": [
+      10.34,
+      10.34,
+      0.86
+    ],
+    "size": [
+      20.68,
+      20.68,
+      0.86
+    ]
+  },
+  "material_volume_mm3": 176.11215495717735,
+  "component_volume_sum_mm3": 176.11215495717735,
+  "union_component_count": 1,
+  "material_volume_status": "ok",
+  "material_volume_reason": null,
+  "sha256": "8290e43478ba06a5fec1330b1b942069858512b25ad2ecae58d02df6354359a4",
+  "size_bytes": 9616,
+  "declared_length_units": [
+    "millimetre"
+  ],
+  "input_units": {
+    "length": [
+      "millimetre"
+    ],
+    "angle": [
+      "radian"
+    ],
+    "solid_angle": [
+      "steradian"
+    ]
+  },
+  "output_length_unit": "mm",
+  "face_types": {
+    "CYLINDER": 2,
+    "PLANE": 2
+  },
+  "analytic_faces": [
+    {
+      "face_index": 1,
+      "type": "CYLINDER",
+      "area_mm2": 55.87259702556742,
+      "radius_mm": 10.34,
+      "origin_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "axis_direction": [
+        -0.0,
+        -0.0,
+        -1.0
+      ]
+    },
+    {
+      "face_index": 2,
+      "type": "CYLINDER",
+      "area_mm2": 34.9068642925692,
+      "radius_mm": 6.46,
+      "origin_mm": [
+        4.928132721492e-14,
+        -3.477694627218e-16,
+        0.0
+      ],
+      "axis_direction": [
+        -0.0,
+        -0.0,
+        -1.0
+      ]
+    },
+    {
+      "face_index": 3,
+      "type": "PLANE",
+      "area_mm2": 204.781575531597,
+      "origin_mm": [
+        -2.644951900463e-16,
+        6.358858300791e-16,
+        0.0
+      ],
+      "axis_direction": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "face_index": 4,
+      "type": "PLANE",
+      "area_mm2": 204.781575531597,
+      "origin_mm": [
+        -2.644951900463e-16,
+        6.358858300791e-16,
+        0.86
+      ],
+      "axis_direction": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "geometry_evidence_errors": []
+}

@@ -1,0 +1,202 @@
+{
+  "sha256": "efa19a6dd2ccb459248500c76629cfa840630e7e15d9e146394d31da1525dd61",
+  "size_bytes": 551437,
+  "status": "ok",
+  "read_status": "IFSelect_RetDone",
+  "transfer_status": true,
+  "input_units": {
+    "length": [
+      "millimetre"
+    ],
+    "angle": [
+      "radian"
+    ],
+    "solid_angle": [
+      "steradian"
+    ]
+  },
+  "input_units_scope": "root_file",
+  "output_length_unit": "mm",
+  "step_root_count": 1,
+  "free_shape_count": 1,
+  "assembly_definition_count": 1,
+  "leaf_definition_count": 3,
+  "geometric_leaf_definition_count": 1,
+  "leaf_occurrence_count": 3,
+  "occurrence_count": 4,
+  "definitions": [
+    {
+      "definition_id": "0:1:1:1",
+      "name": "Upper_arm_SO101 v1",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 1,
+      "shells": 1,
+      "faces": 326,
+      "edges": 916,
+      "vertices": 592,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:2",
+      "name": "Wiring_holder v1",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 0,
+      "shells": 0,
+      "faces": 0,
+      "edges": 0,
+      "vertices": 0,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:3",
+      "name": "Wiring_holder v1 (1)",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 0,
+      "shells": 0,
+      "faces": 0,
+      "edges": 0,
+      "vertices": 0,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:4",
+      "name": "SOLID",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 326,
+      "edges": 916,
+      "vertices": 592,
+      "valid": true
+    }
+  ],
+  "occurrences": [
+    {
+      "occurrence_id": "occ_1",
+      "parent_occurrence_id": null,
+      "label_id": "0:1:1:1",
+      "definition_id": "0:1:1:1",
+      "name": "Upper_arm_SO101 v1",
+      "is_reference": false,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_2",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:1",
+      "definition_id": "0:1:1:2",
+      "name": "Wiring_holder v1:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.9135454576426006,
+          1.1289209652537464e-16,
+          -0.40673664307580093,
+          9.24968726966733
+        ],
+        [
+          0.40673664307580093,
+          -2.535598002791354e-16,
+          0.9135454576426006,
+          21.6453490830764
+        ],
+        [
+          -3.286062348947502e-32,
+          -1.0,
+          -2.7755575615628933e-16,
+          -11.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_3",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:2",
+      "definition_id": "0:1:1:3",
+      "name": "Wiring_holder v1 (1):1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.9135454576426009,
+          -5.213106265665596e-15,
+          0.4067366430758004,
+          78.5167473892383
+        ],
+        [
+          -0.4067366430758004,
+          -3.645359014807436e-16,
+          -0.9135454576426009,
+          2.45965091692357
+        ],
+        [
+          4.910679658055875e-15,
+          -1.0,
+          -1.787341225548862e-15,
+          -11.0000000000002
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_4",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:3",
+      "definition_id": "0:1:1:4",
+      "name": "=>[0:1:1:4]",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    }
+  ],
+  "external_references": [],
+  "external_resolution_status": "no_external_references",
+  "hierarchy_truncated": false,
+  "validity_checked": true,
+  "errors": [],
+  "assembly_sequence_available": false,
+  "assembly_feasibility": "not_evaluated"
+}

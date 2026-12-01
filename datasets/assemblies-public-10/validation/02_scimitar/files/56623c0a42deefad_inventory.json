@@ -1,0 +1,161 @@
+{
+  "sha256": "9abddb49c8ead004ee234610f048d5235622aeb40637ffd9a781902110b8d98f",
+  "size_bytes": 1516914,
+  "status": "ok",
+  "read_status": "IFSelect_RetDone",
+  "transfer_status": true,
+  "input_units": {
+    "length": [
+      "millimetre"
+    ],
+    "angle": [
+      "radian"
+    ],
+    "solid_angle": [
+      "steradian"
+    ]
+  },
+  "input_units_scope": "root_file",
+  "output_length_unit": "mm",
+  "step_root_count": 1,
+  "free_shape_count": 1,
+  "assembly_definition_count": 1,
+  "leaf_definition_count": 2,
+  "geometric_leaf_definition_count": 2,
+  "leaf_occurrence_count": 2,
+  "occurrence_count": 3,
+  "definitions": [
+    {
+      "definition_id": "0:1:1:1",
+      "name": "021_Battery_Tattu",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 2,
+      "shells": 2,
+      "faces": 495,
+      "edges": 1384,
+      "vertices": 860,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:2",
+      "name": "tattu 1300mAh_4S",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 82,
+      "edges": 216,
+      "vertices": 140,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:3",
+      "name": "XT60 Buchse_Predeterminado",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 413,
+      "edges": 1168,
+      "vertices": 720,
+      "valid": true
+    }
+  ],
+  "occurrences": [
+    {
+      "occurrence_id": "occ_1",
+      "parent_occurrence_id": null,
+      "label_id": "0:1:1:1",
+      "definition_id": "0:1:1:1",
+      "name": "021_Battery_Tattu",
+      "is_reference": false,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_2",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:1",
+      "definition_id": "0:1:1:2",
+      "name": "NAUO1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.9720161226348691,
+          -0.13444981956563526,
+          0.1926341178416827,
+          -60.266691415485276
+        ],
+        [
+          -0.16941346378345945,
+          0.969275595767912,
+          -0.17833647338009703,
+          3.2161487918072624
+        ],
+        [
+          -0.16273824266829737,
+          -0.20598074052572904,
+          -0.9649291160006039,
+          26.38104834637722
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_3",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:2",
+      "definition_id": "0:1:1:3",
+      "name": "NAUO2",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.2926543193458495,
+          0.19676296928707016,
+          -0.9357551941002268,
+          -60.07132469807532
+        ],
+        [
+          0.9168940996923127,
+          -0.2200102858347274,
+          -0.33301754319606797,
+          17.349820872147085
+        ],
+        [
+          -0.2714012883492652,
+          -0.9554474386612051,
+          -0.1160238451272064,
+          46.79192940185932
+        ]
+      ]
+    }
+  ],
+  "external_references": [],
+  "external_resolution_status": "no_external_references",
+  "hierarchy_truncated": false,
+  "validity_checked": true,
+  "errors": [],
+  "assembly_sequence_available": false,
+  "assembly_feasibility": "not_evaluated"
+}

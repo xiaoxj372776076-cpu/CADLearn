@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="CADLearn 本地 CAD 学习档案：公开资产、装配样本、STEP 重建与来源证据。">
+  <title>CADLearn | CAD 数据学习档案</title>
+  <style>__ATLAS_CSS__</style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳到内容</a>
+  <header class="masthead shell">
+    <a class="brand" href="#assets" aria-label="CADLearn 资产库">
+      <span class="brand-mark" aria-hidden="true"></span><span>CADLearn</span>
+    </a>
+    <div class="masthead-note"><span>本地学习档案</span><span id="build-date">离线目录 · 可复查证据</span></div>
+  </header>
+
+  <main id="main-content" class="shell">
+    <section class="hero" aria-labelledby="page-title">
+      <div>
+        <p class="eyebrow">CAD DATA / GEOMETRY / EVIDENCE</p>
+        <h1 id="page-title">CAD 数据学习档案<span>模型可见，证据可查。</span></h1>
+        <p class="hero-description">把公开模型、装配样本和 STEP 重建实验收进同一份本地目录。先确认文件与来源，再讨论几何、代码和可行的装配流程。</p>
+      </div>
+      <aside class="hero-note" aria-label="学习边界">
+        <span class="small-label">阅读边界</span>
+        <p>可视化不等于重建。<br>完整模型不等于可行装配。<br>公开下载不等于训练许可。</p>
+        <a class="text-link" href="#sources" data-go-tab="sources">查看来源与限制</a>
+      </aside>
+    </section>
+
+    <section class="stats" aria-label="资产统计">
+      <div class="stat stat-primary"><span class="stat-value" id="stat-new">--</span><span class="stat-label">本轮新下载</span><span class="stat-note" id="stat-new-note">经文件收据核验</span></div>
+      <div class="stat"><span class="stat-value" id="stat-direct">--</span><span class="stat-label">原站直接下载</span><span class="stat-note">不含研究镜像与补充来源</span></div>
+      <div class="stat"><span class="stat-value" id="stat-open">--</span><span class="stat-label">研究镜像 / 开放补充</span><span class="stat-note">保留实际来源，不冒充原站</span></div>
+      <div class="stat"><span class="stat-value" id="stat-legacy">--</span><span class="stat-label">此前已有资产</span><span class="stat-note">不计入本轮下载目标</span></div>
+    </section>
+    <p class="count-boundary" id="count-boundary">统计口径以收集记录为准；新下载与旧资产分开，原站与开放补充分开。</p>
+    <details id="meta-notes-wrap" class="meta-notes" hidden><summary>统计与收集说明</summary><ul id="meta-notes"></ul></details>
+
+    <div class="atlas-nav-wrap">
+      <nav class="atlas-nav" role="tablist" aria-label="学习档案栏目">
+        <button id="tab-assets" class="atlas-tab" type="button" role="tab" aria-selected="true" aria-controls="panel-assets" data-tab="assets">资产库<span id="tab-count-assets" class="tab-count"></span></button>
+        <button id="tab-assemblies" class="atlas-tab" type="button" role="tab" aria-selected="false" aria-controls="panel-assemblies" tabindex="-1" data-tab="assemblies">装配样本<span id="tab-count-assemblies" class="tab-count"></span></button>
+        <button id="tab-recovery" class="atlas-tab" type="button" role="tab" aria-selected="false" aria-controls="panel-recovery" tabindex="-1" data-tab="recovery">STEP 恢复<span id="tab-count-recovery" class="tab-count"></span></button>
+        <button id="tab-sources" class="atlas-tab" type="button" role="tab" aria-selected="false" aria-controls="panel-sources" tabindex="-1" data-tab="sources">来源与限制<span id="tab-count-sources" class="tab-count"></span></button>
+        <button id="tab-knowledge" class="atlas-tab" type="button" role="tab" aria-selected="false" aria-controls="panel-knowledge" tabindex="-1" data-tab="knowledge">知识</button>
+      </nav>
+    </div>
+
+    <p id="app-status" class="app-status" role="status" aria-live="polite" hidden></p>
+    <noscript><p class="notice warning">此档案需要启用 JavaScript 才能读取内嵌数据和显示本地 3D 网格；不会从外部接口加载模型。</p></noscript>
+
+    <section id="panel-assets" class="tab-panel" role="tabpanel" aria-labelledby="tab-assets">
+      <header class="section-heading"><div><p class="small-label">ASSET LIBRARY</p><h2>从文件开始。</h2></div><p>缩略图与 3D 仅来自实际解析结果。未解析文件仍保留在目录中。</p></header>
+      <div class="batch-filter" role="group" aria-label="选择收集批次"><button class="batch-button" type="button" data-scope="all" aria-pressed="true">全部资产</button><button class="batch-button" type="button" data-scope="new" aria-pressed="false">本轮新增</button><button class="batch-button" type="button" data-scope="existing" aria-pressed="false">此前已有</button></div>
+      <div id="asset-context" class="asset-context" hidden><p id="asset-context-label"></p><button id="clear-asset-context" class="text-button" type="button">退出样本筛选</button></div>
+      <form id="asset-filters" class="filter-bar" role="search" aria-label="筛选 CAD 资产">
+        <div class="control search-control"><label for="asset-search">搜索资产</label><input id="asset-search" name="search" type="search" placeholder="名称、零件、来源或文件路径" autocomplete="off"></div>
+        <div class="control"><label for="asset-category">领域 / 分类</label><select id="asset-category" name="category"><option value="">全部分类</option></select></div>
+        <div class="control"><label for="asset-source">实际来源</label><select id="asset-source" name="source"><option value="">全部来源</option></select></div>
+        <div class="control"><label for="asset-format">文件格式</label><select id="asset-format" name="format"><option value="">全部格式</option></select></div>
+        <label class="check-control" for="asset-preview"><input id="asset-preview" name="preview" type="checkbox"><span>仅可预览</span></label>
+      </form>
+      <div class="result-bar"><p id="asset-result-count" role="status" aria-live="polite">正在读取内嵌资产目录</p><button id="reset-filters" class="text-button" type="button">清除筛选</button></div>
+      <div id="asset-grid" class="asset-grid"></div>
+      <div id="assets-empty" class="empty-state" hidden><span class="small-label">NO MATCHES</span><h3>没有匹配的资产</h3><p>尝试其他关键词，或清除来源、格式与预览条件。</p><button class="button" id="empty-reset" type="button">显示全部资产</button></div>
+      <div class="load-more-wrap"><button id="load-more-assets" class="button" type="button" hidden>显示更多资产</button><p id="asset-page-note" class="subtle"></p></div>
+    </section>
+
+    <section id="panel-assemblies" class="tab-panel" role="tabpanel" aria-labelledby="tab-assemblies" hidden>
+      <header class="section-heading"><div><p class="small-label">ASSEMBLY STUDIES</p><h2>整件、零件与装配证据。</h2></div><p>分别记录整件、独立零件和验证状态，不把“有模型”写成“可装配”。</p></header>
+      <div id="gallery-collection" hidden><div id="gallery-collection-summary" class="notice"></div><div id="gallery-collection-actions" class="assembly-actions"></div><div id="gallery-featured-grid" class="assembly-grid"></div></div>
+      <div id="sequence-collection" hidden><div id="sequence-collection-summary" class="notice"></div><div id="sequence-collection-actions" class="assembly-actions"></div><div id="sequence-featured-grid" class="assembly-grid"></div></div>
+      <div id="author-manual-collection" hidden><header class="section-heading"><div><p class="small-label">MANUFACTURER MANUALS</p><h3>原厂模型与装配说明。</h3></div><p>作者提供的 PDF 流程单列，不冒充机器轨迹。示图来自原厂说明书。</p></header><div id="author-manual-grid" class="assembly-grid"></div></div>
+      <h3>此前 10 组 STEP 参考装配</h3>
+      <aside class="notice"><strong>当前验证边界</strong><p>装配 STEP 与独立零件是恢复流程的输入。可行顺序仍需检查零件对应关系、刚体避碰、配合间隙和工具可达性；不能仅凭最终姿态证明实际可装。</p></aside>
+      <p><a class="button" href="assembly-motion.html">打开原 10 组示意装配动画</a> <span class="subtle">18 秒短视频与可逐步操作的 3D；展开顺序为示意，不是工艺放行。</span></p>
+      <div id="assembly-grid" class="assembly-grid"></div>
+      <div id="assemblies-empty" class="empty-state" hidden><h3>尚无装配样本记录</h3><p>只有具备来源与文件证据的样本才会进入此栏目。</p></div>
+    </section>
+
+    <section id="panel-recovery" class="tab-panel" role="tabpanel" aria-labelledby="tab-recovery" hidden>
+      <header class="section-heading"><div><p class="small-label">STEP RECOVERY</p><h2>几何相近，历史不唯一。</h2></div><p>从未知原始代码的 STEP 恢复独立 CadQuery 程序，再冻结代码、生成模型和比较误差。</p></header>
+      <div id="recovery-intro" class="notice"><strong>独立代码与几何评价分开</strong><p>重建程序不导入原始 STEP / STL / BREP。显示网格仅用于预览，精确几何评价、有效性和失败记录单独保留。</p></div>
+      <div id="recovery-actions" class="recovery-actions"></div>
+      <div id="recovery-grid" class="recovery-grid"></div>
+      <div id="recovery-empty" class="empty-state" hidden><h3>尚无内嵌重建实验</h3><p>实验评价数据未装入此文件时，不显示虚构的重建结果。</p></div>
+    </section>
+
+    <section id="panel-sources" class="tab-panel" role="tabpanel" aria-labelledby="tab-sources" hidden>
+      <header class="section-heading"><div><p class="small-label">PROVENANCE & LIMITS</p><h2>来源公开，权限仍需核实。</h2></div><p>下载入口、实际获取数量、格式与限制一起记录。访问失败和零下载也是研究结果。</p></header>
+      <aside class="notice warning"><strong>不绕过来源限制</strong><p>账号、额度、robots、验证码与再发布条款不是同一类权限。没有下载授权就只保留来源记录；研究镜像和开放补充必须标明实际来源。</p></aside>
+      <div id="source-grid" class="source-grid"></div>
+      <div id="sources-empty" class="empty-state" hidden><h3>尚无来源核验记录</h3><p>公开链接不会被自动视为开放许可。</p></div>
+    </section>
+
+    <section id="panel-knowledge" class="tab-panel" role="tabpanel" aria-labelledby="tab-knowledge" hidden>
+      <header class="section-heading"><div><p class="small-label">LEARNING NOTEBOOK</p><h2>把一次实验，变成可复用的方法。</h2></div><p>代码、策略、经验与 skill 保留清晰入口；不把单次成功推广为未经验证的结论。</p></header>
+      <div id="knowledge-grid" class="knowledge-grid"></div>
+      <div id="knowledge-empty" class="empty-state" hidden><h3>尚无内嵌知识条目</h3><p>文档入口与内容摘要由本地打包记录提供。</p></div>
+    </section>
+  </main>
+
+  <footer class="footer shell"><span>CADLearn · 本地 CAD 学习与可复现实验</span><span id="footer-build">单文件离线预览 · 不调用外部接口</span><a href="#main-content">返回顶部</a></footer>
+
+  <div id="dialog-backdrop" class="dialog-backdrop" hidden></div>
+  <dialog id="asset-dialog" class="asset-dialog" aria-labelledby="detail-title">
+    <header class="dialog-header"><div><p id="detail-kicker" class="small-label">ASSET RECORD</p><h2 id="detail-title">资产详情</h2><p id="detail-subtitle" class="subtle"></p></div><button id="close-detail" class="button button-quiet" type="button">关闭</button></header>
+    <div class="detail-layout">
+      <div class="detail-visual-column">
+        <div id="detail-viewer-grid" class="detail-viewer-grid">
+          <figure class="viewport-panel"><figcaption id="detail-visual-label-a" class="viewport-caption">实际解析网格</figcaption><div class="viewport"><canvas id="detail-canvas-a" tabindex="0" aria-label="资产 3D 预览，拖动旋转，滚轮或双指缩放，方向键旋转，R 重置"></canvas><img id="detail-fallback-a" alt="资产的真实静态预览" hidden><div id="detail-empty-a" class="viewport-empty" hidden></div><span class="viewport-origin" aria-hidden="true">X / Y / Z</span></div></figure>
+        </div>
+        <div class="viewer-controls"><p>拖动旋转 · 滚轮 / 双指缩放</p><div><button id="zoom-out" class="button button-quiet" type="button" aria-label="缩小 3D 模型">缩小</button><button id="zoom-in" class="button button-quiet" type="button" aria-label="放大 3D 模型">放大</button><button id="reset-view" class="button" type="button">重置视角</button></div></div>
+        <p id="viewer-status" class="viewer-status" role="status" aria-live="polite"></p>
+      </div>
+      <aside class="detail-info"><section><h3>几何记录</h3><dl id="detail-measures" class="detail-measures"></dl></section><section><h3>来源与许可</h3><dl id="detail-provenance" class="detail-measures"></dl></section><div id="detail-warnings" class="detail-warnings"></div><div id="detail-actions" class="detail-actions"></div></aside>
+    </div>
+    <details id="detail-record-wrap" class="detail-record-wrap"><summary>查看文件与解析记录</summary><pre id="detail-record" class="record-json"></pre></details>
+  </dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <script id="atlas-data" type="application/json">__ATLAS_DATA__</script>
+  <script>__ATLAS_JS__</script>
+</body>
+</html>

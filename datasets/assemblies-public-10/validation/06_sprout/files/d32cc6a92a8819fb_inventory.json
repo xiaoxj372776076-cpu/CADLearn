@@ -1,0 +1,393 @@
+{
+  "sha256": "683c8170b94a6c73a2e4fd72b6cceb423c03166f058fe85ec1c06a44f505bfdb",
+  "size_bytes": 22779,
+  "status": "ok",
+  "read_status": "IFSelect_RetDone",
+  "transfer_status": true,
+  "input_units": {
+    "length": [
+      "millimetre"
+    ],
+    "angle": [
+      "radian"
+    ],
+    "solid_angle": [
+      "steradian"
+    ]
+  },
+  "input_units_scope": "root_file",
+  "output_length_unit": "mm",
+  "step_root_count": 1,
+  "free_shape_count": 1,
+  "assembly_definition_count": 1,
+  "leaf_definition_count": 5,
+  "geometric_leaf_definition_count": 4,
+  "leaf_occurrence_count": 7,
+  "occurrence_count": 8,
+  "definitions": [
+    {
+      "definition_id": "0:1:1:5",
+      "name": "outlet_subassembly",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 68,
+      "shells": 68,
+      "faces": 344,
+      "edges": 876,
+      "vertices": 572,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:2",
+      "name": "8585K391_Impact-Resistant Polycarbonate Round Tube_8585K391",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 10,
+      "edges": 36,
+      "vertices": 24,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:1",
+      "name": "6432K12_Set Screw Shaft Collar_6432K12",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 2,
+      "shells": 2,
+      "faces": 33,
+      "edges": 72,
+      "vertices": 43,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:4",
+      "name": "1886K1_Rotary Shaft_1886K1",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 8,
+      "edges": 14,
+      "vertices": 8,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:3",
+      "name": "57155K336_Stainless Steel Ball Bearing_57155K336",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 31,
+      "shells": 31,
+      "faces": 130,
+      "edges": 341,
+      "vertices": 227,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:6",
+      "name": "Assem1^outlet_subassembly",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 0,
+      "shells": 0,
+      "faces": 0,
+      "edges": 0,
+      "vertices": 0,
+      "valid": true
+    }
+  ],
+  "occurrences": [
+    {
+      "occurrence_id": "occ_1",
+      "parent_occurrence_id": null,
+      "label_id": "0:1:1:5",
+      "definition_id": "0:1:1:5",
+      "name": "outlet_subassembly",
+      "is_reference": false,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_2",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:5:1",
+      "definition_id": "0:1:1:2",
+      "name": "NAUO39",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          -4.4296388720906425e-33,
+          0.0,
+          72.76282994620067
+        ],
+        [
+          4.4296388720906425e-33,
+          1.0,
+          0.0,
+          81.9939510815465
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          30.728967175506536
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_3",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:5:2",
+      "definition_id": "0:1:1:1",
+      "name": "NAUO40",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.0003298027770849907,
+          -0.0010631549425978261,
+          -0.9999993804656563,
+          115.97586837046101
+        ],
+        [
+          -0.29628278305971756,
+          0.9550996143827537,
+          -0.0011131344499848879,
+          82.04205303310593
+        ],
+        [
+          0.955100206100133,
+          0.2962829666171909,
+          -3.4224874453578363e-16,
+          46.72620854630357
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_4",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:5:3",
+      "definition_id": "0:1:1:4",
+      "name": "NAUO41",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.0009805381511760439,
+          0.0005268901572732483,
+          0.9999993804656563,
+          72.87142333854996
+        ],
+        [
+          -0.8808797029976528,
+          -0.4733388952732104,
+          0.0011131344499848896,
+          81.99407196066744
+        ],
+        [
+          0.4733391885230939,
+          -0.8808802487332198,
+          3.406529344631565e-16,
+          46.7262085463036
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_5",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:5:4",
+      "definition_id": "0:1:1:3",
+      "name": "NAUO42",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          6.441825050697289e-06,
+          -0.0011131158100720542,
+          0.9999993804656563,
+          35.19611169815126
+        ],
+        [
+          -0.005787100614714987,
+          0.9999826350483151,
+          0.001113134449984524,
+          81.95213424738475
+        ],
+        [
+          -0.9999832545722844,
+          -0.0057871042000247905,
+          -4.336808689942019e-19,
+          46.726208546303624
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_6",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:5:5",
+      "definition_id": "0:1:1:1",
+      "name": "NAUO43",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.00022966324040418325,
+          -0.0010891846031551367,
+          -0.9999993804656563,
+          29.435735315699414
+        ],
+        [
+          -0.20632107659894047,
+          0.9784837118126957,
+          -0.0011131344499848894,
+          81.94572217001539
+        ],
+        [
+          0.9784843180173355,
+          0.2063212044220125,
+          -3.4086130456818103e-16,
+          46.72620854630459
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_7",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:5:6",
+      "definition_id": "0:1:1:3",
+      "name": "NAUO44",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.0005635585609961909,
+          0.0009599323164007241,
+          -0.9999993804656563,
+          110.3504291051301
+        ],
+        [
+          -0.5062804514404288,
+          -0.8623681727782931,
+          -0.0011131344499846177,
+          82.03579115898401
+        ],
+        [
+          -0.8623687070453241,
+          0.5062807650987504,
+          -2.3429608947411756e-16,
+          46.726208546303646
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_8",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:5:7",
+      "definition_id": "0:1:1:6",
+      "name": "NAUO45",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          -4.4296388720906425e-33,
+          0.0,
+          -0.0
+        ],
+        [
+          4.4296388720906425e-33,
+          1.0,
+          0.0,
+          -0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -0.0
+        ]
+      ]
+    }
+  ],
+  "external_references": [
+    {
+      "source_file": "outlet_subassembly.STEP",
+      "name": "Assem1^outlet_subassembly.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "outlet_subassembly.STEP",
+      "name": "6432K12_Set Screw Shaft Collar_6432K12.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "outlet_subassembly.STEP",
+      "name": "57155K336_Stainless Steel Ball Bearing_57155K336.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "outlet_subassembly.STEP",
+      "name": "1886K1_Rotary Shaft_1886K1.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "outlet_subassembly.STEP",
+      "name": "8585K391_Impact-Resistant Polycarbonate Round Tube_8585K391.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    }
+  ],
+  "external_resolution_status": "load_status_unavailable",
+  "hierarchy_truncated": false,
+  "validity_checked": true,
+  "errors": [],
+  "assembly_sequence_available": false,
+  "assembly_feasibility": "not_evaluated"
+}

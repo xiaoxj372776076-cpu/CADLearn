@@ -1,0 +1,28 @@
+# Keep source hashes stable even when core.autocrlf is enabled on a new machine.
+* text=auto eol=lf
+
+# Dataset and generated snapshot hashes bind exact bytes, including uppercase CAD.
+datasets/** -text -diff
+experiments/**/inputs/** -text -diff
+experiments/**/outputs/** -text -diff
+experiments/**/evaluation/** -text -diff
+reports/** -text -diff
+
+# Preserve geometry bytes and review recorded hashes instead of large BRep dumps.
+*.step -text -diff
+*.STEP -text -diff
+*.stp -text -diff
+*.STP -text -diff
+*.stl -text -diff
+*.STL -text -diff
+*.obj -text -diff
+*.dxf -text -diff
+*.pdf -text -diff
+*.zip -text -diff
+*.gz -text -diff
+*.mp4 -text -diff
+*.png -text -diff
+*.jpg -text -diff
+
+# Maintain the readable template; the generated report embeds multi-megabyte data.
+reports/step-recovery-10.html -text -diff

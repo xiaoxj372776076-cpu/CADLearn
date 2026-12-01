@@ -1,0 +1,6231 @@
+{
+  "sha256": "62053670425eee0567f441cbcc92cf0b55a9d4956277e7a28e582d03518aa1f4",
+  "size_bytes": 32153713,
+  "status": "ok",
+  "read_status": "IFSelect_RetDone",
+  "transfer_status": true,
+  "input_units": {
+    "length": [
+      "millimetre"
+    ],
+    "angle": [
+      "radian"
+    ],
+    "solid_angle": [
+      "steradian"
+    ]
+  },
+  "input_units_scope": "root_file",
+  "output_length_unit": "mm",
+  "step_root_count": 1,
+  "free_shape_count": 1,
+  "assembly_definition_count": 44,
+  "leaf_definition_count": 83,
+  "geometric_leaf_definition_count": 83,
+  "leaf_occurrence_count": 117,
+  "occurrence_count": 161,
+  "definitions": [
+    {
+      "definition_id": "0:1:1:1",
+      "name": "Video Assembly v30",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 164,
+      "shells": 172,
+      "faces": 11045,
+      "edges": 29324,
+      "vertices": 18622,
+      "valid": false
+    },
+    {
+      "definition_id": "0:1:1:2",
+      "name": "Down Tube Assembly v16",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 25,
+      "shells": 33,
+      "faces": 1945,
+      "edges": 4867,
+      "vertices": 2980,
+      "valid": false
+    },
+    {
+      "definition_id": "0:1:1:3",
+      "name": "main tube v25",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 82,
+      "edges": 240,
+      "vertices": 160,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:4",
+      "name": "bottom bracket 3 Assembly v8",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 2,
+      "shells": 2,
+      "faces": 508,
+      "edges": 1291,
+      "vertices": 759,
+      "valid": false
+    },
+    {
+      "definition_id": "0:1:1:5",
+      "name": "Head Tube Mount v8",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 145,
+      "edges": 378,
+      "vertices": 228,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:6",
+      "name": "Head Tube 2 v6",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 2,
+      "shells": 2,
+      "faces": 125,
+      "edges": 286,
+      "vertices": 171,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:7",
+      "name": "Head Tube Plug v2",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 11,
+      "edges": 22,
+      "vertices": 14,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:8",
+      "name": "SOLID",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 114,
+      "edges": 264,
+      "vertices": 157,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:9",
+      "name": "adjustable joint middle assembly v20",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 19,
+      "shells": 27,
+      "faces": 1085,
+      "edges": 2672,
+      "vertices": 1662,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:10",
+      "name": "Standard Joint Assembly v11",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 4,
+      "shells": 4,
+      "faces": 568,
+      "edges": 1462,
+      "vertices": 902,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:11",
+      "name": "joint assembly v17",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 2,
+      "shells": 2,
+      "faces": 284,
+      "edges": 731,
+      "vertices": 451,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:12",
+      "name": "sliding nut v5",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 12,
+      "edges": 30,
+      "vertices": 20,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:13",
+      "name": "standard joint v26",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 272,
+      "edges": 701,
+      "vertices": 431,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:14",
+      "name": "joint assembly v17",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 2,
+      "shells": 2,
+      "faces": 284,
+      "edges": 731,
+      "vertices": 451,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:15",
+      "name": "standard joint v26",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 272,
+      "edges": 701,
+      "vertices": 431,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:16",
+      "name": "adjustable bar joint v16",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 68,
+      "edges": 176,
+      "vertices": 111,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:17",
+      "name": "adjustable bar joint v16",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 68,
+      "edges": 176,
+      "vertices": 111,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:18",
+      "name": "Adjustable bracket assembly v17",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 3,
+      "shells": 7,
+      "faces": 164,
+      "edges": 378,
+      "vertices": 235,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:19",
+      "name": "adjustable top bar v6",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 11,
+      "edges": 19,
+      "vertices": 11,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:20",
+      "name": "middle connector v3",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 5,
+      "faces": 122,
+      "edges": 288,
+      "vertices": 181,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:21",
+      "name": "connector 3 v12",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 31,
+      "edges": 71,
+      "vertices": 43,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:22",
+      "name": "Long Adjustable tube v4",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 3,
+      "shells": 7,
+      "faces": 164,
+      "edges": 378,
+      "vertices": 235,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:23",
+      "name": "M6x15 v3",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 7,
+      "edges": 12,
+      "vertices": 8,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:24",
+      "name": "M5x10 v3",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 7,
+      "edges": 12,
+      "vertices": 8,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:25",
+      "name": "M6 Bolt v1",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 9,
+      "edges": 21,
+      "vertices": 14,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:26",
+      "name": "Rear triangle 2 v32",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 77,
+      "shells": 77,
+      "faces": 5533,
+      "edges": 14875,
+      "vertices": 9497,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:27",
+      "name": "large seat tube assembly v7",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 4,
+      "shells": 4,
+      "faces": 280,
+      "edges": 742,
+      "vertices": 468,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:28",
+      "name": "seat tube insert v6",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 57,
+      "edges": 168,
+      "vertices": 112,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:29",
+      "name": "general join v5",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 67,
+      "edges": 151,
+      "vertices": 86,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:30",
+      "name": "general join v5",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 67,
+      "edges": 151,
+      "vertices": 86,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:31",
+      "name": "SOLID",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 89,
+      "edges": 272,
+      "vertices": 184,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:32",
+      "name": "rear triangle left v15",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 7,
+      "shells": 7,
+      "faces": 395,
+      "edges": 1079,
+      "vertices": 696,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:33",
+      "name": "chain stay v11",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 98,
+      "edges": 288,
+      "vertices": 192,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:34",
+      "name": "Seat Stay v13",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 98,
+      "edges": 288,
+      "vertices": 192,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:35",
+      "name": "stay joint v15",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 5,
+      "shells": 5,
+      "faces": 199,
+      "edges": 503,
+      "vertices": 312,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:36",
+      "name": "M6x30 v1",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 7,
+      "edges": 12,
+      "vertices": 8,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:37",
+      "name": "COMPOUND",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 3,
+      "shells": 3,
+      "faces": 185,
+      "edges": 479,
+      "vertices": 296,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:38",
+      "name": "rear triangle right v17",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 7,
+      "shells": 7,
+      "faces": 395,
+      "edges": 1079,
+      "vertices": 696,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:39",
+      "name": "chain stay v11",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 98,
+      "edges": 288,
+      "vertices": 192,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:40",
+      "name": "stay joint v15",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 5,
+      "shells": 5,
+      "faces": 199,
+      "edges": 503,
+      "vertices": 312,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:41",
+      "name": "COMPOUND",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 3,
+      "shells": 3,
+      "faces": 185,
+      "edges": 479,
+      "vertices": 296,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:42",
+      "name": "Seat Stay v13",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 98,
+      "edges": 288,
+      "vertices": 192,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:43",
+      "name": "Shimano UN52BB v13",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 7,
+      "shells": 7,
+      "faces": 1496,
+      "edges": 3844,
+      "vertices": 2330,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:44",
+      "name": "UN52-R_cap",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 490,
+      "edges": 1188,
+      "vertices": 703,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:45",
+      "name": "UN52-axle",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 47,
+      "edges": 121,
+      "vertices": 76,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:46",
+      "name": "UN52-L_cap",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 505,
+      "edges": 1226,
+      "vertices": 685,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:47",
+      "name": "UN52-cartridge",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 14,
+      "edges": 36,
+      "vertices": 28,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:48",
+      "name": "TheTRXproject_ElectrifiedScott_LeftCrank_step_AP203 v3",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 74,
+      "edges": 202,
+      "vertices": 128,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:49",
+      "name": "TheTRXproject_RightCranck_Assy_STEP_AP203 v4",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 1,
+      "shells": 1,
+      "faces": 74,
+      "edges": 200,
+      "vertices": 129,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:50",
+      "name": "Biela_DER",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 74,
+      "edges": 200,
+      "vertices": 129,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:51",
+      "name": "Crank_assembledpartst v3",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 292,
+      "edges": 871,
+      "vertices": 581,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:52",
+      "name": "Seat Stay Assembly 2 v17",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 12,
+      "shells": 12,
+      "faces": 782,
+      "edges": 1986,
+      "vertices": 1236,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:53",
+      "name": "SEAT STAY CLAMP 2 v12",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 4,
+      "shells": 4,
+      "faces": 107,
+      "edges": 262,
+      "vertices": 167,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:54",
+      "name": "attachment v10",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 56,
+      "edges": 140,
+      "vertices": 90,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:55",
+      "name": "attachment 2 v9",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 41,
+      "edges": 108,
+      "vertices": 69,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:56",
+      "name": "dowel v4",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 5,
+      "edges": 7,
+      "vertices": 4,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:57",
+      "name": "SEAT STAY CLAMP 2 v12",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 4,
+      "shells": 4,
+      "faces": 107,
+      "edges": 262,
+      "vertices": 167,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:58",
+      "name": "attachment v10",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 56,
+      "edges": 140,
+      "vertices": 90,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:59",
+      "name": "attachment 2 v9",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 41,
+      "edges": 108,
+      "vertices": 69,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:60",
+      "name": "joint assembly v17",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 2,
+      "shells": 2,
+      "faces": 284,
+      "edges": 731,
+      "vertices": 451,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:61",
+      "name": "standard joint v26",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 272,
+      "edges": 701,
+      "vertices": 431,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:62",
+      "name": "joint assembly v17",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 2,
+      "shells": 2,
+      "faces": 284,
+      "edges": 731,
+      "vertices": 451,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:63",
+      "name": "standard joint v26",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 272,
+      "edges": 701,
+      "vertices": 431,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:64",
+      "name": "Seat Stay Assembly 2 v17",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 12,
+      "shells": 12,
+      "faces": 782,
+      "edges": 1986,
+      "vertices": 1236,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:65",
+      "name": "SEAT STAY CLAMP 2 v12",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 4,
+      "shells": 4,
+      "faces": 107,
+      "edges": 262,
+      "vertices": 167,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:66",
+      "name": "attachment v10",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 56,
+      "edges": 140,
+      "vertices": 90,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:67",
+      "name": "attachment 2 v9",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 41,
+      "edges": 108,
+      "vertices": 69,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:68",
+      "name": "SEAT STAY CLAMP 2 v12",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 4,
+      "shells": 4,
+      "faces": 107,
+      "edges": 262,
+      "vertices": 167,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:69",
+      "name": "attachment v10",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 56,
+      "edges": 140,
+      "vertices": 90,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:70",
+      "name": "attachment 2 v9",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 41,
+      "edges": 108,
+      "vertices": 69,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:71",
+      "name": "joint assembly v17",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 2,
+      "shells": 2,
+      "faces": 284,
+      "edges": 731,
+      "vertices": 451,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:72",
+      "name": "standard joint v26",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 272,
+      "edges": 701,
+      "vertices": 431,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:73",
+      "name": "joint assembly v17",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 2,
+      "shells": 2,
+      "faces": 284,
+      "edges": 731,
+      "vertices": 451,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:74",
+      "name": "standard joint v26",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 272,
+      "edges": 701,
+      "vertices": 431,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:75",
+      "name": "Rear Dropouts left 2 v17",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 11,
+      "shells": 11,
+      "faces": 469,
+      "edges": 1204,
+      "vertices": 750,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:76",
+      "name": "TRP spyre v1",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 9,
+      "shells": 9,
+      "faces": 219,
+      "edges": 590,
+      "vertices": 387,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:77",
+      "name": "COMPOUND",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 2,
+      "shells": 2,
+      "faces": 250,
+      "edges": 614,
+      "vertices": 363,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:78",
+      "name": "Rear Dropouts right 2 v14",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 2,
+      "shells": 2,
+      "faces": 82,
+      "edges": 219,
+      "vertices": 141,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:79",
+      "name": "Seatpost_tube v6",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 8,
+      "shells": 8,
+      "faces": 384,
+      "edges": 1062,
+      "vertices": 717,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:80",
+      "name": "Seatpost_frame_clamp v1",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 4,
+      "shells": 4,
+      "faces": 140,
+      "edges": 372,
+      "vertices": 246,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:81",
+      "name": "Saddle v1",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 3,
+      "shells": 3,
+      "faces": 150,
+      "edges": 428,
+      "vertices": 303,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:82",
+      "name": "SOLID",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 94,
+      "edges": 262,
+      "vertices": 168,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:83",
+      "name": "rear hub v6",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 7,
+      "shells": 7,
+      "faces": 468,
+      "edges": 1674,
+      "vertices": 1227,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:84",
+      "name": "Disc rotor SM-RT56 160mm Shimano v1",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 268,
+      "edges": 998,
+      "vertices": 732,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:85",
+      "name": "700c rim and tyre v4",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 2,
+      "shells": 2,
+      "faces": 22,
+      "edges": 82,
+      "vertices": 62,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:86",
+      "name": "tyre v5",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 8,
+      "edges": 32,
+      "vertices": 24,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:87",
+      "name": "SOLID",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 14,
+      "edges": 50,
+      "vertices": 38,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:88",
+      "name": "COMPOUND",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 4,
+      "shells": 4,
+      "faces": 178,
+      "edges": 594,
+      "vertices": 433,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:89",
+      "name": "adjustable joint assembly v16",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 6,
+      "shells": 6,
+      "faces": 704,
+      "edges": 1814,
+      "vertices": 1124,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:90",
+      "name": "Standard Joint Assembly v11",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 4,
+      "shells": 4,
+      "faces": 568,
+      "edges": 1462,
+      "vertices": 902,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:91",
+      "name": "joint assembly v17",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 2,
+      "shells": 2,
+      "faces": 284,
+      "edges": 731,
+      "vertices": 451,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:92",
+      "name": "standard joint v26",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 272,
+      "edges": 701,
+      "vertices": 431,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:93",
+      "name": "joint assembly v17",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 2,
+      "shells": 2,
+      "faces": 284,
+      "edges": 731,
+      "vertices": 451,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:94",
+      "name": "standard joint v26",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 272,
+      "edges": 701,
+      "vertices": 431,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:95",
+      "name": "adjustable bar joint v16",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 68,
+      "edges": 176,
+      "vertices": 111,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:96",
+      "name": "adjustable bar joint v16",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 68,
+      "edges": 176,
+      "vertices": 111,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:97",
+      "name": "fork assembly v36",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 56,
+      "shells": 56,
+      "faces": 2863,
+      "edges": 7768,
+      "vertices": 5021,
+      "valid": false
+    },
+    {
+      "definition_id": "0:1:1:98",
+      "name": "450mm tube v9",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 98,
+      "edges": 288,
+      "vertices": 192,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:99",
+      "name": "fork ends v11",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 2,
+      "shells": 2,
+      "faces": 65,
+      "edges": 170,
+      "vertices": 110,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:100",
+      "name": "450mm tube v9",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 98,
+      "edges": 288,
+      "vertices": 192,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:101",
+      "name": "steering column v5",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 6,
+      "edges": 16,
+      "vertices": 12,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:102",
+      "name": "Front Wheel Disk v9",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 9,
+      "shells": 9,
+      "faces": 502,
+      "edges": 1665,
+      "vertices": 1189,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:103",
+      "name": "Body",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 143,
+      "edges": 423,
+      "vertices": 281,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:104",
+      "name": "Axis",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 16,
+      "edges": 35,
+      "vertices": 24,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:105",
+      "name": "Nut",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 11,
+      "edges": 23,
+      "vertices": 16,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:106",
+      "name": "ContrNut",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 8,
+      "edges": 20,
+      "vertices": 14,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:107",
+      "name": "Adaptor",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 17,
+      "edges": 42,
+      "vertices": 30,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:108",
+      "name": "700c rim and tyre v4",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 2,
+      "shells": 2,
+      "faces": 22,
+      "edges": 82,
+      "vertices": 62,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:109",
+      "name": "SOLID",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 14,
+      "edges": 50,
+      "vertices": 38,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:110",
+      "name": "fork crown 2 assembly v8",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 6,
+      "shells": 6,
+      "faces": 325,
+      "edges": 850,
+      "vertices": 542,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:111",
+      "name": "Fork Crown 2 v11",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 2,
+      "shells": 2,
+      "faces": 199,
+      "edges": 502,
+      "vertices": 312,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:112",
+      "name": "Fork Crown 2 clamps v8",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 2,
+      "shells": 2,
+      "faces": 63,
+      "edges": 174,
+      "vertices": 115,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:113",
+      "name": "Fork Crown 2 clamps v8",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 2,
+      "shells": 2,
+      "faces": 63,
+      "edges": 174,
+      "vertices": 115,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:114",
+      "name": "fork ends 2 v3",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 2,
+      "shells": 2,
+      "faces": 65,
+      "edges": 170,
+      "vertices": 110,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:115",
+      "name": "brake boss assembly v9",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 4,
+      "shells": 4,
+      "faces": 213,
+      "edges": 504,
+      "vertices": 302,
+      "valid": false
+    },
+    {
+      "definition_id": "0:1:1:116",
+      "name": "brake boss v8",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 2,
+      "shells": 2,
+      "faces": 133,
+      "edges": 318,
+      "vertices": 189,
+      "valid": false
+    },
+    {
+      "definition_id": "0:1:1:117",
+      "name": "brake boss top v27",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 73,
+      "edges": 174,
+      "vertices": 105,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:118",
+      "name": "brake boss assembly v9",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 4,
+      "shells": 4,
+      "faces": 213,
+      "edges": 504,
+      "vertices": 302,
+      "valid": false
+    },
+    {
+      "definition_id": "0:1:1:119",
+      "name": "brake boss v8",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 2,
+      "shells": 2,
+      "faces": 133,
+      "edges": 318,
+      "vertices": 189,
+      "valid": false
+    },
+    {
+      "definition_id": "0:1:1:120",
+      "name": "brake boss top v27",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 73,
+      "edges": 174,
+      "vertices": 105,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:121",
+      "name": "Handlebar assembly v9",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 17,
+      "shells": 17,
+      "faces": 1059,
+      "edges": 2723,
+      "vertices": 1683,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:122",
+      "name": "Brake_lever_sport v3",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 7,
+      "shells": 7,
+      "faces": 398,
+      "edges": 1000,
+      "vertices": 612,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:123",
+      "name": "Tektro_RBP_CL530",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 5,
+      "shells": 5,
+      "faces": 356,
+      "edges": 902,
+      "vertices": 548,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:124",
+      "name": "socket button head screw_iso_ISO 7380 - M4 x 16 --- 16N",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 21,
+      "edges": 49,
+      "vertices": 32,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:125",
+      "name": "Handlebars_C001 v8",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 21,
+      "edges": 61,
+      "vertices": 44,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:126",
+      "name": "Brake_lever_sport v3",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 7,
+      "shells": 7,
+      "faces": 398,
+      "edges": 1000,
+      "vertices": 612,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:127",
+      "name": "STEM (1) v2",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 2,
+      "shells": 2,
+      "faces": 242,
+      "edges": 662,
+      "vertices": 415,
+      "valid": true
+    }
+  ],
+  "occurrences": [
+    {
+      "occurrence_id": "occ_1",
+      "parent_occurrence_id": null,
+      "label_id": "0:1:1:1",
+      "definition_id": "0:1:1:1",
+      "name": "Video Assembly v30",
+      "is_reference": false,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_2",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:1",
+      "definition_id": "0:1:1:2",
+      "name": "Down Tube Assembly v16:1",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -400.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_3",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:2:1",
+      "definition_id": "0:1:1:3",
+      "name": "main tube v25:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          -5.311913063772162e-09,
+          -4.035005872356689e-09,
+          7.05214726091963
+        ],
+        [
+          6.643399395566688e-09,
+          0.7384270503781082,
+          0.6743333680531366,
+          -89.2488112002395
+        ],
+        [
+          -6.024427425162425e-10,
+          -0.6743333680531366,
+          0.7384270503781082,
+          11.409170448028021
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_4",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:2:2",
+      "definition_id": "0:1:1:4",
+      "name": "bottom bracket 3 Assembly v8:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          4.035005396914583e-09,
+          -5.267223263098699e-09,
+          1.0,
+          7.0521474598016
+        ],
+        [
+          -0.6743333680531354,
+          0.7384270503781093,
+          6.61039891726692e-09,
+          -105.29922580784
+        ],
+        [
+          -0.7384270503781093,
+          -0.6743333680531354,
+          -5.72307269789784e-10,
+          53.151046228592975
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_5",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:2:3",
+      "definition_id": "0:1:1:5",
+      "name": "Head Tube Mount v8:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          5.318359982398239e-09,
+          4.035005873712587e-09,
+          7.05214447510566
+        ],
+        [
+          6.648159975586096e-09,
+          -0.7384270503781083,
+          -0.6743333680531365,
+          302.117525526732
+        ],
+        [
+          -6.067901138656975e-10,
+          0.6743333680531365,
+          -0.7384270503781083,
+          -345.9875145910418
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_6",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:2:4",
+      "definition_id": "0:1:1:6",
+      "name": "Head Tube 2 v6:1",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          -6.023315191039354e-09,
+          2.7886245994887797e-09,
+          7.05214438873249
+        ],
+        [
+          6.609732014116729e-09,
+          0.9420715254513577,
+          -0.3354120464946839,
+          308.34835592956
+        ],
+        [
+          -6.067913554425484e-10,
+          0.3354120464946839,
+          0.9420715254513577,
+          -419.3373166135765
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_7",
+      "parent_occurrence_id": "occ_6",
+      "label_id": "0:1:1:6:1",
+      "definition_id": "0:1:1:7",
+      "name": "Head Tube Plug v2:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -2.825577373335262e-09,
+          -5.7453541978899e-09,
+          1.0,
+          -7.947856056258148
+        ],
+        [
+          0.33541204649468337,
+          0.942071525451358,
+          6.3602672827839515e-09,
+          376.3641907962242
+        ],
+        [
+          -0.942071525451358,
+          0.33541204649468337,
+          -7.348349770277201e-10,
+          -342.0466561465124
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_8",
+      "parent_occurrence_id": "occ_6",
+      "label_id": "0:1:1:6:2",
+      "definition_id": "0:1:1:8",
+      "name": "=>[0:1:1:8]",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          -6.023315191039354e-09,
+          2.7886245994887797e-09,
+          7.05214438873249
+        ],
+        [
+          6.609732014116729e-09,
+          0.9420715254513577,
+          -0.3354120464946839,
+          308.34835592956
+        ],
+        [
+          -6.067913554425484e-10,
+          0.3354120464946839,
+          0.9420715254513577,
+          -419.3373166135765
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_9",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:2:5",
+      "definition_id": "0:1:1:9",
+      "name": "adjustable joint middle assembly v20:1",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -400.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_10",
+      "parent_occurrence_id": "occ_9",
+      "label_id": "0:1:1:9:1",
+      "definition_id": "0:1:1:10",
+      "name": "Standard Joint Assembly v11:1",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -400.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_11",
+      "parent_occurrence_id": "occ_10",
+      "label_id": "0:1:1:10:1",
+      "definition_id": "0:1:1:11",
+      "name": "joint assembly v17:1",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -400.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_12",
+      "parent_occurrence_id": "occ_11",
+      "label_id": "0:1:1:11:1",
+      "definition_id": "0:1:1:12",
+      "name": "sliding nut v5:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -3.166688206936133e-17,
+          0.9848077530122081,
+          -0.17364817766693003,
+          15.148670672859
+        ],
+        [
+          1.0,
+          4.027542776292746e-18,
+          -1.5952097562930703e-16,
+          20.0
+        ],
+        [
+          -1.5639811810423423e-16,
+          -0.17364817766693003,
+          -0.9848077530122081,
+          -343.3338920119608
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_13",
+      "parent_occurrence_id": "occ_11",
+      "label_id": "0:1:1:11:2",
+      "definition_id": "0:1:1:13",
+      "name": "standard joint v26:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          2.465190328815661e-32,
+          -2.4980018054066e-16,
+          2.13717932240343e-14
+        ],
+        [
+          2.793778282312968e-34,
+          1.0,
+          9.980489630723e-17,
+          5.00000000000001
+        ],
+        [
+          2.4980018054066e-16,
+          -9.980489630723e-17,
+          1.0,
+          -399.99999999999994
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_14",
+      "parent_occurrence_id": "occ_10",
+      "label_id": "0:1:1:10:2",
+      "definition_id": "0:1:1:14",
+      "name": "joint assembly v17:2",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          -1.11022302462516e-16,
+          0.0,
+          0.0
+        ],
+        [
+          1.11022302462516e-16,
+          -1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -400.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_15",
+      "parent_occurrence_id": "occ_14",
+      "label_id": "0:1:1:14:1",
+      "definition_id": "0:1:1:12",
+      "name": "sliding nut v5:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.14021358888731e-16,
+          -0.984807753012208,
+          0.173648177666931,
+          -15.148670672858998
+        ],
+        [
+          -1.0,
+          1.0530808144605935e-16,
+          -5.939102825249353e-17,
+          20.0
+        ],
+        [
+          4.020218864571375e-17,
+          -0.173648177666931,
+          -0.984807753012208,
+          -343.3338920119608
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_16",
+      "parent_occurrence_id": "occ_14",
+      "label_id": "0:1:1:14:2",
+      "definition_id": "0:1:1:15",
+      "name": "standard joint v26:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          -1.2862059848829133e-16,
+          -2.4980018054066e-16,
+          2.4841240175987862e-14
+        ],
+        [
+          1.286205984882913e-16,
+          -1.0,
+          9.980489630722992e-17,
+          35.0
+        ],
+        [
+          -2.4980018054066e-16,
+          9.98048963072299e-17,
+          1.0,
+          -399.99999999999994
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_17",
+      "parent_occurrence_id": "occ_9",
+      "label_id": "0:1:1:9:2",
+      "definition_id": "0:1:1:16",
+      "name": "adjustable bar joint v16:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          -5.301807420133332e-09,
+          -4.014424804684267e-09,
+          7.05214548883721
+        ],
+        [
+          6.6220586142629745e-09,
+          0.7384270503807083,
+          0.6743333680502894,
+          161.81638585498
+        ],
+        [
+          -6.108257868743713e-10,
+          -0.6743333680502894,
+          0.7384270503807083,
+          -217.864174770197
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_18",
+      "parent_occurrence_id": "occ_9",
+      "label_id": "0:1:1:9:3",
+      "definition_id": "0:1:1:17",
+      "name": "adjustable bar joint v16:2",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          5.243390413980473e-09,
+          -3.9619431701294926e-09,
+          7.05214527820345
+        ],
+        [
+          -6.543531799325913e-09,
+          -0.7384270503791287,
+          0.674333368052019,
+          191.353467870454
+        ],
+        [
+          6.101871089826669e-10,
+          0.674333368052019,
+          0.7384270503791287,
+          -244.837509492165
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_19",
+      "parent_occurrence_id": "occ_9",
+      "label_id": "0:1:1:9:4",
+      "definition_id": "0:1:1:18",
+      "name": "Adjustable bracket assembly v17:1",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -400.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_20",
+      "parent_occurrence_id": "occ_19",
+      "label_id": "0:1:1:18:1",
+      "definition_id": "0:1:1:19",
+      "name": "adjustable top bar v6:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.19817511099806004,
+          -0.9801666314361588,
+          -4.6589892915838075e-09,
+          7.05214433080436
+        ],
+        [
+          -0.7574453644963078,
+          0.15314418121651213,
+          0.6346836846513226,
+          264.371354840311
+        ],
+        [
+          -0.6220957684986791,
+          0.12577851318336344,
+          -0.7727720365265687,
+          -207.601546581948
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_21",
+      "parent_occurrence_id": "occ_19",
+      "label_id": "0:1:1:18:2",
+      "definition_id": "0:1:1:20",
+      "name": "middle connector v3:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          -4.649617473361977e-09,
+          4.73737518249451e-09,
+          7.05214465312545
+        ],
+        [
+          6.609731993659758e-09,
+          0.763167701151763,
+          -0.64620047966458,
+          286.889146294759
+        ],
+        [
+          -6.108266859744268e-10,
+          0.64620047966458,
+          0.763167701151763,
+          -231.167093486713
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_22",
+      "parent_occurrence_id": "occ_19",
+      "label_id": "0:1:1:18:3",
+      "definition_id": "0:1:1:21",
+      "name": "connector 3 v12:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          4.726811281196178e-09,
+          -4.65898926164231e-09,
+          7.05214437032338
+        ],
+        [
+          6.60973205126513e-09,
+          -0.772772036644652,
+          0.634683684507548,
+          324.320128765829
+        ],
+        [
+          -6.00306620503458e-10,
+          -0.634683684507548,
+          -0.772772036644652,
+          -278.67934915158
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_23",
+      "parent_occurrence_id": "occ_9",
+      "label_id": "0:1:1:9:5",
+      "definition_id": "0:1:1:22",
+      "name": "Long Adjustable tube v4:1",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          25.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -400.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_24",
+      "parent_occurrence_id": "occ_23",
+      "label_id": "0:1:1:22:1",
+      "definition_id": "0:1:1:20",
+      "name": "middle connector v3:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          -6.4957844791919754e-09,
+          -1.3661812339330093e-09,
+          7.052145153617101
+        ],
+        [
+          -6.60973206151405e-09,
+          0.9933780927534666,
+          0.11489109990545494,
+          224.479636770016
+        ],
+        [
+          6.108266849568015e-10,
+          0.11489109990545496,
+          -0.9933780927534666,
+          -87.13033838648403
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_25",
+      "parent_occurrence_id": "occ_23",
+      "label_id": "0:1:1:22:2",
+      "definition_id": "0:1:1:21",
+      "name": "connector 3 v12:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          -6.487106269382808e-09,
+          1.3545873590724801e-09,
+          7.0521452843616
+        ],
+        [
+          6.5997792849675304e-09,
+          0.9933780927540181,
+          -0.11489109990068601,
+          215.185484694054
+        ],
+        [
+          -6.003066327620958e-10,
+          0.11489109990068602,
+          0.9933780927540181,
+          -6.770701547149997
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_26",
+      "parent_occurrence_id": "occ_23",
+      "label_id": "0:1:1:22:3",
+      "definition_id": "0:1:1:19",
+      "name": "adjustable top bar v6:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.6901295672549762,
+          -0.7236858299016635,
+          -1.3529552750045973e-09,
+          7.052144809407402
+        ],
+        [
+          -0.7188936495526291,
+          0.6855595931456603,
+          0.11489110008550976,
+          211.782065247637
+        ],
+        [
+          -0.08314506018616574,
+          0.07928974615609197,
+          -0.993378092732642,
+          11.75158283594999
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_27",
+      "parent_occurrence_id": "occ_9",
+      "label_id": "0:1:1:9:6",
+      "definition_id": "0:1:1:23",
+      "name": "M6x15 v3:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          5.243389760525206e-09,
+          0.9848077537001922,
+          0.1736481737651781,
+          10.2975008536837
+        ],
+        [
+          -0.7384270503791285,
+          -0.11709675405811627,
+          0.6640887301087356,
+          210.049491762603
+        ],
+        [
+          0.6743333680520193,
+          -0.12822651223921888,
+          0.7272086841413443,
+          -194.705554941055
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_28",
+      "parent_occurrence_id": "occ_9",
+      "label_id": "0:1:1:9:7",
+      "definition_id": "0:1:1:23",
+      "name": "M6x15 v3:2",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -5.3018083093143145e-09,
+          -0.9848077523151105,
+          -0.1736481816203671,
+          3.8067895163523
+        ],
+        [
+          0.7384270503807079,
+          -0.11709676702339161,
+          0.6640887278208516,
+          210.049491719513
+        ],
+        [
+          -0.6743333680502898,
+          -0.12822651103703,
+          0.7272086843549264,
+          -194.705554937093
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_29",
+      "parent_occurrence_id": "occ_9",
+      "label_id": "0:1:1:9:8",
+      "definition_id": "0:1:1:24",
+      "name": "M5x10 v3:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -5.1649531250755115e-09,
+          -1.0,
+          -3.9409830033539964e-09,
+          7.05215222625778
+        ],
+        [
+          0.7384270503807085,
+          -6.4714774435847764e-09,
+          0.674333368050289,
+          233.900706960819
+        ],
+        [
+          -0.674333368050289,
+          5.727717818868377e-10,
+          0.7384270503807085,
+          -168.587341991888
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_30",
+      "parent_occurrence_id": "occ_9",
+      "label_id": "0:1:1:9:9",
+      "definition_id": "0:1:1:23",
+      "name": "M6x15 v3:3",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -5.190980670657469e-09,
+          -1.0,
+          -3.913839150899315e-09,
+          17.0521453425916
+        ],
+        [
+          0.7384270503781072,
+          -6.472392881847531e-09,
+          0.6743333680531377,
+          185.738522212599
+        ],
+        [
+          -0.6743333680531377,
+          6.103667792902498e-10,
+          0.7384270503781072,
+          -199.083030105036
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_31",
+      "parent_occurrence_id": "occ_9",
+      "label_id": "0:1:1:9:10",
+      "definition_id": "0:1:1:23",
+      "name": "M6x15 v3:4",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -5.190980670657469e-09,
+          -1.0,
+          -3.913839150899315e-09,
+          17.0521451828817
+        ],
+        [
+          0.7384270503781072,
+          -6.472392881847531e-09,
+          0.6743333680531377,
+          207.891333723943
+        ],
+        [
+          -0.6743333680531377,
+          6.103667792902498e-10,
+          0.7384270503781072,
+          -219.31303114663
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_32",
+      "parent_occurrence_id": "occ_9",
+      "label_id": "0:1:1:9:11",
+      "definition_id": "0:1:1:25",
+      "name": "M6 Bolt v1:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          5.737560562069956e-09,
+          -3.0491577739713814e-09,
+          1.0,
+          12.0521453425914
+        ],
+        [
+          -0.9232263389783187,
+          0.38425659007581214,
+          6.468726001215626e-09,
+          185.738522181553
+        ],
+        [
+          -0.38425659007581214,
+          -0.9232263389783187,
+          -6.103673116964169e-10,
+          -199.083030101984
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_33",
+      "parent_occurrence_id": "occ_9",
+      "label_id": "0:1:1:9:12",
+      "definition_id": "0:1:1:25",
+      "name": "M6 Bolt v1:2",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          6.143915035809457e-09,
+          2.1140653648232086e-09,
+          -1.0,
+          17.0521451855464
+        ],
+        [
+          -0.971970864845913,
+          -0.2351013353655995,
+          -6.468726001215626e-09,
+          207.89133372524
+        ],
+        [
+          -0.2351013353655995,
+          0.971970864845913,
+          6.103673116964159e-10,
+          -219.31303114663
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_34",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:2",
+      "definition_id": "0:1:1:26",
+      "name": "Rear triangle 2 v32:1",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_35",
+      "parent_occurrence_id": "occ_34",
+      "label_id": "0:1:1:26:1",
+      "definition_id": "0:1:1:27",
+      "name": "large seat tube assembly v7:1",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          -5.986923886587299e-09,
+          -2.761591441902782e-09,
+          7.05214738888987
+        ],
+        [
+          -6.56822631787918e-09,
+          0.9410057433834457,
+          0.33839058928901794,
+          -81.7740822489342
+        ],
+        [
+          5.727547056983153e-10,
+          0.33839058928901794,
+          -0.9410057433834457,
+          61.610811034968
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_36",
+      "parent_occurrence_id": "occ_35",
+      "label_id": "0:1:1:27:1",
+      "definition_id": "0:1:1:28",
+      "name": "seat tube insert v6:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          -5.7608845299191474e-09,
+          -3.383716230710511e-09,
+          7.052145730002251
+        ],
+        [
+          -6.566043158919699e-09,
+          0.941005743383447,
+          0.33839058928901417,
+          195.8226120491656
+        ],
+        [
+          1.2346672961730733e-09,
+          0.33839058928901417,
+          -0.941005743383447,
+          161.43603487056114
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_37",
+      "parent_occurrence_id": "occ_35",
+      "label_id": "0:1:1:27:2",
+      "definition_id": "0:1:1:29",
+      "name": "general join v5:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          -5.7608841412749234e-09,
+          -3.3832341458100855e-09,
+          7.052145560029215
+        ],
+        [
+          -6.565879660209746e-09,
+          0.9410057433834371,
+          0.3383905892890418,
+          223.5732877312121
+        ],
+        [
+          1.2342137830263303e-09,
+          0.3383905892890418,
+          -0.9410057433834371,
+          171.4153230558384
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_38",
+      "parent_occurrence_id": "occ_35",
+      "label_id": "0:1:1:27:3",
+      "definition_id": "0:1:1:30",
+      "name": "general join v5:2",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          5.760884121636576e-09,
+          -3.3832331187487007e-09,
+          7.052145446807346
+        ],
+        [
+          6.565879294182041e-09,
+          -0.9410057433834371,
+          0.33839058928904175,
+          251.80346003271504
+        ],
+        [
+          -1.2342128232011002e-09,
+          -0.33839058928904175,
+          -0.9410057433834371,
+          181.56704073451027
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_39",
+      "parent_occurrence_id": "occ_35",
+      "label_id": "0:1:1:27:4",
+      "definition_id": "0:1:1:31",
+      "name": "=>[0:1:1:31]",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          -5.986923886587299e-09,
+          -2.761591441902782e-09,
+          7.05214738888987
+        ],
+        [
+          -6.56822631787918e-09,
+          0.9410057433834457,
+          0.33839058928901794,
+          -81.7740822489342
+        ],
+        [
+          5.727547056983153e-10,
+          0.33839058928901794,
+          -0.9410057433834457,
+          61.610811034968
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_40",
+      "parent_occurrence_id": "occ_34",
+      "label_id": "0:1:1:26:2",
+      "definition_id": "0:1:1:32",
+      "name": "rear triangle left v15:1",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_41",
+      "parent_occurrence_id": "occ_40",
+      "label_id": "0:1:1:32:1",
+      "definition_id": "0:1:1:33",
+      "name": "chain stay v11:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.9848077535045715,
+          0.16317591061204656,
+          0.059391167973098,
+          -90.3552855223851
+        ],
+        [
+          -0.05876090264387469,
+          -0.008690656675853219,
+          0.998234255476649,
+          -63.1128733961639
+        ],
+        [
+          0.16340393189197264,
+          -0.9865587132464403,
+          0.0010297377198735518,
+          550.862092824886
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_42",
+      "parent_occurrence_id": "occ_40",
+      "label_id": "0:1:1:32:2",
+      "definition_id": "0:1:1:34",
+      "name": "Seat Stay v13:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.9848077535068244,
+          0.1631759064675477,
+          -0.05939117932265663,
+          -90.3552858430471
+        ],
+        [
+          -0.0587609026345093,
+          0.6349951816259088,
+          0.7702780508579075,
+          -28.5228781866429
+        ],
+        [
+          0.16340393188176208,
+          -0.755085917535464,
+          0.6349365418569066,
+          563.300836665808
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_43",
+      "parent_occurrence_id": "occ_40",
+      "label_id": "0:1:1:32:3",
+      "definition_id": "0:1:1:35",
+      "name": "stay joint v15:1",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          0.9848077535044264,
+          0.1631759106045089,
+          0.05939116799621243,
+          -96.8823225531345
+        ],
+        [
+          -0.0587609026438597,
+          -0.008690656817352609,
+          0.998234255475418,
+          -62.7652465809951
+        ],
+        [
+          0.1634039318928521,
+          -0.9865587132464404,
+          0.0010297375800797498,
+          590.32444219864
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_44",
+      "parent_occurrence_id": "occ_43",
+      "label_id": "0:1:1:35:1",
+      "definition_id": "0:1:1:36",
+      "name": "M6x30 v1:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.984807753504429,
+          -0.05939116799618858,
+          0.16317591060450173,
+          -107.80727981979084
+        ],
+        [
+          -0.05876090264383884,
+          -0.9982342554754194,
+          -0.00869065681733256,
+          -46.02219825243321
+        ],
+        [
+          0.16340393189284377,
+          -0.0010297375800956436,
+          -0.9865587132464417,
+          527.5525087030486
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_45",
+      "parent_occurrence_id": "occ_43",
+      "label_id": "0:1:1:35:2",
+      "definition_id": "0:1:1:36",
+      "name": "M6x30 v1:2",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.9848077535044236,
+          -0.059391179322037774,
+          -0.16317590648226257,
+          -107.80727994254258
+        ],
+        [
+          -0.058760902643848915,
+          0.7702780508603281,
+          -0.6349951816221083,
+          -26.854682946803223
+        ],
+        [
+          0.16340393189287292,
+          0.6349365418540278,
+          0.75508591753548,
+          534.4452475046107
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_46",
+      "parent_occurrence_id": "occ_43",
+      "label_id": "0:1:1:35:3",
+      "definition_id": "0:1:1:37",
+      "name": "=>[0:1:1:37]",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.9848077535044264,
+          0.1631759106045089,
+          0.05939116799621243,
+          -96.8823225531345
+        ],
+        [
+          -0.0587609026438597,
+          -0.008690656817352609,
+          0.998234255475418,
+          -62.7652465809951
+        ],
+        [
+          0.1634039318928521,
+          -0.9865587132464404,
+          0.0010297375800797498,
+          590.32444219864
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_47",
+      "parent_occurrence_id": "occ_34",
+      "label_id": "0:1:1:26:3",
+      "definition_id": "0:1:1:38",
+      "name": "rear triangle right v17:1",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_48",
+      "parent_occurrence_id": "occ_47",
+      "label_id": "0:1:1:38:1",
+      "definition_id": "0:1:1:39",
+      "name": "chain stay v11:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.984807753012901,
+          -0.16317591116256297,
+          0.05939117461330602,
+          104.459580215291
+        ],
+        [
+          -0.05939117547604204,
+          -0.004882688847131579,
+          -0.9982228446720683,
+          -63.3236503740592
+        ],
+        [
+          0.1631759108485527,
+          -0.9865849083408328,
+          -0.0048826993411140215,
+          550.9794088541
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_49",
+      "parent_occurrence_id": "occ_47",
+      "label_id": "0:1:1:38:2",
+      "definition_id": "0:1:1:40",
+      "name": "stay joint v15:1",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          -0.9848077530129018,
+          -0.16317591116311395,
+          -0.059391174611782574,
+          110.986618130616
+        ],
+        [
+          -0.05939117547602377,
+          0.6379049196023946,
+          -0.7678215950483802,
+          -54.2981210189661
+        ],
+        [
+          0.1631759108485559,
+          -0.7526293480612818,
+          -0.6379049196828585,
+          593.65674304152
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_50",
+      "parent_occurrence_id": "occ_49",
+      "label_id": "0:1:1:40:1",
+      "definition_id": "0:1:1:36",
+      "name": "M6x30 v1:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.9848077530129018,
+          0.05939117461178291,
+          -0.163175911163114,
+          121.91157524709317
+        ],
+        [
+          -0.059391175476023544,
+          0.7678215950483803,
+          0.6379049196023946,
+          -27.002365342860738
+        ],
+        [
+          0.16317591084855618,
+          0.6379049196828583,
+          -0.7526293480612818,
+          534.7026335370981
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_51",
+      "parent_occurrence_id": "occ_49",
+      "label_id": "0:1:1:40:2",
+      "definition_id": "0:1:1:36",
+      "name": "M6x30 v1:2",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.9848077530129018,
+          0.05939117461329653,
+          0.1631759111625631,
+          121.91157524710967
+        ],
+        [
+          -0.05939117547602408,
+          -0.9982228446720692,
+          0.004882688847181957,
+          -46.14313338133592
+        ],
+        [
+          0.16317591084855593,
+          -0.0048826993410615105,
+          0.9865849083408326,
+          527.7359635954922
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_52",
+      "parent_occurrence_id": "occ_49",
+      "label_id": "0:1:1:40:3",
+      "definition_id": "0:1:1:41",
+      "name": "=>[0:1:1:41]",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.9848077530129018,
+          -0.16317591116311395,
+          -0.059391174611782574,
+          110.986618130616
+        ],
+        [
+          -0.05939117547602377,
+          0.6379049196023946,
+          -0.7678215950483802,
+          -54.2981210189661
+        ],
+        [
+          0.1631759108485559,
+          -0.7526293480612818,
+          -0.6379049196828585,
+          593.65674304152
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_53",
+      "parent_occurrence_id": "occ_47",
+      "label_id": "0:1:1:38:3",
+      "definition_id": "0:1:1:42",
+      "name": "Seat Stay v13:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.05939117461176339,
+          -0.16317591116311397,
+          0.9848077530129028,
+          104.459580722986
+        ],
+        [
+          -0.767821595048375,
+          0.6379049196023995,
+          0.05939117547603978,
+          -28.7819242881713
+        ],
+        [
+          -0.6379049196828666,
+          -0.7526293480612778,
+          -0.16317591084854308,
+          563.551569282272
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_54",
+      "parent_occurrence_id": "occ_34",
+      "label_id": "0:1:1:26:4",
+      "definition_id": "0:1:1:43",
+      "name": "Shimano UN52BB v13:1",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_55",
+      "parent_occurrence_id": "occ_54",
+      "label_id": "0:1:1:43:1",
+      "definition_id": "0:1:1:44",
+      "name": "UN52-R_cap:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          6.598153155297403e-09,
+          -1.064271444603613e-09,
+          24.7021474950057
+        ],
+        [
+          6.567250380593777e-09,
+          -0.9996405919946366,
+          -0.02680833520777664,
+          -105.299225690971
+        ],
+        [
+          -1.2407744384660047e-09,
+          0.026808335207776632,
+          -0.9996405919946366,
+          53.1510462019835
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_56",
+      "parent_occurrence_id": "occ_54",
+      "label_id": "0:1:1:43:2",
+      "definition_id": "0:1:1:45",
+      "name": "UN52-axle:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          1.0642630397472222e-09,
+          6.598157353375931e-09,
+          7.90214749500601
+        ],
+        [
+          6.56725480248367e-09,
+          0.026808335207791235,
+          -0.9996405919946363,
+          -105.299225801301
+        ],
+        [
+          -1.2407661491739785e-09,
+          0.9996405919946363,
+          0.026808335207791228,
+          53.1510462228284
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_57",
+      "parent_occurrence_id": "occ_54",
+      "label_id": "0:1:1:43:3",
+      "definition_id": "0:1:1:46",
+      "name": "UN52-L_cap:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          1.0642630411197e-09,
+          -6.5981572856127536e-09,
+          -8.297852504994
+        ],
+        [
+          -6.567254734708051e-09,
+          0.026808335207793885,
+          0.9996405919946362,
+          -105.299225907691
+        ],
+        [
+          1.2407661487293625e-09,
+          0.9996405919946362,
+          -0.02680833520779388,
+          53.1510462429291
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_58",
+      "parent_occurrence_id": "occ_54",
+      "label_id": "0:1:1:43:4",
+      "definition_id": "0:1:1:47",
+      "name": "UN52-cartridge:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          6.598153140808113e-09,
+          -1.064271718722214e-09,
+          8.20214749500594
+        ],
+        [
+          6.56725035876103e-09,
+          -0.9996405919946366,
+          -0.026808335207777065,
+          -105.299225799331
+        ],
+        [
+          -1.2407747120976545e-09,
+          0.02680833520777706,
+          -0.9996405919946366,
+          53.151046222456
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_59",
+      "parent_occurrence_id": "occ_54",
+      "label_id": "0:1:1:43:5",
+      "definition_id": "0:1:1:48",
+      "name": "TheTRXproject_ElectrifiedScott_LeftCrank_step_AP203 v3:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          3.913048410677141e-09,
+          -1.0,
+          -5.418155259342976e-09,
+          -26.932752000484
+        ],
+        [
+          -0.7258089969664498,
+          -6.5672546204508514e-09,
+          0.6878962857310367,
+          -105.482870275858
+        ],
+        [
+          -0.6878962857310367,
+          1.2407743666016787e-09,
+          -0.7258089969664498,
+          53.1556645922499
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_60",
+      "parent_occurrence_id": "occ_54",
+      "label_id": "0:1:1:43:6",
+      "definition_id": "0:1:1:49",
+      "name": "TheTRXproject_RightCranck_Assy_STEP_AP203 v4:1",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_61",
+      "parent_occurrence_id": "occ_60",
+      "label_id": "0:1:1:49:1",
+      "definition_id": "0:1:1:50",
+      "name": "Biela_DER:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -3.913048648265792e-09,
+          1.0,
+          -5.418155620967819e-09,
+          42.7021474951085
+        ],
+        [
+          0.725808996966451,
+          6.567255041655215e-09,
+          0.6878962857310357,
+          -105.31491692646
+        ],
+        [
+          0.6878962857310357,
+          -1.2407744656359031e-09,
+          -0.7258089969664508,
+          53.1511603495895
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_62",
+      "parent_occurrence_id": "occ_54",
+      "label_id": "0:1:1:43:7",
+      "definition_id": "0:1:1:51",
+      "name": "Crank_assembledpartst v3:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -5.0466580089653505e-09,
+          1.0,
+          4.355335319290083e-09,
+          78.0796596087662
+        ],
+        [
+          0.6878962857309542,
+          6.632718859268464e-09,
+          -0.7258089969665281,
+          -6.63591923806961
+        ],
+        [
+          -0.7258089969665281,
+          -6.668907982677494e-10,
+          -0.6878962857309542,
+          -50.9664307006269
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_63",
+      "parent_occurrence_id": "occ_34",
+      "label_id": "0:1:1:26:5",
+      "definition_id": "0:1:1:52",
+      "name": "Seat Stay Assembly 2 v17:1",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_64",
+      "parent_occurrence_id": "occ_63",
+      "label_id": "0:1:1:52:1",
+      "definition_id": "0:1:1:53",
+      "name": "SEAT STAY CLAMP 2 v12:1",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_65",
+      "parent_occurrence_id": "occ_64",
+      "label_id": "0:1:1:53:1",
+      "definition_id": "0:1:1:54",
+      "name": "attachment v10:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.05939118127262362,
+          0.16317591174767915,
+          0.9848077525143453,
+          18.8373086120853
+        ],
+        [
+          0.9982342546852593,
+          0.008690658811392584,
+          0.058760915772212735,
+          -36.7086297170268
+        ],
+        [
+          0.0010297378343428717,
+          0.9865587130397956,
+          -0.16340393313887805,
+          120.823847181729
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_66",
+      "parent_occurrence_id": "occ_64",
+      "label_id": "0:1:1:53:2",
+      "definition_id": "0:1:1:55",
+      "name": "attachment 2 v9:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.05939118127555792,
+          0.16317591089437747,
+          0.9848077526555546,
+          18.8373086250768
+        ],
+        [
+          0.9982342546851053,
+          0.00869065878077583,
+          0.05876091577935532,
+          -36.7086297160788
+        ],
+        [
+          0.0010297378142919947,
+          0.9865587131812006,
+          -0.16340393228526512,
+          120.823847174864
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_67",
+      "parent_occurrence_id": "occ_64",
+      "label_id": "0:1:1:53:3",
+      "definition_id": "0:1:1:56",
+      "name": "dowel v4:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.05939118116955638,
+          0.16317591222472091,
+          0.9848077524415185,
+          15.9639317659207
+        ],
+        [
+          0.9982342546913795,
+          0.008690658811540271,
+          0.058760915668220566,
+          -49.4589881614953
+        ],
+        [
+          0.001029737845892734,
+          0.9865587129608919,
+          -0.16340393361518923,
+          129.520415134213
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_68",
+      "parent_occurrence_id": "occ_64",
+      "label_id": "0:1:1:53:4",
+      "definition_id": "0:1:1:56",
+      "name": "dowel v4:2",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.05939118117245172,
+          0.16317591163969475,
+          0.9848077525382787,
+          14.4791521599648
+        ],
+        [
+          0.9982342546912435,
+          0.008690658811912238,
+          0.05876091567047482,
+          -24.5031317941766
+        ],
+        [
+          0.0010297378106766755,
+          0.9865587130576515,
+          -0.1634039330312211,
+          129.546158588946
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_69",
+      "parent_occurrence_id": "occ_63",
+      "label_id": "0:1:1:52:2",
+      "definition_id": "0:1:1:57",
+      "name": "SEAT STAY CLAMP 2 v12:2",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_70",
+      "parent_occurrence_id": "occ_69",
+      "label_id": "0:1:1:57:1",
+      "definition_id": "0:1:1:58",
+      "name": "attachment v10:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.059391167971170916,
+          0.16317591061267608,
+          -0.9848077535045834,
+          -7.34382901657184
+        ],
+        [
+          0.9982342554767515,
+          -0.008690656663991773,
+          0.05876090264388662,
+          -36.5695788453274
+        ],
+        [
+          0.0010297377315936298,
+          -0.9865587132464407,
+          -0.16340393189189656,
+          136.608786695575
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_71",
+      "parent_occurrence_id": "occ_69",
+      "label_id": "0:1:1:57:2",
+      "definition_id": "0:1:1:59",
+      "name": "attachment 2 v9:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.059391167973080784,
+          0.16317591143773924,
+          -0.9848077533677608,
+          -7.34382903838537
+        ],
+        [
+          0.9982342554766489,
+          -0.008690656724102902,
+          0.05876090263673922,
+          -36.5695788440656
+        ],
+        [
+          0.0010297377208999738,
+          -0.9865587131094464,
+          -0.1634039327190728,
+          136.608786696657
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_72",
+      "parent_occurrence_id": "occ_69",
+      "label_id": "0:1:1:57:3",
+      "definition_id": "0:1:1:56",
+      "name": "dowel v4:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.05939116797345343,
+          0.16317591012708277,
+          -0.9848077535849052,
+          -1.8596373030143
+        ],
+        [
+          0.9982342554766459,
+          -0.00869065666428503,
+          0.05876090264563792,
+          -49.4589877667143
+        ],
+        [
+          0.0010297377023586473,
+          -0.9865587133267548,
+          -0.16340393140718068,
+          129.520415257767
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_73",
+      "parent_occurrence_id": "occ_69",
+      "label_id": "0:1:1:57:4",
+      "definition_id": "0:1:1:56",
+      "name": "dowel v4:2",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.05939116797055822,
+          0.16317591071191756,
+          -0.9848077534881766,
+          -0.374858180369947
+        ],
+        [
+          0.9982342554767818,
+          -0.00869065666391003,
+          0.05876090264338409,
+          -24.5031313797976
+        ],
+        [
+          0.0010297377375662346,
+          -0.9865587132300269,
+          -0.16340393199095757,
+          129.546158700103
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_74",
+      "parent_occurrence_id": "occ_63",
+      "label_id": "0:1:1:52:3",
+      "definition_id": "0:1:1:60",
+      "name": "joint assembly v17:1",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_75",
+      "parent_occurrence_id": "occ_74",
+      "label_id": "0:1:1:60:1",
+      "definition_id": "0:1:1:12",
+      "name": "sliding nut v5:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          5.98902670742107e-09,
+          -0.9848077535004828,
+          0.17364817489778694,
+          -8.09652398283036
+        ],
+        [
+          -0.941005743321217,
+          0.05876090271258447,
+          0.33324967719247106,
+          -39.6571217032083
+        ],
+        [
+          -0.3383905894620652,
+          -0.1634039318919059,
+          -0.9267097517592989,
+          136.974953118924
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_76",
+      "parent_occurrence_id": "occ_74",
+      "label_id": "0:1:1:60:2",
+      "definition_id": "0:1:1:61",
+      "name": "standard joint v26:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          5.9721166282808986e-09,
+          2.8056076058689604e-09,
+          7.05214644140875
+        ],
+        [
+          -6.569187258547564e-09,
+          -0.941005743320208,
+          -0.338390589464871,
+          -6.36675776912602
+        ],
+        [
+          6.191848044286185e-10,
+          -0.338390589464871,
+          0.941005743320208,
+          88.727678883162
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_77",
+      "parent_occurrence_id": "occ_63",
+      "label_id": "0:1:1:52:4",
+      "definition_id": "0:1:1:62",
+      "name": "joint assembly v17:2",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          -1.11022302462516e-16,
+          0.0,
+          0.0
+        ],
+        [
+          1.11022302462516e-16,
+          -1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_78",
+      "parent_occurrence_id": "occ_77",
+      "label_id": "0:1:1:62:1",
+      "definition_id": "0:1:1:12",
+      "name": "sliding nut v5:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -5.96531966952238e-09,
+          0.9848077525203337,
+          -0.17364818045648844,
+          22.200818207436797
+        ],
+        [
+          0.941005743321264,
+          0.05876091567178344,
+          0.33324967490728213,
+          -39.6571220245277
+        ],
+        [
+          0.3383905894619348,
+          -0.163403933138902,
+          -0.9267097515394676,
+          136.97495301276
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_79",
+      "parent_occurrence_id": "occ_77",
+      "label_id": "0:1:1:62:2",
+      "definition_id": "0:1:1:63",
+      "name": "standard joint v26:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          -5.974622129575006e-09,
+          2.8065075150444356e-09,
+          7.052146620620387
+        ],
+        [
+          6.571849470451568e-09,
+          0.9410057433202081,
+          -0.3383905894648706,
+          -34.5969300687312
+        ],
+        [
+          -6.191837860713928e-10,
+          0.3383905894648706,
+          0.9410057433202081,
+          78.5759611992179
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_80",
+      "parent_occurrence_id": "occ_34",
+      "label_id": "0:1:1:26:6",
+      "definition_id": "0:1:1:64",
+      "name": "Seat Stay Assembly 2 v17:2",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_81",
+      "parent_occurrence_id": "occ_80",
+      "label_id": "0:1:1:64:1",
+      "definition_id": "0:1:1:65",
+      "name": "SEAT STAY CLAMP 2 v12:1",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_82",
+      "parent_occurrence_id": "occ_81",
+      "label_id": "0:1:1:65:1",
+      "definition_id": "0:1:1:66",
+      "name": "attachment v10:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.059391179318377126,
+          -0.16317590656981573,
+          -0.9848077534901375,
+          -4.73301571238621
+        ],
+        [
+          -0.7702780508745047,
+          -0.634995181599765,
+          0.058760902699460965,
+          224.991880408072
+        ],
+        [
+          -0.6349365418371717,
+          0.7550859175353493,
+          -0.16340393195897504,
+          214.932720446551
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_83",
+      "parent_occurrence_id": "occ_81",
+      "label_id": "0:1:1:65:2",
+      "definition_id": "0:1:1:67",
+      "name": "attachment 2 v9:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.05939117930002578,
+          -0.16317590570263973,
+          -0.9848077536349292,
+          -4.73301572402662
+        ],
+        [
+          -0.7702780508689951,
+          -0.6349951816567571,
+          0.0587609021558035,
+          224.991880412689
+        ],
+        [
+          -0.6349365418455721,
+          0.7550859176748203,
+          -0.16340393128184116,
+          214.932720439493
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_84",
+      "parent_occurrence_id": "occ_81",
+      "label_id": "0:1:1:65:3",
+      "definition_id": "0:1:1:56",
+      "name": "dowel v4:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.059391178889993936,
+          -0.1631759060636418,
+          -0.9848077535998416,
+          -1.85963858753522
+        ],
+        [
+          -0.7702780508746281,
+          -0.6349951815994231,
+          0.05876090270153925,
+          229.283745313061
+        ],
+        [
+          -0.6349365418770925,
+          0.7550859176450223,
+          -0.1634039312970589,
+          229.757761105014
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_85",
+      "parent_occurrence_id": "occ_81",
+      "label_id": "0:1:1:65:4",
+      "definition_id": "0:1:1:56",
+      "name": "dowel v4:2",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.05939117926841907,
+          -0.16317590651012887,
+          -0.98480775350304,
+          -0.374859242603164
+        ],
+        [
+          -0.7702780508744932,
+          -0.6349951815997952,
+          0.058760902699286494,
+          210.026794041191
+        ],
+        [
+          -0.6349365418418588,
+          0.7550859175482223,
+          -0.16340393188127633,
+          213.884347557864
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_86",
+      "parent_occurrence_id": "occ_80",
+      "label_id": "0:1:1:64:2",
+      "definition_id": "0:1:1:68",
+      "name": "SEAT STAY CLAMP 2 v12:2",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_87",
+      "parent_occurrence_id": "occ_86",
+      "label_id": "0:1:1:68:1",
+      "definition_id": "0:1:1:69",
+      "name": "attachment v10:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.05939116985478048,
+          -0.1631759158087849,
+          0.9848077525300281,
+          21.4481211546682
+        ],
+        [
+          -0.7702780516603984,
+          0.6349951794423704,
+          0.05876091571114628,
+          214.831957692863
+        ],
+        [
+          -0.6349365417689717,
+          -0.7550859173530627,
+          -0.16340393306632067,
+          227.014095110938
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_88",
+      "parent_occurrence_id": "occ_86",
+      "label_id": "0:1:1:68:2",
+      "definition_id": "0:1:1:70",
+      "name": "attachment 2 v9:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.05939116985473108,
+          -0.16317591661978492,
+          0.9848077523956539,
+          21.4481211743394
+        ],
+        [
+          -0.7702780516605842,
+          0.6349951793937559,
+          0.058760916234061905,
+          214.831957691131
+        ],
+        [
+          -0.6349365417687513,
+          -0.7550859172186865,
+          -0.1634039336881278,
+          227.014095111202
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_89",
+      "parent_occurrence_id": "occ_86",
+      "label_id": "0:1:1:68:3",
+      "definition_id": "0:1:1:56",
+      "name": "dowel v4:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.05939117028323438,
+          -0.16317591631442524,
+          0.9848077524204081,
+          15.9639296440204
+        ],
+        [
+          -0.7702780516602513,
+          0.6349951794427775,
+          0.05876091570867586,
+          229.283745430947
+        ],
+        [
+          -0.6349365417290733,
+          -0.7550859172434501,
+          -0.16340393372787065,
+          229.757761083
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_90",
+      "parent_occurrence_id": "occ_86",
+      "label_id": "0:1:1:68:4",
+      "definition_id": "0:1:1:56",
+      "name": "dowel v4:2",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.05939116990527475,
+          -0.16317591586849375,
+          0.9848077525170895,
+          14.4791502597771
+        ],
+        [
+          -0.7702780516603859,
+          0.6349951794424057,
+          0.058760915710929985,
+          210.026794139474
+        ],
+        [
+          -0.6349365417642638,
+          -0.7550859173401299,
+          -0.16340393314437673,
+          213.884347548352
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_91",
+      "parent_occurrence_id": "occ_80",
+      "label_id": "0:1:1:64:3",
+      "definition_id": "0:1:1:71",
+      "name": "joint assembly v17:1",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_92",
+      "parent_occurrence_id": "occ_91",
+      "label_id": "0:1:1:71:1",
+      "definition_id": "0:1:1:12",
+      "name": "sliding nut v5:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -6.0452520845019836e-09,
+          0.9848077525309608,
+          -0.17364818039622018,
+          22.2008161284649
+        ],
+        [
+          0.9410057433834492,
+          0.058760915695435026,
+          0.3332496747275176,
+          216.979207749041
+        ],
+        [
+          0.33839058928900834,
+          -0.16340393306635018,
+          -0.9267097516154049,
+          229.262720454286
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_93",
+      "parent_occurrence_id": "occ_91",
+      "label_id": "0:1:1:71:2",
+      "definition_id": "0:1:1:72",
+      "name": "standard joint v26:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          -6.045265053583379e-09,
+          2.7713796024476513e-09,
+          7.0521453892418
+        ],
+        [
+          6.626437912513014e-09,
+          0.9410057433834482,
+          -0.33839058928901083,
+          222.039399172693
+        ],
+        [
+          -5.622233191086339e-10,
+          0.33839058928901083,
+          0.9410057433834482,
+          170.863728551539
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_94",
+      "parent_occurrence_id": "occ_80",
+      "label_id": "0:1:1:64:4",
+      "definition_id": "0:1:1:73",
+      "name": "joint assembly v17:2",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          -1.11022302462516e-16,
+          0.0,
+          0.0
+        ],
+        [
+          1.11022302462516e-16,
+          -1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_95",
+      "parent_occurrence_id": "occ_94",
+      "label_id": "0:1:1:73:1",
+      "definition_id": "0:1:1:12",
+      "name": "sliding nut v5:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          5.992419181507124e-09,
+          -0.9848077534901006,
+          0.17364817495666673,
+          -8.096525217188765
+        ],
+        [
+          -0.9410057433819191,
+          0.05876090270005283,
+          0.3332496770232746,
+          216.979207548763
+        ],
+        [
+          -0.33839058929326316,
+          -0.1634039319589835,
+          -0.9267097518091099,
+          229.262720471305
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_96",
+      "parent_occurrence_id": "occ_94",
+      "label_id": "0:1:1:73:2",
+      "definition_id": "0:1:1:74",
+      "name": "standard joint v26:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          6.0180482635018485e-09,
+          2.7615914179479435e-09,
+          7.0521452089940375
+        ],
+        [
+          -6.597514527208906e-09,
+          -0.9410057433834483,
+          -0.33839058928901067,
+          250.269571474227
+        ],
+        [
+          5.622224869113581e-10,
+          -0.33839058928901067,
+          0.9410057433834483,
+          181.015446230208
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_97",
+      "parent_occurrence_id": "occ_34",
+      "label_id": "0:1:1:26:7",
+      "definition_id": "0:1:1:75",
+      "name": "Rear Dropouts left 2 v17:1",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          0.984807753504571,
+          -0.1631759106121231,
+          -0.05939116797289657,
+          -75.2257735957786
+        ],
+        [
+          -0.05876090264388828,
+          0.008690656674538975,
+          -0.9982342554766596,
+          -63.9186616757885
+        ],
+        [
+          0.16340393189197097,
+          0.9865587132464392,
+          -0.0010297377211745495,
+          459.389333580672
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_98",
+      "parent_occurrence_id": "occ_97",
+      "label_id": "0:1:1:75:1",
+      "definition_id": "0:1:1:76",
+      "name": "TRP spyre v1:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.00982482654217933,
+          0.004136967671759705,
+          -0.9999431775265528,
+          -33.74492917245582
+        ],
+        [
+          -0.30599544974432463,
+          0.9520325181871586,
+          0.0009322285052996142,
+          -66.31065694521637
+        ],
+        [
+          0.9519822779438621,
+          0.3059689033426443,
+          0.010619447637000871,
+          443.1021122475366
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_99",
+      "parent_occurrence_id": "occ_97",
+      "label_id": "0:1:1:75:2",
+      "definition_id": "0:1:1:77",
+      "name": "=>[0:1:1:77]",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.984807753504571,
+          -0.1631759106121231,
+          -0.05939116797289657,
+          -75.2257735957786
+        ],
+        [
+          -0.05876090264388828,
+          0.008690656674538975,
+          -0.9982342554766596,
+          -63.9186616757885
+        ],
+        [
+          0.16340393189197097,
+          0.9865587132464392,
+          -0.0010297377211745495,
+          459.389333580672
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_100",
+      "parent_occurrence_id": "occ_34",
+      "label_id": "0:1:1:26:8",
+      "definition_id": "0:1:1:78",
+      "name": "Rear Dropouts right 2 v14:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.9848077525143251,
+          0.16317591174688148,
+          0.059391181275150876,
+          89.330069065397
+        ],
+        [
+          0.058760915772212687,
+          0.00869065882685425,
+          -0.9982342546851246,
+          -63.9186615639902
+        ],
+        [
+          -0.1634039331390001,
+          0.9865587130397913,
+          -0.0010297378190693995,
+          459.389333307885
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_101",
+      "parent_occurrence_id": "occ_34",
+      "label_id": "0:1:1:26:9",
+      "definition_id": "0:1:1:79",
+      "name": "Seatpost_tube v6:1",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          -5.760884487167039e-09,
+          -3.3837174513886067e-09,
+          7.05214377306788
+        ],
+        [
+          -6.566043531755699e-09,
+          0.9410057433834469,
+          0.3383905892890147,
+          520.929267163596
+        ],
+        [
+          1.2346684593050802e-09,
+          0.3383905892890147,
+          -0.9410057433834469,
+          305.391620219942
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_102",
+      "parent_occurrence_id": "occ_101",
+      "label_id": "0:1:1:79:1",
+      "definition_id": "0:1:1:80",
+      "name": "Seatpost_frame_clamp v1:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          -6.440357597350613e-09,
+          -1.7773932916215951e-09,
+          6.903925363720153
+        ],
+        [
+          -6.566043487660339e-09,
+          0.9965236794118769,
+          0.08331000162894672,
+          520.9292671626243
+        ],
+        [
+          1.2346683008024596e-09,
+          0.08331000162894672,
+          -0.9965236794118768,
+          305.39162022012533
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_103",
+      "parent_occurrence_id": "occ_101",
+      "label_id": "0:1:1:79:2",
+      "definition_id": "0:1:1:81",
+      "name": "Saddle v1:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -4.83354149460084e-10,
+          -6.591295973790611e-09,
+          1.0,
+          6.903925361496001
+        ],
+        [
+          -0.03875666498756447,
+          0.9992486782173104,
+          6.567610594708371e-09,
+          495.93301337933036
+        ],
+        [
+          -0.9992486782173104,
+          -0.038756664987564485,
+          -7.38447644848926e-10,
+          286.29858004531565
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_104",
+      "parent_occurrence_id": "occ_101",
+      "label_id": "0:1:1:79:3",
+      "definition_id": "0:1:1:82",
+      "name": "=>[0:1:1:82]",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          -5.760884487167039e-09,
+          -3.3837174513886067e-09,
+          7.05214377306788
+        ],
+        [
+          -6.566043531755699e-09,
+          0.9410057433834469,
+          0.3383905892890147,
+          520.929267163596
+        ],
+        [
+          1.2346684593050802e-09,
+          0.3383905892890147,
+          -0.9410057433834469,
+          305.391620219942
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_105",
+      "parent_occurrence_id": "occ_34",
+      "label_id": "0:1:1:26:10",
+      "definition_id": "0:1:1:83",
+      "name": "rear hub v6:1",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          -9.37271839399458e-10,
+          3.2823151200483384e-09,
+          -48.447851618175
+        ],
+        [
+          -3.187777033738573e-09,
+          -0.08744903684025436,
+          -0.9961689946769635,
+          -93.6125087609341
+        ],
+        [
+          1.2207164418480172e-09,
+          -0.9961689946769635,
+          0.08744903684025436,
+          496.312194327673
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_106",
+      "parent_occurrence_id": "occ_105",
+      "label_id": "0:1:1:83:1",
+      "definition_id": "0:1:1:84",
+      "name": "Disc rotor SM-RT56 160mm Shimano v1:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -3.2282741556809066e-09,
+          -3.216649765652321e-10,
+          -1.0,
+          -47.647851924918015
+        ],
+        [
+          0.9961689946769635,
+          -0.08744903684025462,
+          -3.1877773278203988e-09,
+          -93.61250875838458
+        ],
+        [
+          -0.08744903684025462,
+          -0.9961689946769635,
+          6.027421418983575e-10,
+          496.31219429725184
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_107",
+      "parent_occurrence_id": "occ_105",
+      "label_id": "0:1:1:83:2",
+      "definition_id": "0:1:1:85",
+      "name": "700c rim and tyre v4:1",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          -3.21665123716489e-10,
+          3.2282740670832857e-09,
+          8.152147975365928
+        ],
+        [
+          -3.18777722669396e-09,
+          -0.08744903684025435,
+          -0.9961689946769635,
+          -120.7217100009845
+        ],
+        [
+          6.027422807380996e-10,
+          -0.9961689946769635,
+          0.08744903684025435,
+          187.49980591375908
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_108",
+      "parent_occurrence_id": "occ_107",
+      "label_id": "0:1:1:85:1",
+      "definition_id": "0:1:1:86",
+      "name": "tyre v5:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          -3.2166463348650006e-10,
+          3.2282739005498295e-09,
+          8.052147970862684
+        ],
+        [
+          -3.1877771036686344e-09,
+          -0.08744903684025458,
+          -0.9961689946769635,
+          -121.94599651706655
+        ],
+        [
+          6.027417778229947e-10,
+          -0.9961689946769635,
+          0.08744903684025458,
+          173.55343998834235
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_109",
+      "parent_occurrence_id": "occ_107",
+      "label_id": "0:1:1:85:2",
+      "definition_id": "0:1:1:87",
+      "name": "=>[0:1:1:87]",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          -3.21665123716489e-10,
+          3.2282740670832857e-09,
+          8.152147975365928
+        ],
+        [
+          -3.18777722669396e-09,
+          -0.08744903684025435,
+          -0.9961689946769635,
+          -120.7217100009845
+        ],
+        [
+          6.027422807380996e-10,
+          -0.9961689946769635,
+          0.08744903684025435,
+          187.49980591375908
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_110",
+      "parent_occurrence_id": "occ_105",
+      "label_id": "0:1:1:83:3",
+      "definition_id": "0:1:1:88",
+      "name": "=>[0:1:1:88]",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          -9.37271839399458e-10,
+          3.2823151200483384e-09,
+          -48.447851618175
+        ],
+        [
+          -3.187777033738573e-09,
+          -0.08744903684025436,
+          -0.9961689946769635,
+          -93.6125087609341
+        ],
+        [
+          1.2207164418480172e-09,
+          -0.9961689946769635,
+          0.08744903684025436,
+          496.312194327673
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_111",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:3",
+      "definition_id": "0:1:1:89",
+      "name": "adjustable joint assembly v16:1",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_112",
+      "parent_occurrence_id": "occ_111",
+      "label_id": "0:1:1:89:1",
+      "definition_id": "0:1:1:90",
+      "name": "Standard Joint Assembly v11:1",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_113",
+      "parent_occurrence_id": "occ_112",
+      "label_id": "0:1:1:90:1",
+      "definition_id": "0:1:1:91",
+      "name": "joint assembly v17:1",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_114",
+      "parent_occurrence_id": "occ_113",
+      "label_id": "0:1:1:91:1",
+      "definition_id": "0:1:1:12",
+      "name": "sliding nut v5:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          2.550792859725541e-16,
+          0.9848077530122081,
+          -0.1736481776669302,
+          15.5177212710401
+        ],
+        [
+          1.0,
+          -1.4703437184989568e-16,
+          6.350697029888757e-16,
+          17.3338403084272
+        ],
+        [
+          5.998893164804689e-16,
+          -0.1736481776669302,
+          -0.9848077530122081,
+          67.2803710190021
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_115",
+      "parent_occurrence_id": "occ_113",
+      "label_id": "0:1:1:91:2",
+      "definition_id": "0:1:1:92",
+      "name": "standard joint v26:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          5.82867087928207e-16,
+          -5.3683700582666553e-17,
+          0.369050598181131
+        ],
+        [
+          -5.82867087928207e-16,
+          1.0,
+          -6.042684305493106e-16,
+          2.33384030842724
+        ],
+        [
+          5.36837005826662e-17,
+          6.042684305493106e-16,
+          1.0,
+          10.6142630309631
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_116",
+      "parent_occurrence_id": "occ_112",
+      "label_id": "0:1:1:90:2",
+      "definition_id": "0:1:1:93",
+      "name": "joint assembly v17:2",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          -1.11022302462516e-16,
+          0.0,
+          0.0
+        ],
+        [
+          1.11022302462516e-16,
+          -1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_117",
+      "parent_occurrence_id": "occ_116",
+      "label_id": "0:1:1:93:1",
+      "definition_id": "0:1:1:12",
+      "name": "sliding nut v5:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          3.0026540301276776e-17,
+          -0.9848077530122081,
+          0.1736481776669302,
+          -14.779620074677899
+        ],
+        [
+          -1.0,
+          6.358179104222222e-17,
+          5.335062095944029e-16,
+          17.3338403084272
+        ],
+        [
+          -5.364419136360055e-16,
+          -0.1736481776669302,
+          -0.9848077530122081,
+          67.2803710190021
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_118",
+      "parent_occurrence_id": "occ_116",
+      "label_id": "0:1:1:93:2",
+      "definition_id": "0:1:1:94",
+      "name": "standard joint v26:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          -7.072597439174486e-16,
+          -5.368370058266652e-17,
+          0.3690505981811306
+        ],
+        [
+          7.072597439174486e-16,
+          -1.0,
+          -6.042684305493096e-16,
+          32.3338403084273
+        ],
+        [
+          -5.36837005826661e-17,
+          -6.042684305493096e-16,
+          1.0,
+          10.6142630309631
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_119",
+      "parent_occurrence_id": "occ_111",
+      "label_id": "0:1:1:89:2",
+      "definition_id": "0:1:1:95",
+      "name": "adjustable bar joint v16:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          6.043862524237774e-09,
+          -2.7819571115336176e-09,
+          7.05214550424675
+        ],
+        [
+          6.628697453879552e-09,
+          -0.9410057433815533,
+          0.33839058929428056,
+          195.822612012681
+        ],
+        [
+          -5.726514186038518e-10,
+          -0.33839058929428056,
+          -0.9410057433815533,
+          161.436034977126
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_120",
+      "parent_occurrence_id": "occ_111",
+      "label_id": "0:1:1:89:3",
+      "definition_id": "0:1:1:96",
+      "name": "adjustable bar joint v16:2",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          -6.00729217059935e-09,
+          -2.798206434933618e-09,
+          7.05214574886641
+        ],
+        [
+          -6.599783159182891e-09,
+          0.9410057433851438,
+          0.3383905892842959,
+          158.18238227704
+        ],
+        [
+          6.00317188837751e-10,
+          0.3383905892842959,
+          -0.9410057433851438,
+          147.900411405543
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_121",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:4",
+      "definition_id": "0:1:1:97",
+      "name": "fork assembly v36:1",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -250.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -550.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_122",
+      "parent_occurrence_id": "occ_121",
+      "label_id": "0:1:1:97:1",
+      "definition_id": "0:1:1:98",
+      "name": "450mm tube v9:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.9923888992005394,
+          -6.009502965903239e-09,
+          0.12314330165925186,
+          -59.9522099124565
+        ],
+        [
+          0.04130374120350989,
+          0.9420715254508942,
+          0.3328591922979126,
+          -139.007887680896
+        ],
+        [
+          -0.11600980004350932,
+          0.3354120464959857,
+          -0.934901323862171,
+          -608.8308730565228
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_123",
+      "parent_occurrence_id": "occ_121",
+      "label_id": "0:1:1:97:2",
+      "definition_id": "0:1:1:99",
+      "name": "fork ends v11:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.9923888992038195,
+          -6.000020018896425e-09,
+          0.12314330163281946,
+          -59.9522091373881
+        ],
+        [
+          0.04130374120350963,
+          0.9420715254508947,
+          0.3328591922979115,
+          -129.587172788083
+        ],
+        [
+          -0.11600980001545169,
+          0.33541204649598455,
+          -0.934901323865653,
+          -605.4767515739741
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_124",
+      "parent_occurrence_id": "occ_121",
+      "label_id": "0:1:1:97:3",
+      "definition_id": "0:1:1:100",
+      "name": "450mm tube v9:2",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.9923888992038787,
+          -6.001374995036619e-09,
+          0.12314330163234212,
+          78.9822349904847
+        ],
+        [
+          0.0413037412019095,
+          0.9420715254513956,
+          0.3328591922966923,
+          -144.790411409341
+        ],
+        [
+          -0.11600980001551471,
+          0.3354120464945776,
+          -0.9349013238661499,
+          -592.5895011657536
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_125",
+      "parent_occurrence_id": "occ_121",
+      "label_id": "0:1:1:97:4",
+      "definition_id": "0:1:1:101",
+      "name": "steering column v5:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.9923888991853913,
+          -6.042270077840577e-09,
+          0.1231433017813288,
+          7.05214470307726
+        ],
+        [
+          0.04130374121381159,
+          0.9420715254509243,
+          0.3328591922965495,
+          265.955137284737
+        ],
+        [
+          -0.11600980016942508,
+          0.3354120464959015,
+          -0.9349013238465765,
+          -434.430858706497
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_126",
+      "parent_occurrence_id": "occ_121",
+      "label_id": "0:1:1:97:5",
+      "definition_id": "0:1:1:102",
+      "name": "Front Wheel Disk v9:1",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          5.96744875736022e-16,
+          0.0,
+          -1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -250.0
+        ],
+        [
+          1.0,
+          0.0,
+          5.96744875736022e-16,
+          -550.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_127",
+      "parent_occurrence_id": "occ_126",
+      "label_id": "0:1:1:102:1",
+      "definition_id": "0:1:1:103",
+      "name": "Body:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.02764984635219604,
+          0.11999899471967275,
+          0.9923888992038192,
+          -27.101959679064343
+        ],
+        [
+          -0.992755112036932,
+          0.11283301151317418,
+          -0.04130374120351178,
+          -113.084089962288
+        ],
+        [
+          -0.11693063551199372,
+          -0.9863411949113431,
+          0.11600980001545307,
+          -622.0148702050319
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_128",
+      "parent_occurrence_id": "occ_126",
+      "label_id": "0:1:1:102:2",
+      "definition_id": "0:1:1:104",
+      "name": "Axis:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.027649846352194883,
+          -0.1199989947196724,
+          -0.9923888992038193,
+          -37.025848671102246
+        ],
+        [
+          -0.9927551120369322,
+          -0.11283301151317204,
+          0.041303741203510345,
+          -112.67105255025501
+        ],
+        [
+          -0.11693063551199141,
+          0.9863411949113434,
+          -0.11600980001545295,
+          -623.1749682051832
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_129",
+      "parent_occurrence_id": "occ_126",
+      "label_id": "0:1:1:102:3",
+      "definition_id": "0:1:1:105",
+      "name": "Nut:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.027649846352196007,
+          -0.11999899471967945,
+          -0.9923888992038185,
+          54.273930055649664
+        ],
+        [
+          -0.9927551120369322,
+          -0.11283301151317116,
+          0.041303741203512205,
+          -116.47099674098001
+        ],
+        [
+          -0.11693063551199094,
+          0.9863411949113426,
+          -0.11600980001545987,
+          -612.5020666037622
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_130",
+      "parent_occurrence_id": "occ_126",
+      "label_id": "0:1:1:102:4",
+      "definition_id": "0:1:1:106",
+      "name": "ContrNut:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.027649846352195896,
+          0.11999899471967278,
+          0.9923888992038192,
+          54.273930055649664
+        ],
+        [
+          -0.992755112036932,
+          0.1128330115131731,
+          -0.041303741203511525,
+          -116.470996740978
+        ],
+        [
+          -0.1169306355119926,
+          -0.9863411949113431,
+          0.11600980001545318,
+          -612.502066603764
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_131",
+      "parent_occurrence_id": "occ_126",
+      "label_id": "0:1:1:102:5",
+      "definition_id": "0:1:1:107",
+      "name": "Adaptor:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.027649846352195896,
+          0.11999899471967278,
+          0.9923888992038192,
+          -37.02584867110274
+        ],
+        [
+          -0.992755112036932,
+          0.1128330115131731,
+          -0.041303741203511525,
+          -112.67105255025501
+        ],
+        [
+          -0.1169306355119926,
+          -0.9863411949113431,
+          0.11600980001545318,
+          -623.1749682051847
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_132",
+      "parent_occurrence_id": "occ_126",
+      "label_id": "0:1:1:102:6",
+      "definition_id": "0:1:1:107",
+      "name": "Adaptor:2",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.027649846352190286,
+          -0.11999899471967507,
+          -0.9923888992038191,
+          62.21304124928086
+        ],
+        [
+          -0.9927551120369326,
+          -0.11283301151317167,
+          0.041303741203506016,
+          -116.801426670605
+        ],
+        [
+          -0.11693063551199064,
+          0.986341194911343,
+          -0.11600980001545617,
+          -611.5739882036416
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_133",
+      "parent_occurrence_id": "occ_126",
+      "label_id": "0:1:1:102:7",
+      "definition_id": "0:1:1:84",
+      "name": "Disc rotor SM-RT56 160mm Shimano v1:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.02764984635219604,
+          0.11999899471967275,
+          0.9923888992038192,
+          -27.101959679064343
+        ],
+        [
+          -0.992755112036932,
+          0.11283301151317418,
+          -0.04130374120351178,
+          -113.084089962288
+        ],
+        [
+          -0.11693063551199372,
+          -0.9863411949113431,
+          0.11600980001545307,
+          -622.0148702050319
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_134",
+      "parent_occurrence_id": "occ_126",
+      "label_id": "0:1:1:102:8",
+      "definition_id": "0:1:1:108",
+      "name": "700c rim and tyre v4:1",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          -0.9923888992042349,
+          0.11999899471853849,
+          -0.027649846342197623,
+          61.80118986441908
+        ],
+        [
+          0.04130374121493244,
+          0.11283301169645887,
+          -0.9927551120156253,
+          -81.468023303926
+        ],
+        [
+          -0.11600980000783062,
+          -0.9863411948905141,
+          -0.11693063569525394,
+          -922.177022332351
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_135",
+      "parent_occurrence_id": "occ_134",
+      "label_id": "0:1:1:108:1",
+      "definition_id": "0:1:1:86",
+      "name": "tyre v5:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.992388899203819,
+          0.11999899471967483,
+          -0.02764984635219066,
+          63.3819373687095
+        ],
+        [
+          0.04130374120350654,
+          0.11283301151317317,
+          -0.9927551120369322,
+          -78.67398877460377
+        ],
+        [
+          -0.11600980001545581,
+          -0.9863411949113429,
+          -0.11693063551199216,
+          -935.5569077555008
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_136",
+      "parent_occurrence_id": "occ_134",
+      "label_id": "0:1:1:108:2",
+      "definition_id": "0:1:1:109",
+      "name": "=>[0:1:1:109]",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.9923888992042349,
+          0.11999899471853849,
+          -0.027649846342197623,
+          61.80118986441908
+        ],
+        [
+          0.04130374121493244,
+          0.11283301169645887,
+          -0.9927551120156253,
+          -81.468023303926
+        ],
+        [
+          -0.11600980000783062,
+          -0.9863411948905141,
+          -0.11693063569525394,
+          -922.177022332351
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_137",
+      "parent_occurrence_id": "occ_121",
+      "label_id": "0:1:1:97:6",
+      "definition_id": "0:1:1:76",
+      "name": "TRP spyre v1:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.038019729830044764,
+          -0.11637151258960549,
+          -0.9924777938076287,
+          -19.5350790871409
+        ],
+        [
+          -0.7921103495648315,
+          -0.608995111011749,
+          0.041062743162970976,
+          -74.713048660527
+        ],
+        [
+          -0.6091926577495258,
+          0.7845907377871568,
+          -0.1153329091052254,
+          -577.8942957918819
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_138",
+      "parent_occurrence_id": "occ_121",
+      "label_id": "0:1:1:97:7",
+      "definition_id": "0:1:1:110",
+      "name": "fork crown 2 assembly v8:1",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          0.0,
+          -3.19189119579733e-16,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          350.0
+        ],
+        [
+          3.19189119579733e-16,
+          0.0,
+          -1.0,
+          -550.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_139",
+      "parent_occurrence_id": "occ_138",
+      "label_id": "0:1:1:110:1",
+      "definition_id": "0:1:1:111",
+      "name": "Fork Crown 2 v11:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.9923888992010352,
+          -6.008583419986136e-09,
+          -0.12314330165525686,
+          7.052144719204546
+        ],
+        [
+          -0.04130374120286919,
+          0.9420715254513581,
+          -0.33285919229667943,
+          256.5344220297354
+        ],
+        [
+          0.11600980003949679,
+          0.335412046494683,
+          0.9349013238631362,
+          -437.784979170784
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_140",
+      "parent_occurrence_id": "occ_138",
+      "label_id": "0:1:1:110:2",
+      "definition_id": "0:1:1:112",
+      "name": "Fork Crown 2 clamps v8:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.9923888992038725,
+          -6.001385490851567e-09,
+          -0.12314330163239147,
+          7.052144708592386
+        ],
+        [
+          -0.04130374120191598,
+          0.9420715254513963,
+          -0.33285919229668937,
+          256.5344220296897
+        ],
+        [
+          0.11600980001556478,
+          0.33541204649457546,
+          0.9349013238661443,
+          -437.784979170962
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_141",
+      "parent_occurrence_id": "occ_138",
+      "label_id": "0:1:1:110:3",
+      "definition_id": "0:1:1:113",
+      "name": "Fork Crown 2 clamps v8:2",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.9923888992005394,
+          -5.99744590828536e-09,
+          0.12314330165925294,
+          11.977876785414223
+        ],
+        [
+          0.04130374121478239,
+          0.9420715254508942,
+          0.3328591922965137,
+          269.848789721006
+        ],
+        [
+          -0.11600980003949705,
+          0.3354120464959855,
+          -0.9349013238626689,
+          -475.1810321253066
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_142",
+      "parent_occurrence_id": "occ_121",
+      "label_id": "0:1:1:97:8",
+      "definition_id": "0:1:1:114",
+      "name": "fork ends 2 v3:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.9923888992038787,
+          -6.001374840542649e-09,
+          0.12314330163234183,
+          78.9822348078425
+        ],
+        [
+          0.041303741201909584,
+          0.9420715254513954,
+          0.33285919229669253,
+          -135.369696475947
+        ],
+        [
+          -0.11600980001551438,
+          0.33541204649457784,
+          -0.9349013238661498,
+          -589.2353797988817
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_143",
+      "parent_occurrence_id": "occ_121",
+      "label_id": "0:1:1:97:9",
+      "definition_id": "0:1:1:115",
+      "name": "brake boss assembly v9:1",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          0.0,
+          1.66533453693774e-16,
+          150.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -100.0
+        ],
+        [
+          -1.66533453693774e-16,
+          0.0,
+          -1.0,
+          -550.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_144",
+      "parent_occurrence_id": "occ_143",
+      "label_id": "0:1:1:115:1",
+      "definition_id": "0:1:1:116",
+      "name": "brake boss v8:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.9923888992005394,
+          -6.009503425288698e-09,
+          -0.12314330165925312,
+          -59.95220942850901
+        ],
+        [
+          -0.04130374120350993,
+          0.942071525450894,
+          -0.33285919229791294,
+          -129.5871722833849
+        ],
+        [
+          0.11600980004351066,
+          0.335412046495986,
+          0.9349013238621707,
+          -605.4767529932149
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_145",
+      "parent_occurrence_id": "occ_143",
+      "label_id": "0:1:1:115:2",
+      "definition_id": "0:1:1:117",
+      "name": "brake boss top v27:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.9923888992038193,
+          -6.000020236051345e-09,
+          -0.1231433016328201,
+          -59.95220944564099
+        ],
+        [
+          -0.04130374120350979,
+          0.9420715254508942,
+          -0.33285919229791283,
+          -129.58694362311041
+        ],
+        [
+          0.11600980001545227,
+          0.3354120464959859,
+          0.9349013238656525,
+          -605.4766715800652
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_146",
+      "parent_occurrence_id": "occ_143",
+      "label_id": "0:1:1:115:3",
+      "definition_id": "0:1:1:24",
+      "name": "M5x10 v3:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.9923888992005394,
+          -0.1231433016592527,
+          6.009503425322227e-09,
+          -62.262600958668
+        ],
+        [
+          -0.04130374120350979,
+          -0.332859192297913,
+          -0.9420715254508941,
+          -121.7505254054011
+        ],
+        [
+          0.11600980004351025,
+          0.9349013238621707,
+          -0.33541204649598605,
+          -582.7668520532497
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_147",
+      "parent_occurrence_id": "occ_121",
+      "label_id": "0:1:1:97:10",
+      "definition_id": "0:1:1:118",
+      "name": "brake boss assembly v9:2",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          0.0,
+          1.66533453693774e-16,
+          150.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -100.0
+        ],
+        [
+          -1.66533453693774e-16,
+          0.0,
+          -1.0,
+          -550.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_148",
+      "parent_occurrence_id": "occ_147",
+      "label_id": "0:1:1:118:1",
+      "definition_id": "0:1:1:119",
+      "name": "brake boss v8:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.992388899210782,
+          -6.013004547406082e-09,
+          -0.12314330157671004,
+          -59.95220987325101
+        ],
+        [
+          -0.041303741175843706,
+          0.9420715254413734,
+          -0.3328591923282917,
+          -59.6854650953356
+        ],
+        [
+          0.11600979996574215,
+          0.3354120465227266,
+          0.9349013238622272,
+          -580.5891791432626
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_149",
+      "parent_occurrence_id": "occ_147",
+      "label_id": "0:1:1:118:2",
+      "definition_id": "0:1:1:120",
+      "name": "brake boss top v27:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.9923888992051081,
+          -6.029410563754526e-09,
+          -0.12314330162243507,
+          -59.95220984483399
+        ],
+        [
+          -0.04130374117584279,
+          0.9420715254413725,
+          -0.33285919232829475,
+          -59.6852364350601
+        ],
+        [
+          0.11600980001427917,
+          0.33541204652272955,
+          0.9349013238562033,
+          -580.5890977347425
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_150",
+      "parent_occurrence_id": "occ_147",
+      "label_id": "0:1:1:118:3",
+      "definition_id": "0:1:1:24",
+      "name": "M5x10 v3:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.9923888992107819,
+          -0.12314330157671009,
+          6.013004830542663e-09,
+          -62.262601401902
+        ],
+        [
+          -0.04130374117584349,
+          -0.3328591923282919,
+          -0.9420715254413734,
+          -51.8488182180687
+        ],
+        [
+          0.11600979996574227,
+          0.9349013238622271,
+          -0.3354120465227268,
+          -557.8792782028967
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_151",
+      "parent_occurrence_id": "occ_121",
+      "label_id": "0:1:1:97:11",
+      "definition_id": "0:1:1:121",
+      "name": "Handlebar assembly v9:1",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -250.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -550.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_152",
+      "parent_occurrence_id": "occ_151",
+      "label_id": "0:1:1:121:1",
+      "definition_id": "0:1:1:122",
+      "name": "Brake_lever_sport v3:1",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -250.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -550.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_153",
+      "parent_occurrence_id": "occ_152",
+      "label_id": "0:1:1:122:1",
+      "definition_id": "0:1:1:123",
+      "name": "Tektro_RBP_CL530:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.05518630674922648,
+          -0.1187291336524141,
+          0.991391882339939,
+          289.24295066367
+        ],
+        [
+          0.563926826086357,
+          0.8156750471494494,
+          0.12907653651191323,
+          468.15219331860703
+        ],
+        [
+          -0.8239787657261248,
+          0.5661957349538151,
+          0.021940450144909467,
+          -309.324789774117
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_154",
+      "parent_occurrence_id": "occ_152",
+      "label_id": "0:1:1:122:2",
+      "definition_id": "0:1:1:124",
+      "name": "socket button head screw_iso_ISO 7380 - M4 x 16 --- 16N:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.11872913365241466,
+          0.05518630674922704,
+          0.991391882339939,
+          285.715961625137
+        ],
+        [
+          0.8156750471494505,
+          -0.5639268260863551,
+          0.1290765365119141,
+          476.63058265452
+        ],
+        [
+          0.5661957349538131,
+          0.823978765726126,
+          0.021940450144909043,
+          -334.11191922046
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_155",
+      "parent_occurrence_id": "occ_152",
+      "label_id": "0:1:1:122:3",
+      "definition_id": "0:1:1:124",
+      "name": "socket button head screw_iso_ISO 7380 - M4 x 16 --- 16N:2",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.11872913365241518,
+          0.05518630674922794,
+          0.9913918823399388,
+          267.970692000947
+        ],
+        [
+          0.815675047149452,
+          -0.5639268260863528,
+          0.12907653651191506,
+          472.261099754753
+        ],
+        [
+          0.566195734953811,
+          0.8239787657261276,
+          0.021940450144908242,
+          -349.03220525778
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_156",
+      "parent_occurrence_id": "occ_151",
+      "label_id": "0:1:1:121:2",
+      "definition_id": "0:1:1:125",
+      "name": "Handlebars_C001 v8:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.9923888992052855,
+          -0.03187183759422625,
+          -0.11894729380061225,
+          18.1350414421877
+        ],
+        [
+          -0.04130374105545051,
+          0.8238209187470078,
+          -0.5653433424120782,
+          489.55584186751105
+        ],
+        [
+          0.11600980005562544,
+          0.565953425471746,
+          0.8162343085706768,
+          -449.627827375011
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_157",
+      "parent_occurrence_id": "occ_151",
+      "label_id": "0:1:1:121:3",
+      "definition_id": "0:1:1:126",
+      "name": "Brake_lever_sport v3:2",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -250.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -550.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_158",
+      "parent_occurrence_id": "occ_157",
+      "label_id": "0:1:1:126:1",
+      "definition_id": "0:1:1:123",
+      "name": "Tektro_RBP_CL530:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.28946674101855546,
+          0.0318718375942263,
+          -0.9566573011337256,
+          -278.841485267536
+        ],
+        [
+          0.5495821873561461,
+          -0.8238209187470062,
+          0.13884708558580736,
+          489.234057730284
+        ],
+        [
+          -0.7836889849837948,
+          -0.5659534254717483,
+          -0.25598495075270283,
+          -377.537257659017
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_159",
+      "parent_occurrence_id": "occ_157",
+      "label_id": "0:1:1:126:2",
+      "definition_id": "0:1:1:124",
+      "name": "socket button head screw_iso_ISO 7380 - M4 x 16 --- 16N:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.031871837594224545,
+          -0.28946674101855535,
+          -0.9566573011337257,
+          -268.884184331115
+        ],
+        [
+          -0.8238209187470095,
+          -0.5495821873561413,
+          0.13884708558580722,
+          508.30393254157195
+        ],
+        [
+          -0.5659534254717438,
+          0.7836889849837981,
+          -0.25598495075270256,
+          -392.896833054919
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_160",
+      "parent_occurrence_id": "occ_157",
+      "label_id": "0:1:1:126:3",
+      "definition_id": "0:1:1:124",
+      "name": "socket button head screw_iso_ISO 7380 - M4 x 16 --- 16N:2",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.03187183714522426,
+          -0.2894667401966656,
+          -0.9566573013973733,
+          -248.388232932652
+        ],
+        [
+          -0.8238209187432357,
+          -0.5495821873904162,
+          0.13884708547253244,
+          519.838005134457
+        ],
+        [
+          -0.5659534255025227,
+          0.7836889852633387,
+          -0.25598494982885,
+          -391.030542596259
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_161",
+      "parent_occurrence_id": "occ_151",
+      "label_id": "0:1:1:121:4",
+      "definition_id": "0:1:1:127",
+      "name": "STEM (1) v2:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.1231433016233713,
+          6.065082232545739e-09,
+          0.9923888992049918,
+          7.05214436423221
+        ],
+        [
+          -0.33285919163080446,
+          -0.9420715256930798,
+          -0.041303741055748654,
+          449.188049144817
+        ],
+        [
+          0.934901324104412,
+          -0.33541204581575923,
+          0.11600980005803088,
+          -369.193216074628
+        ]
+      ]
+    }
+  ],
+  "external_references": [],
+  "external_resolution_status": "no_external_references",
+  "hierarchy_truncated": false,
+  "validity_checked": true,
+  "errors": [],
+  "assembly_sequence_available": false,
+  "assembly_feasibility": "not_evaluated"
+}

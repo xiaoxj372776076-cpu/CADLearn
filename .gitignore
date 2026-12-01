@@ -1,0 +1,71 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.local/
+# User-provided ALE drawings explicitly prohibit unauthorized redistribution.
+reports/local-ale/
+*.part
+experiments/*/working/
+datasets/assemblies-public-10/cache/
+datasets/cad-assets-100/cache/
+datasets/cad-assets-100/previews/
+datasets/legacy-local/cache/
+datasets/legacy-local/previews/
+
+# This exact STEP is restored offline from its versioned, hash-bound source ZIP.
+datasets/legacy-local/originals/d5a9d40db82c55eee20203608a5a4e784b54b87ae339861af577c5aeb182d61f.step
+
+# This 119 MiB OBJ remains byte-for-byte available in its checked-in publisher ZIP.
+# Normal site deployment uses the ZIP/PDF and generated previews, not this extraction.
+datasets/assembly-sequences-author-manuals/originals/eket-00333947/00333947/obj/EKET_00333947_70x35x35.obj
+
+# Local credentials and deployment state must never become source artifacts.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Never add user-provided cases to the public release.
+/.github/workflows/clone-smoke.yml
+/datasets/local-hydraulic-cylinder/
+/datasets/local-industrial-samples/
+/reports/hydraulic-cylinder/
+/reports/industrial-samples/
+/reports/local-ale/
+/docs/hydraulic-cylinder-validation/
+/docs/industrial-samples-validation/
+/reports/hydraulic-cylinder.html
+/reports/industrial-samples.html
+/docs/hydraulic-cylinder-review.md
+/docs/industrial-samples-review.md
+/docs/ale-examples-review.md
+/tools/add_bd_review.py
+/tools/build_ale_review.py
+/tools/inspect_ale_blender.py
+/tests/test_ale_review.py
+/tests/ale_viewer_controls.test.cjs
+/web/ale-review.css
+/web/ale-review.html
+/web/ale-review.js
+/src/cadlearn/hydraulic_review.py
+/src/cadlearn/industrial_review.py
+/tools/build_hydraulic_review.py
+/tools/build_industrial_review.py
+/tools/inspect_industrial_steps.py
+/tests/test_hydraulic_review.py
+/tests/test_industrial_review.py
+/tests/test_inspect_industrial_steps.py
+/tests/hydraulic_viewer_controls.test.cjs
+/tests/industrial_viewer_controls.test.cjs
+/web/hydraulic-cylinder.css
+/web/hydraulic-cylinder.js
+/web/hydraulic-cylinder.template.html
+/web/industrial-samples.css
+/web/industrial-samples.js
+/web/industrial-samples.template.html

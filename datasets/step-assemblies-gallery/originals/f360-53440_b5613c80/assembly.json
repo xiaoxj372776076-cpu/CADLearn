@@ -1,0 +1,190 @@
+{
+    "tree": {
+        "root": {}
+    },
+    "root": {
+        "component": "795081b4-05cf-11ec-b447-0690942d3ea3",
+        "bodies": {
+            "78cf9210-05cf-11ec-9483-0690942d3ea3": {
+                "is_visible": true
+            },
+            "78d0a366-05cf-11ec-b8dd-0690942d3ea3": {
+                "is_visible": true
+            }
+        }
+    },
+    "occurrences": {},
+    "components": {
+        "795081b4-05cf-11ec-b447-0690942d3ea3": {
+            "name": "root",
+            "type": "Component",
+            "part_number": "Untitled",
+            "bodies": [
+                "78cf9210-05cf-11ec-9483-0690942d3ea3",
+                "78d0a366-05cf-11ec-b8dd-0690942d3ea3"
+            ]
+        }
+    },
+    "bodies": {
+        "78cf9210-05cf-11ec-9483-0690942d3ea3": {
+            "name": "Body4",
+            "type": "BRepBody",
+            "png": "78cf9210-05cf-11ec-9483-0690942d3ea3.png",
+            "smt": "78cf9210-05cf-11ec-9483-0690942d3ea3.smt",
+            "step": "78cf9210-05cf-11ec-9483-0690942d3ea3.step",
+            "obj": "78cf9210-05cf-11ec-9483-0690942d3ea3.obj",
+            "physical_properties": {
+                "center_of_mass": {
+                    "type": "Point3D",
+                    "x": -4.32508261607523e-06,
+                    "y": 0.5410400771988564,
+                    "z": 4.324334937856653e-06
+                },
+                "area": 7.607358731485869,
+                "volume": 1.6034905839192526,
+                "density": 0.00785,
+                "mass": 0.012587401083766131
+            },
+            "appearance": {
+                "id": "Prism-236",
+                "name": "Water - Clear"
+            },
+            "material": {
+                "appearance": {
+                    "id": "PrismMaterial-018_physmat_aspects:Prism-256",
+                    "name": "Steel - Satin"
+                },
+                "id": "PrismMaterial-018",
+                "name": "Steel"
+            }
+        },
+        "78d0a366-05cf-11ec-b8dd-0690942d3ea3": {
+            "name": "Body5",
+            "type": "BRepBody",
+            "png": "78d0a366-05cf-11ec-b8dd-0690942d3ea3.png",
+            "smt": "78d0a366-05cf-11ec-b8dd-0690942d3ea3.smt",
+            "step": "78d0a366-05cf-11ec-b8dd-0690942d3ea3.step",
+            "obj": "78d0a366-05cf-11ec-b8dd-0690942d3ea3.obj",
+            "physical_properties": {
+                "center_of_mass": {
+                    "type": "Point3D",
+                    "x": 0.000151610901624802,
+                    "y": 1.7148140816196487,
+                    "z": -0.00593128266618287
+                },
+                "area": 17.094732410826744,
+                "volume": 3.5720709326811004,
+                "density": 0.00785,
+                "mass": 0.028040756821546636
+            },
+            "appearance": {
+                "id": "Prism-152",
+                "name": "Glass (Clear)"
+            },
+            "material": {
+                "appearance": {
+                    "id": "PrismMaterial-018_physmat_aspects:Prism-256",
+                    "name": "Steel - Satin"
+                },
+                "id": "PrismMaterial-018",
+                "name": "Steel"
+            }
+        }
+    },
+    "properties": {
+        "name": "Untitled",
+        "bounding_box": {
+            "type": "BoundingBox3D",
+            "max_point": {
+                "type": "Point3D",
+                "x": 0.8855790470078473,
+                "y": 5.8833070911932035,
+                "z": 0.8855790470078475
+            },
+            "min_point": {
+                "type": "Point3D",
+                "x": -0.8855790470078473,
+                "y": -6.938893903907228e-18,
+                "z": -0.8855790470078475
+            }
+        },
+        "vertex_count": 4,
+        "edge_count": 3,
+        "face_count": 3,
+        "loop_count": 3,
+        "shell_count": 2,
+        "body_count": 2,
+        "area": 24.70209114231261,
+        "volume": 5.175561516600353,
+        "density": 0.00785,
+        "mass": 0.04062815790531277,
+        "center_of_mass": {
+            "type": "Point3D",
+            "x": 0.00010329887178563753,
+            "y": 1.3511558471071072,
+            "z": -0.0040923150670895605
+        },
+        "principal_axes": {
+            "x_axis": {
+                "type": "Vector3D",
+                "x": 0.9994506755391996,
+                "y": -0.0001635556124595747,
+                "z": -0.03314091751595065,
+                "length": 1.0
+            },
+            "y_axis": {
+                "type": "Vector3D",
+                "x": 1.5901282269058454e-05,
+                "y": 0.9999900738040511,
+                "z": -0.004455562873227569,
+                "length": 0.9999999999999998
+            },
+            "z_axis": {
+                "type": "Vector3D",
+                "x": 0.03314131728502405,
+                "y": 0.004452588340470594,
+                "z": 0.999440757396697,
+                "length": 0.9999999999999999
+            }
+        },
+        "xyz_moments_of_inertia": {
+            "xx": 0.17437833511336664,
+            "yy": 0.011439970672393732,
+            "zz": 0.1745267482754321,
+            "xy": -7.0597942068827795e-06,
+            "yz": 0.0006208291546799891,
+            "xz": 5.031313413108884e-06
+        },
+        "surface_types": [
+            {
+                "surface_type": "PlaneSurfaceType",
+                "face_count": 1
+            },
+            {
+                "surface_type": "NurbsSurfaceType",
+                "face_count": 2
+            }
+        ],
+        "vertex_valence": [
+            {
+                "valence": 2,
+                "count": 1
+            },
+            {
+                "valence": 1,
+                "count": 3
+            }
+        ],
+        "design_type": "ParametricDesignType",
+        "likes_count": 4,
+        "comments_count": 0,
+        "views_count": 595,
+        "products": [
+            "Fusion 360"
+        ],
+        "categories": [
+            "Miscellaneous"
+        ],
+        "industries": []
+    }
+}

@@ -1,0 +1,339 @@
+{
+    "tree": {
+        "root": {
+            "fc7a2c46-05f1-11ec-bc37-02e31e77bdb1": {}
+        }
+    },
+    "root": {
+        "component": "fc79de58-05f1-11ec-aaac-02e31e77bdb1",
+        "bodies": {
+            "fc72d942-05f1-11ec-90dc-02e31e77bdb1": {
+                "is_visible": true
+            },
+            "fc78a5c8-05f1-11ec-b601-02e31e77bdb1": {
+                "is_visible": true
+            },
+            "fc791ad2-05f1-11ec-abfe-02e31e77bdb1": {
+                "is_visible": true
+            }
+        }
+    },
+    "occurrences": {
+        "fc7a2c46-05f1-11ec-bc37-02e31e77bdb1": {
+            "name": "Component1:1",
+            "type": "Occurrence",
+            "component": "fc7a053a-05f1-11ec-8eb6-02e31e77bdb1",
+            "is_grounded": false,
+            "is_visible": true,
+            "timeline_index": 7,
+            "physical_properties": {
+                "center_of_mass": {
+                    "type": "Point3D",
+                    "x": 0.0012221191752088782,
+                    "y": 3.084642264779346,
+                    "z": -20.005431823686163
+                },
+                "area": 792.1399518579409,
+                "volume": 732.2566603948471,
+                "density": 0.00785,
+                "mass": 5.74821478409955
+            },
+            "transform": {
+                "origin": {
+                    "type": "Point3D",
+                    "x": 0.0012221191752403993,
+                    "y": -0.7479041364785339,
+                    "z": -8.524554991544347
+                },
+                "x_axis": {
+                    "type": "Vector3D",
+                    "x": 0.9999999999999767,
+                    "y": 4.801714581503677e-15,
+                    "z": 2.4910629115026346e-15,
+                    "length": 0.9999999999999767
+                },
+                "y_axis": {
+                    "type": "Vector3D",
+                    "x": -8.049116928532308e-16,
+                    "y": 0.9999999999999848,
+                    "z": -6.661338147750934e-16,
+                    "length": 0.9999999999999848
+                },
+                "z_axis": {
+                    "type": "Vector3D",
+                    "x": 2.422727189847409e-15,
+                    "y": 9.413721124345553e-16,
+                    "z": 0.9999999999999836,
+                    "length": 0.9999999999999836
+                }
+            },
+            "bodies": {
+                "fc799014-05f1-11ec-8b54-02e31e77bdb1": {
+                    "is_visible": true
+                }
+            }
+        }
+    },
+    "components": {
+        "fc79de58-05f1-11ec-aaac-02e31e77bdb1": {
+            "name": "root",
+            "type": "Component",
+            "part_number": "Untitled",
+            "bodies": [
+                "fc72d942-05f1-11ec-90dc-02e31e77bdb1",
+                "fc78a5c8-05f1-11ec-b601-02e31e77bdb1",
+                "fc791ad2-05f1-11ec-abfe-02e31e77bdb1"
+            ]
+        },
+        "fc7a053a-05f1-11ec-8eb6-02e31e77bdb1": {
+            "name": "Component1",
+            "type": "Component",
+            "part_number": "Component1",
+            "bodies": [
+                "fc799014-05f1-11ec-8b54-02e31e77bdb1"
+            ]
+        }
+    },
+    "bodies": {
+        "fc72d942-05f1-11ec-90dc-02e31e77bdb1": {
+            "name": "Body1",
+            "type": "BRepBody",
+            "png": "fc72d942-05f1-11ec-90dc-02e31e77bdb1.png",
+            "smt": "fc72d942-05f1-11ec-90dc-02e31e77bdb1.smt",
+            "step": "fc72d942-05f1-11ec-90dc-02e31e77bdb1.step",
+            "obj": "fc72d942-05f1-11ec-90dc-02e31e77bdb1.obj",
+            "physical_properties": {
+                "center_of_mass": {
+                    "type": "Point3D",
+                    "x": -0.14122559100862406,
+                    "y": 2.8124197627911047,
+                    "z": -0.6756041488848774
+                },
+                "area": 541.2124460253962,
+                "volume": 463.4866901183228,
+                "density": 0.00785,
+                "mass": 3.6383705174288337
+            },
+            "appearance": {
+                "id": "PrismMaterial-018_physmat_aspects:Prism-256",
+                "name": "Steel - Satin"
+            },
+            "material": {
+                "appearance": {
+                    "id": "PrismMaterial-018_physmat_aspects:Prism-256",
+                    "name": "Steel - Satin"
+                },
+                "id": "PrismMaterial-166",
+                "name": "Steel, RQC100"
+            }
+        },
+        "fc78a5c8-05f1-11ec-b601-02e31e77bdb1": {
+            "name": "Body2",
+            "type": "BRepBody",
+            "png": "fc78a5c8-05f1-11ec-b601-02e31e77bdb1.png",
+            "smt": "fc78a5c8-05f1-11ec-b601-02e31e77bdb1.smt",
+            "step": "fc78a5c8-05f1-11ec-b601-02e31e77bdb1.step",
+            "obj": "fc78a5c8-05f1-11ec-b601-02e31e77bdb1.obj",
+            "physical_properties": {
+                "center_of_mass": {
+                    "type": "Point3D",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                "area": 4.093864138931104,
+                "volume": 0.0,
+                "density": 0,
+                "mass": 0.0
+            },
+            "appearance": {
+                "id": "PrismMaterial-018_physmat_aspects:Prism-256",
+                "name": "Steel - Satin"
+            },
+            "material": {
+                "appearance": {
+                    "id": "PrismMaterial-018_physmat_aspects:Prism-256",
+                    "name": "Steel - Satin"
+                },
+                "id": "PrismMaterial-018",
+                "name": "Steel"
+            }
+        },
+        "fc791ad2-05f1-11ec-abfe-02e31e77bdb1": {
+            "name": "Body3",
+            "type": "BRepBody",
+            "png": "fc791ad2-05f1-11ec-abfe-02e31e77bdb1.png",
+            "smt": "fc791ad2-05f1-11ec-abfe-02e31e77bdb1.smt",
+            "step": "fc791ad2-05f1-11ec-abfe-02e31e77bdb1.step",
+            "obj": "fc791ad2-05f1-11ec-abfe-02e31e77bdb1.obj",
+            "physical_properties": {
+                "center_of_mass": {
+                    "type": "Point3D",
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                "area": 4.301316244870664,
+                "volume": 0.0,
+                "density": 0,
+                "mass": 0.0
+            },
+            "appearance": {
+                "id": "PrismMaterial-018_physmat_aspects:Prism-256",
+                "name": "Steel - Satin"
+            },
+            "material": {
+                "appearance": {
+                    "id": "PrismMaterial-018_physmat_aspects:Prism-256",
+                    "name": "Steel - Satin"
+                },
+                "id": "PrismMaterial-018",
+                "name": "Steel"
+            }
+        },
+        "fc799014-05f1-11ec-8b54-02e31e77bdb1": {
+            "name": "Body1",
+            "type": "BRepBody",
+            "png": "fc799014-05f1-11ec-8b54-02e31e77bdb1.png",
+            "smt": "fc799014-05f1-11ec-8b54-02e31e77bdb1.smt",
+            "step": "fc799014-05f1-11ec-8b54-02e31e77bdb1.step",
+            "obj": "fc799014-05f1-11ec-8b54-02e31e77bdb1.obj",
+            "physical_properties": {
+                "center_of_mass": {
+                    "type": "Point3D",
+                    "x": -6.210218021659993e-16,
+                    "y": 3.8325464012579493,
+                    "z": -11.480876832142002
+                },
+                "area": 792.1399518579409,
+                "volume": 732.2566603948471,
+                "density": 0.00785,
+                "mass": 5.74821478409955
+            },
+            "appearance": {
+                "id": "PrismMaterial-218_physmat_aspects:Prism-090",
+                "name": "Paint - Enamel Glossy (Blue)"
+            },
+            "material": {
+                "appearance": {
+                    "id": "PrismMaterial-218_physmat_aspects:Prism-090",
+                    "name": "Paint - Enamel Glossy (Blue)"
+                },
+                "id": "PrismMaterial-218",
+                "name": "Steel, Paint Finish, Blue"
+            }
+        }
+    },
+    "properties": {
+        "name": "Untitled",
+        "bounding_box": {
+            "type": "BoundingBox3D",
+            "max_point": {
+                "type": "Point3D",
+                "x": 3.2010573681274317,
+                "y": 6.823214099741151,
+                "z": 8.0
+            },
+            "min_point": {
+                "type": "Point3D",
+                "x": -3.499999999999997,
+                "y": -0.24169537788359274,
+                "z": -31.52455499154398
+            }
+        },
+        "vertex_count": 74,
+        "edge_count": 123,
+        "face_count": 53,
+        "loop_count": 63,
+        "shell_count": 4,
+        "body_count": 4,
+        "area": 1341.7475782671388,
+        "volume": 1195.7433505131698,
+        "density": 0.00785,
+        "mass": 9.386585301528383,
+        "center_of_mass": {
+            "type": "Point3D",
+            "x": -0.05399258695692583,
+            "y": 2.9791250512668395,
+            "z": -12.512922795133946
+        },
+        "principal_axes": {
+            "x_axis": {
+                "type": "Vector3D",
+                "x": 0.9997880395174613,
+                "y": -0.019718606008771847,
+                "z": 0.005920524883994551,
+                "length": 0.9999999999999999
+            },
+            "y_axis": {
+                "type": "Vector3D",
+                "x": 0.019625636954352408,
+                "y": 0.9996892432937954,
+                "z": 0.01537046573187875,
+                "length": 1.0
+            },
+            "z_axis": {
+                "type": "Vector3D",
+                "x": -0.006221769199120844,
+                "y": -0.015251013728592892,
+                "z": 0.9998643388821722,
+                "length": 1.0
+            }
+        },
+        "xyz_moments_of_inertia": {
+            "xx": 2749.545027414022,
+            "yy": 2654.6667563558804,
+            "zz": 148.05081721805806,
+            "xy": 1.1789427911566943,
+            "yz": 366.998644836644,
+            "xz": 0.6981852665561098
+        },
+        "surface_types": [
+            {
+                "surface_type": "PlaneSurfaceType",
+                "face_count": 24
+            },
+            {
+                "surface_type": "CylinderSurfaceType",
+                "face_count": 13
+            },
+            {
+                "surface_type": "NurbsSurfaceType",
+                "face_count": 8
+            },
+            {
+                "surface_type": "SphereSurfaceType",
+                "face_count": 8
+            }
+        ],
+        "vertex_valence": [
+            {
+                "valence": 3,
+                "count": 46
+            },
+            {
+                "valence": 2,
+                "count": 4
+            },
+            {
+                "valence": 4,
+                "count": 24
+            }
+        ],
+        "design_type": "ParametricDesignType",
+        "likes_count": 3,
+        "comments_count": 0,
+        "views_count": 465,
+        "products": [
+            "AutoCAD",
+            "Fusion 360",
+            "Inventor"
+        ],
+        "categories": [
+            "Mechanical Engineering"
+        ],
+        "industries": [
+            "Product Design & Manufacturing"
+        ]
+    }
+}

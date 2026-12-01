@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "case_id": "01_adjustabike",
+  "title": "Adjustabike \u6a21\u5757\u5316\u81ea\u884c\u8f66",
+  "scene_status": "partial",
+  "display_mode": "wireframe",
+  "scene_path": "/Users/bytedance/Desktop/anti-cad/CADLearn/reports/assembly-motion/scenes/01_adjustabike.json.gz",
+  "scene_sha256": "fd922d67aed34775552bbf44bcab715ac43b09771585976d31aa1a3cd8e80611",
+  "scene_file_sha256": "fd922d67aed34775552bbf44bcab715ac43b09771585976d31aa1a3cd8e80611",
+  "source_sha256": "62053670425eee0567f441cbcc92cf0b55a9d4956277e7a28e582d03518aa1f4",
+  "renderer": "numba-orthographic-zbuffer",
+  "renderer_code_sha256": "2647e0a9aa109421bba62a1755ca95109c49de1338d4e41230b487f06cdac597",
+  "projection": {
+    "azimuth_degrees": 45.0,
+    "elevation_degrees": 25.0,
+    "fit_bounds": {
+      "min": [
+        -597.1749683630383,
+        -1171.2321133072096,
+        -2095.6398849853613
+      ],
+      "max": [
+        804.9003928833617,
+        1548.419226078103,
+        2350.37065425778
+      ],
+      "projected_min": [
+        -1409.3447165015798,
+        -2091.738704315744
+      ],
+      "projected_max": [
+        1017.2269163146871,
+        2318.4004968767626
+      ]
+    }
+  },
+  "motion": {
+    "kind": "illustrative_explode_assemble",
+    "collision_checked": false,
+    "animated_instance_count": 163,
+    "step_count": 18,
+    "geometry_motion_observed": true
+  },
+  "source_geometry": {
+    "mesh_count": 118,
+    "instance_count": 164,
+    "unique_triangles": 0,
+    "rendered_triangles_per_frame": 0,
+    "unique_segments": 237680,
+    "rendered_segments_per_frame": 277126
+  },
+  "video": {
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "width": 768,
+    "height": 432,
+    "fps": 12.0,
+    "frame_count": 216,
+    "duration_seconds": 18.0,
+    "path": "/Users/bytedance/Desktop/anti-cad/CADLearn/reports/assembly-motion/media/01_adjustabike/animation.mp4",
+    "bytes": 87585,
+    "sha256": "2ea17977fff1de8eb96bc93c29618db307bac274c6d58e6093090a4105ec24b7"
+  },
+  "poster": {
+    "path": "/Users/bytedance/Desktop/anti-cad/CADLearn/reports/assembly-motion/media/01_adjustabike/poster.jpg",
+    "bytes": 35764,
+    "sha256": "9eaa1558ea33cb179c646d7f7d9943cbff72e0ba3cb9c06eb5cefdb420bb2a22"
+  },
+  "exploded": {
+    "path": "/Users/bytedance/Desktop/anti-cad/CADLearn/reports/assembly-motion/media/01_adjustabike/exploded.jpg",
+    "bytes": 41796,
+    "sha256": "24dd826f87eacd67516941108f7a55d4be5ffcdf5cfd905da4c0b62201cef1f3"
+  },
+  "sample_frame_sha256": {
+    "0": "f2284ea0848e5fcfc71f90e2acc158707b82a05a844c756993cc6404e78604ab",
+    "48": "e5391680be3bd788bd55b54a7bcb0c4f766b2a47d3b79d1562a94f51171bf7d8",
+    "108": "48153bd1731fb1ce05b465f94eee06cafee19217476025ee166ee5bee6ea9172",
+    "215": "dee6dde4bd7feb9c357bc0f4def5e11bb12c04ca8f1591b01b49df8df6388a9a"
+  },
+  "sample_offset_sha256": {
+    "0": "86ba91448ac836d8516844d5e031a8bf9edc9179f0c45259e6f098e0bfddf60d",
+    "48": "329fffa5e1264d2f27f901e3bce210334d1e59c7a7d179d5d85d8b5442d93b85",
+    "108": "39bb6c99bff3bc865ee79f18ee7c1d0124b4f27c7d2f3a184637012d8d459c86",
+    "215": "86ba91448ac836d8516844d5e031a8bf9edc9179f0c45259e6f098e0bfddf60d"
+  },
+  "changed_frames": 160,
+  "unique_frame_hashes": 207,
+  "unique_geometry_offset_states": 160,
+  "displayed_instance_count": 164,
+  "triangle_count": 0,
+  "segment_count": 277126,
+  "video_sha256": "2ea17977fff1de8eb96bc93c29618db307bac274c6d58e6093090a4105ec24b7",
+  "poster_sha256": "9eaa1558ea33cb179c646d7f7d9943cbff72e0ba3cb9c06eb5cefdb420bb2a22",
+  "codec": "h264",
+  "pixel_format": "yuv420p",
+  "width": 768,
+  "height": 432,
+  "fps": 12.0,
+  "frame_count": 216,
+  "duration_seconds": 18.0,
+  "elapsed_seconds": 2.398,
+  "warnings": [
+    "Display instances and final source positions only; assembly feasibility and publisher part matching are not evaluated",
+    "Source BRep is invalid; display extraction does not repair or certify it",
+    "Surface display coverage failed; the fallback shows all actual CAD edges, not a complete surface model",
+    "Flattened compound solids/surfaces are synthetic display groups, not publisher part identities or a verified BOM",
+    "Float64 CAD-edge data retains positive segments that Float32 would merge; GPU floating point and pixel resolution can still merge tiny visible features",
+    "Every non-degenerate source leaf CAD edge was discretized; wireframe is not complete surface or solid-volume evidence",
+    "Illustrative explode/assemble sequence; no collision or manufacturing validation",
+    "Partial source geometry; the final frame is not evidence of a complete assembly",
+    "All supplied source CAD edge segments are drawn; wireframe is not a complete surface preview"
+  ]
+}

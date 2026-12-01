@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "case_id": "02_scimitar",
+  "title": "Adapted Modular Scimitar \u65e0\u4eba\u673a",
+  "scene_status": "ok",
+  "display_mode": "surface",
+  "scene_path": "/Users/bytedance/Desktop/anti-cad/CADLearn/reports/assembly-motion/scenes/02_scimitar.json.gz",
+  "scene_sha256": "3e88ed350b7882210a7659616fa4db6f4e28775fcf73e86c054a667d3bfbc26e",
+  "scene_file_sha256": "3e88ed350b7882210a7659616fa4db6f4e28775fcf73e86c054a667d3bfbc26e",
+  "source_sha256": "be68d503a54ed039a0a62ccc7a45530687d51e244968f0da5d36b5ffc7e2b885",
+  "renderer": "numba-orthographic-zbuffer",
+  "renderer_code_sha256": "2647e0a9aa109421bba62a1755ca95109c49de1338d4e41230b487f06cdac597",
+  "projection": {
+    "azimuth_degrees": 45.0,
+    "elevation_degrees": 25.0,
+    "fit_bounds": {
+      "min": [
+        -958.2922688336957,
+        -327.45577468427183,
+        -943.619705483593
+      ],
+      "max": [
+        890.5501468432104,
+        256.7371181822832,
+        714.499944271339
+      ],
+      "projected_min": [
+        -717.278788531126,
+        -946.4078815631032
+      ],
+      "projected_max": [
+        606.7948884441003,
+        743.7784056416143
+      ]
+    }
+  },
+  "motion": {
+    "kind": "illustrative_explode_assemble",
+    "collision_checked": false,
+    "animated_instance_count": 24,
+    "step_count": 13,
+    "geometry_motion_observed": true
+  },
+  "source_geometry": {
+    "mesh_count": 20,
+    "instance_count": 25,
+    "unique_triangles": 68352,
+    "rendered_triangles_per_frame": 75932,
+    "unique_segments": 0,
+    "rendered_segments_per_frame": 0
+  },
+  "video": {
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "width": 768,
+    "height": 432,
+    "fps": 12.0,
+    "frame_count": 216,
+    "duration_seconds": 18.0,
+    "path": "/Users/bytedance/Desktop/anti-cad/CADLearn/reports/assembly-motion/media/02_scimitar/animation.mp4",
+    "bytes": 70139,
+    "sha256": "d9dea4ff0d869e9ad202cd24cd2858d05cc41124bb5738f262b14258f078bb87"
+  },
+  "poster": {
+    "path": "/Users/bytedance/Desktop/anti-cad/CADLearn/reports/assembly-motion/media/02_scimitar/poster.jpg",
+    "bytes": 34782,
+    "sha256": "63e20505bb7153d56b3b90e908069ad8ffb5c08be136d0c40c38935623dbec91"
+  },
+  "exploded": {
+    "path": "/Users/bytedance/Desktop/anti-cad/CADLearn/reports/assembly-motion/media/02_scimitar/exploded.jpg",
+    "bytes": 40887,
+    "sha256": "faa30b6145fe385ee04676814f5df8e4993f8aad54eba96bac2c8cff023d81c2"
+  },
+  "sample_frame_sha256": {
+    "0": "28a53baa6e40a8d36f08d05deaa5c7957942603b76fee40f9c0102a55c30e792",
+    "48": "12392c0d0fd656c999cf51be31952ce24855b818982711a8d95d825840a4745b",
+    "108": "33d8dac60027c9b866773872df4e370a42b3862e38fe90a3e934797089ffd0db",
+    "215": "98c91eadf0a1743d9c4e9fcc9b601c4ecb4d8baa999899fb825cc4143d8082ed"
+  },
+  "sample_offset_sha256": {
+    "0": "bd50e12c55dda3ee443c1cb6d71c7bcf6351c4ec96f7bc8d6adec015d1192eea",
+    "48": "59ff13797d9838ba4d66a0d5215cc2a05f8487849b1b86e425ba08431f364d8b",
+    "108": "6ad6aee585ec36bed12800332ad0ea9bd4cc999825adc404aa7d6996490cc8c7",
+    "215": "bd50e12c55dda3ee443c1cb6d71c7bcf6351c4ec96f7bc8d6adec015d1192eea"
+  },
+  "changed_frames": 157,
+  "unique_frame_hashes": 206,
+  "unique_geometry_offset_states": 157,
+  "displayed_instance_count": 25,
+  "triangle_count": 75932,
+  "segment_count": 0,
+  "video_sha256": "d9dea4ff0d869e9ad202cd24cd2858d05cc41124bb5738f262b14258f078bb87",
+  "poster_sha256": "63e20505bb7153d56b3b90e908069ad8ffb5c08be136d0c40c38935623dbec91",
+  "codec": "h264",
+  "pixel_format": "yuv420p",
+  "width": 768,
+  "height": 432,
+  "fps": 12.0,
+  "frame_count": 216,
+  "duration_seconds": 18.0,
+  "elapsed_seconds": 2.035,
+  "warnings": [
+    "Display instances and final source positions only; assembly feasibility and publisher part matching are not evaluated",
+    "Source BRep is invalid; display extraction does not repair or certify it",
+    "Flattened compound solids/surfaces are synthetic display groups, not publisher part identities or a verified BOM",
+    "Every positive-area source leaf face has usable display triangles; tessellation is not manufacturing-precision evidence",
+    "Illustrative explode/assemble sequence; no collision or manufacturing validation"
+  ]
+}

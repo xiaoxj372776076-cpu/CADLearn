@@ -1,0 +1,80 @@
+# Copyright (C) 2026 Mitsubishi Electric Research Laboratories (MERL)
+#
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+import json
+import os
+import pickle
+
+
+def load_mesh_paths(
+    mesh_folder: str,
+    project_id: str,
+) -> tuple[dict[int, str], list[int]]:
+    """
+    Return a list of object paths and object ids. always sorted.
+    """
+    result_project_folder = os.path.join(mesh_folder, project_id)
+    if not os.path.exists(result_project_folder):
+        result_project_folder = os.path.join(mesh_folder, f"{int(project_id):05d}")
+        if not os.path.exists(result_project_folder):
+            result_project_folder = os.path.join(mesh_folder, f"{int(project_id)}")
+            if not os.path.exists(result_project_folder):
+                raise FileNotFoundError(f"Mesh folder not found for project {project_id}")
+
+    # 1) gather mesh file paths, sorted by part index
+    mesh_folder = os.path.abspath(result_project_folder)
+    obj_files = [fn for fn in os.listdir(mesh_folder) if fn.endswith(".obj")]
+    obj_files.sort(key=lambda fn: int(fn[: -len(".obj")]))
+    part_indices = [int(fn[: -len(".obj")]) for fn in obj_files]
+
+    obj_dict = {p: os.path.abspath(os.path.join(mesh_folder, f"{p}.obj")) for p in part_indices}
+
+    # check if files exist, if not, pad with leading 3 zeros
+    for p, path in obj_dict.items():
+        if not os.path.isfile(path):
+            alt_path = os.path.abspath(os.path.join(mesh_folder, f"{p:03d}.obj"))
+            if os.path.isfile(alt_path):
+                obj_dict[p] = alt_path
+            else:
+                raise FileNotFoundError(f"Mesh file not found for part {p} in project {project_id}")
+
+    print(f"Loaded meshes for project {project_id}: {list(obj_dict.keys())}")
+    return obj_dict, part_indices
+
+
+def find_motion_pkl_path(
+    motion_dir: str,
+    project_id: str,
+) -> str:
+    pkl_path = os.path.join(motion_dir, f"{project_id}.pkl")
+    if not os.path.exists(pkl_path):
+        pkl_path = os.path.join(motion_dir, f"{int(project_id):05d}.pkl")
+        if not os.path.exists(pkl_path):
+            pkl_path = os.path.join(motion_dir, f"{int(project_id)}.pkl")
+            if not os.path.exists(pkl_path):
+                raise FileNotFoundError(f"Motion file not found for project {project_id}")
+    return os.path.abspath(pkl_path)
+
+
+def create_order(
+    mesh_dir,
+    motion_dir,
+    ManualPA_dataset_dir,
+    project_id,
+) -> tuple[list[int], dict[int, str]]:
+    mesh_dict, part_indices = load_mesh_paths(mesh_dir, project_id)
+
+    pkl_path = find_motion_pkl_path(motion_dir, project_id)
+    with open(pkl_path, "rb") as f:
+        data = pickle.load(f)
+
+    assemble_order = [int(i) for i in data["part_ids"]]
+    first_item = [item for item in part_indices if item not in assemble_order][-1]
+    assemble_order = [first_item] + assemble_order
+
+    order_json_path = os.path.join(ManualPA_dataset_dir, str(int(project_id)), "order.json")
+    with open(order_json_path, "w") as f:
+        f.write(json.dumps([f"{i:03d}" for i in assemble_order]))
+
+    return assemble_order, mesh_dict

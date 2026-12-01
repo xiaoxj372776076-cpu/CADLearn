@@ -1,0 +1,1105 @@
+{
+  "sha256": "c1072b4727f2ff7eaf274ad909c1d5a08ac177aa93948395df28641084544e7f",
+  "size_bytes": 59499,
+  "status": "ok",
+  "read_status": "IFSelect_RetDone",
+  "transfer_status": true,
+  "input_units": {
+    "length": [
+      "millimetre"
+    ],
+    "angle": [
+      "radian"
+    ],
+    "solid_angle": [
+      "steradian"
+    ]
+  },
+  "input_units_scope": "root_file",
+  "output_length_unit": "mm",
+  "step_root_count": 1,
+  "free_shape_count": 1,
+  "assembly_definition_count": 2,
+  "leaf_definition_count": 10,
+  "geometric_leaf_definition_count": 10,
+  "leaf_occurrence_count": 26,
+  "occurrence_count": 28,
+  "definitions": [
+    {
+      "definition_id": "0:1:1:12",
+      "name": "spool_subassembly",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 29,
+      "shells": 29,
+      "faces": 3502,
+      "edges": 9045,
+      "vertices": 5641,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:1",
+      "name": "6408K111_Flexible Shaft Coupling Iron Hub_6408K111",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 2,
+      "shells": 2,
+      "faces": 119,
+      "edges": 284,
+      "vertices": 165,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:4",
+      "name": "94180A331_Tapered Heat-Set Inserts for Plastic_94180A331",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 233,
+      "edges": 589,
+      "vertices": 360,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:10",
+      "name": "6408K84_18000 rpm Buna-N Rubber Spider for 1-5-64 OD Flexible Shaft Coupling Iron Hub_6408K84",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 131,
+      "edges": 303,
+      "vertices": 182,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:2",
+      "name": "SpoolGuideLarge",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 14,
+      "edges": 36,
+      "vertices": 24,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:9",
+      "name": "SpoolBig",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 59,
+      "edges": 129,
+      "vertices": 84,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:11",
+      "name": "6432K12_Set Screw Shaft Collar_6432K12",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 2,
+      "shells": 2,
+      "faces": 33,
+      "edges": 72,
+      "vertices": 43,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:5",
+      "name": "8632T139_D-Profile Rotary Shaft_8632T139",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 12,
+      "edges": 26,
+      "vertices": 16,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:3",
+      "name": "91290A121_Alloy Steel Socket Head Screw_91290A121",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 100,
+      "edges": 278,
+      "vertices": 182,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:8",
+      "name": "1314-0016-0250 assembly.STEP",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 2,
+      "shells": 2,
+      "faces": 337,
+      "edges": 939,
+      "vertices": 602,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:7",
+      "name": "1314-0016-0250.STEP",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 297,
+      "edges": 845,
+      "vertices": 549,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:6",
+      "name": "2806-0005-0004_91390A117.STEP",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 40,
+      "edges": 94,
+      "vertices": 53,
+      "valid": true
+    }
+  ],
+  "occurrences": [
+    {
+      "occurrence_id": "occ_1",
+      "parent_occurrence_id": null,
+      "label_id": "0:1:1:12",
+      "definition_id": "0:1:1:12",
+      "name": "spool_subassembly",
+      "is_reference": false,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_2",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:12:1",
+      "definition_id": "0:1:1:1",
+      "name": "NAUO12",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.6899809371997544,
+          0.7235348810529465,
+          -0.020581112716452733,
+          135.51034718132354
+        ],
+        [
+          0.7210133691589393,
+          -0.6845156089368102,
+          0.10760159206974258,
+          44.447257095747055
+        ],
+        [
+          0.06376541221558912,
+          -0.08908230476119611,
+          -0.993981043674078,
+          227.1751004054209
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_3",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:12:2",
+      "definition_id": "0:1:1:4",
+      "name": "NAUO13",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.9997875695950114,
+          0.0011106226420168632,
+          0.020581112716452743,
+          124.51721358498702
+        ],
+        [
+          0.0011106226420171672,
+          0.9941934740790667,
+          -0.10760159206974312,
+          60.92038645920159
+        ],
+        [
+          -0.020581112716452726,
+          0.10760159206974312,
+          0.993981043674078,
+          312.814848174538
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_4",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:12:3",
+      "definition_id": "0:1:1:10",
+      "name": "NAUO14",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.9997862820513415,
+          0.0019514152064976761,
+          0.02058111271645321,
+          135.2952484729275
+        ],
+        [
+          0.00027453376755243,
+          0.9941940565177743,
+          -0.10760159206974239,
+          45.40462847914207
+        ],
+        [
+          -0.02067159532222842,
+          0.10758424588862732,
+          0.993981043674078,
+          219.55316597075733
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_5",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:12:4",
+      "definition_id": "0:1:1:2",
+      "name": "NAUO15",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.4550057808947871,
+          0.8902506147999436,
+          0.020581112716453766,
+          135.65802695562112
+        ],
+        [
+          -0.8842591538413631,
+          0.4544311237490381,
+          -0.10760159206974027,
+          43.67516187185194
+        ],
+        [
+          -0.1051450816732827,
+          0.03076030910944938,
+          0.9939810436740782,
+          234.30741138430398
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_6",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:12:5",
+      "definition_id": "0:1:1:9",
+      "name": "NAUO16",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.4445826380209304,
+          0.8955013655878494,
+          0.02058111271645349,
+          135.78871702137062
+        ],
+        [
+          -0.8895036047260859,
+          0.4440779600062993,
+          -0.1076015920697407,
+          42.991891762209065
+        ],
+        [
+          -0.10549699118766187,
+          0.02953082570705808,
+          0.9939810436740782,
+          240.61919101163443
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_7",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:12:6",
+      "definition_id": "0:1:1:2",
+      "name": "NAUO17",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.8955013655878465,
+          0.4445826380209363,
+          0.020581112716454533,
+          137.25244575776438
+        ],
+        [
+          -0.44407796000630523,
+          -0.8895036047260831,
+          -0.10760159206973968,
+          35.33926653420994
+        ],
+        [
+          -0.02953082570705738,
+          -0.10549699118766125,
+          0.9939810436740784,
+          311.3111228377349
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_8",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:12:7",
+      "definition_id": "0:1:1:11",
+      "name": "NAUO18",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.9641023454400641,
+          -0.26473210103106143,
+          0.020581112716452903,
+          138.2849575302509
+        ],
+        [
+          0.26538616590027,
+          0.9581190324447226,
+          -0.10760159206974203,
+          29.941117654652032
+        ],
+        [
+          0.008766439740386368,
+          0.10920088988130403,
+          0.9939810436740781,
+          361.17709186290506
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_9",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:12:8",
+      "definition_id": "0:1:1:5",
+      "name": "NAUO19",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.371375087215944,
+          0.9282547938980453,
+          0.020581112716452656,
+          137.03027264599
+        ],
+        [
+          -0.9222358789404402,
+          0.3713527716053972,
+          -0.10760159206974262,
+          36.50082572060048
+        ],
+        [
+          -0.10752454691977827,
+          0.020979910063845107,
+          0.993981043674078,
+          300.5810974712733
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_10",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:12:9",
+      "definition_id": "0:1:1:1",
+      "name": "NAUO20",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.6899809371997521,
+          0.7235348810529487,
+          0.020581112716452705,
+          134.78510424919165
+        ],
+        [
+          -0.7179560650879009,
+          0.6877215904619796,
+          -0.1076015920697426,
+          46.10942869336022
+        ],
+        [
+          -0.09200758069012527,
+          0.05946671263943146,
+          0.993981043674078,
+          211.39892289874751
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_11",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:12:10",
+      "definition_id": "0:1:1:4",
+      "name": "NAUO21",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.500429098275421,
+          -0.865532862113624,
+          0.020581112716452733,
+          149.9251113478832
+        ],
+        [
+          0.8617965298000326,
+          0.4957102365381194,
+          -0.10760159206974305,
+          10.085255449105851
+        ],
+        [
+          0.08293044569921686,
+          0.07158369921092349,
+          0.993981043674078,
+          306.78569512816296
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_12",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:12:11",
+      "definition_id": "0:1:1:4",
+      "name": "NAUO22",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.9997875695950114,
+          0.0011106226420168632,
+          0.020581112716452743,
+          111.63221094476232
+        ],
+        [
+          0.0011106226420171672,
+          0.9941934740790667,
+          -0.10760159206974312,
+          22.813293246973622
+        ],
+        [
+          -0.020581112716452726,
+          0.10760159206974312,
+          0.993981043674078,
+          308.9564283067712
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_13",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:12:12",
+      "definition_id": "0:1:1:3",
+      "name": "NAUO23",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.897706759665002,
+          -0.44011247590941466,
+          -0.020581112716452767,
+          110.37347398308562
+        ],
+        [
+          -0.4396377067716648,
+          0.8917065572084845,
+          0.1076015920697432,
+          29.88278057019884
+        ],
+        [
+          -0.029004489933701662,
+          0.10564290974919496,
+          -0.993981043674078,
+          240.88329337905722
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_14",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:12:13",
+      "definition_id": "0:1:1:3",
+      "name": "NAUO24",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.897706759665002,
+          -0.44011247590941466,
+          -0.020581112716452767,
+          122.81059511192538
+        ],
+        [
+          -0.4396377067716648,
+          0.8917065572084845,
+          0.1076015920697432,
+          68.1358552523446
+        ],
+        [
+          -0.029004489933701662,
+          0.10564290974919496,
+          -0.993981043674078,
+          244.76678992067392
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_15",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:12:14",
+      "definition_id": "0:1:1:4",
+      "name": "NAUO25",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.897706759665002,
+          -0.4401124759094147,
+          -0.020581112716452753,
+          123.11605143125095
+        ],
+        [
+          -0.43963770677166475,
+          0.8917065572084847,
+          0.10760159206974314,
+          68.2459028473098
+        ],
+        [
+          -0.029004489933701645,
+          0.10564290974919492,
+          -0.993981043674078,
+          245.14461872120677
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_16",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:12:15",
+      "definition_id": "0:1:1:4",
+      "name": "NAUO26",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.897706759665002,
+          -0.4401124759094147,
+          -0.020581112716452753,
+          161.4089518343718
+        ],
+        [
+          -0.43963770677166475,
+          0.8917065572084847,
+          0.10760159206974314,
+          55.51786504944189
+        ],
+        [
+          -0.029004489933701645,
+          0.10564290974919492,
+          -0.993981043674078,
+          242.9738855425985
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_17",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:12:16",
+      "definition_id": "0:1:1:4",
+      "name": "NAUO27",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.9997875695950114,
+          0.0011106226420168632,
+          0.020581112716452743,
+          162.81011398810793
+        ],
+        [
+          0.0011106226420171672,
+          0.9941934740790667,
+          -0.10760159206974312,
+          48.19234866133372
+        ],
+        [
+          -0.020581112716452726,
+          0.10760159206974312,
+          0.993981043674078,
+          310.6441149959297
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_18",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:12:17",
+      "definition_id": "0:1:1:4",
+      "name": "NAUO28",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.897706759665002,
+          -0.4401124759094147,
+          -0.020581112716452753,
+          110.23104879102624
+        ],
+        [
+          -0.43963770677166475,
+          0.8917065572084847,
+          0.10760159206974314,
+          30.138809635081817
+        ],
+        [
+          -0.029004489933701645,
+          0.10564290974919492,
+          -0.993981043674078,
+          241.28619885343997
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_19",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:12:18",
+      "definition_id": "0:1:1:3",
+      "name": "NAUO29",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.9997875695950114,
+          0.0011106226420168732,
+          0.020581112716453007,
+          124.52482859669209
+        ],
+        [
+          0.0011106226420171676,
+          0.9941934740790668,
+          -0.10760159206974222,
+          60.88057387013581
+        ],
+        [
+          -0.020581112716452993,
+          0.10760159206974224,
+          0.993981043674078,
+          313.1826211606972
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_20",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:12:19",
+      "definition_id": "0:1:1:4",
+      "name": "NAUO30",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.897706759665002,
+          -0.4401124759094147,
+          -0.020581112716452753,
+          148.52394919414704
+        ],
+        [
+          -0.43963770677166475,
+          0.8917065572084847,
+          0.10760159206974314,
+          17.410771837214007
+        ],
+        [
+          -0.029004489933701645,
+          0.10564290974919492,
+          -0.993981043674078,
+          239.11546567483168
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_21",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:12:20",
+      "definition_id": "0:1:1:3",
+      "name": "NAUO31",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.9997875695950114,
+          0.001110622642016942,
+          0.020581112716453142,
+          149.93272635958826
+        ],
+        [
+          0.0011106226420171123,
+          0.9941934740790668,
+          -0.10760159206974215,
+          10.045442860040017
+        ],
+        [
+          -0.020581112716453135,
+          0.10760159206974217,
+          0.993981043674078,
+          307.1534681143222
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_22",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:12:21",
+      "definition_id": "0:1:1:3",
+      "name": "NAUO32",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.9997875695950114,
+          0.0011106226420169734,
+          0.020581112716452927,
+          162.81772899981297
+        ],
+        [
+          0.0011106226420170568,
+          0.9941934740790668,
+          -0.10760159206974212,
+          48.15253607226794
+        ],
+        [
+          -0.020581112716452923,
+          0.10760159206974212,
+          0.9939810436740781,
+          311.011887982089
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_23",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:12:22",
+      "definition_id": "0:1:1:3",
+      "name": "NAUO33",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.9997875695950114,
+          0.0011106226420169308,
+          0.020581112716453062,
+          111.63982595646745
+        ],
+        [
+          0.0011106226420171117,
+          0.9941934740790668,
+          -0.10760159206974203,
+          22.773480657907854
+        ],
+        [
+          -0.020581112716453052,
+          0.10760159206974203,
+          0.9939810436740781,
+          309.3242012929305
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_24",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:12:23",
+      "definition_id": "0:1:1:3",
+      "name": "NAUO34",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.9296253074934142,
+          0.3679309792163849,
+          -0.02058111271645279,
+          148.516334182442
+        ],
+        [
+          0.3679309792163849,
+          -0.9236063511674921,
+          0.1076015920697433,
+          17.450584426279786
+        ],
+        [
+          0.020581112716452816,
+          -0.1076015920697433,
+          -0.9939810436740779,
+          238.7476926886723
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_25",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:12:24",
+      "definition_id": "0:1:1:8",
+      "name": "NAUO35",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          -0.8955013655877392,
+          -0.02058111271645152,
+          0.4445826380211524,
+          96.04218731184689
+        ],
+        [
+          -0.4440779600065195,
+          0.10760159206974337,
+          -0.8895036047259756,
+          29.504610945727535
+        ],
+        [
+          -0.029530825707087177,
+          -0.993981043674078,
+          -0.10549699118765607,
+          326.6936730814316
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_26",
+      "parent_occurrence_id": "occ_25",
+      "label_id": "0:1:1:8:1",
+      "definition_id": "0:1:1:7",
+      "name": "NAUO10",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.8955013655877393,
+          -0.020581112716451522,
+          0.44458263802115217,
+          137.46546027436278
+        ],
+        [
+          -0.4440779600065193,
+          0.10760159206974339,
+          -0.8895036047259757,
+          34.22559005631834
+        ],
+        [
+          -0.02953082570708716,
+          -0.993981043674078,
+          -0.1054969911876561,
+          321.5988266397656
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_27",
+      "parent_occurrence_id": "occ_25",
+      "label_id": "0:1:1:8:2",
+      "definition_id": "0:1:1:6",
+      "name": "NAUO11",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.8350832793588343,
+          0.3240095592809699,
+          -0.44458263802115217,
+          134.86833322178052
+        ],
+        [
+          0.3689905722123242,
+          0.26949822781962196,
+          0.8895036047259757,
+          39.68751540014175
+        ],
+        [
+          0.4080219040121705,
+          -0.9068563892351618,
+          0.1054969911876561,
+          318.2196511574898
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_28",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:12:25",
+      "definition_id": "0:1:1:3",
+      "name": "NAUO36",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.897706759665002,
+          -0.44011247590941466,
+          -0.020581112716452767,
+          161.2512966189024
+        ],
+        [
+          -0.4396377067716648,
+          0.8917065572084845,
+          0.1076015920697432,
+          55.853519292456454
+        ],
+        [
+          -0.029004489933701662,
+          0.10564290974919496,
+          -0.993981043674078,
+          242.6412450446624
+        ]
+      ]
+    }
+  ],
+  "external_references": [
+    {
+      "source_file": "spool_subassembly.STEP",
+      "name": "94180A331_Tapered Heat-Set Inserts for Plastic_94180A331.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "spool_subassembly.STEP",
+      "name": "91290A121_Alloy Steel Socket Head Screw_91290A121.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "spool_subassembly.STEP",
+      "name": "SpoolBig.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "spool_subassembly.STEP",
+      "name": "8632T139_D-Profile Rotary Shaft_8632T139.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "spool_subassembly.STEP",
+      "name": "6408K111_Flexible Shaft Coupling Iron Hub_6408K111.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "spool_subassembly.STEP",
+      "name": "1314-0016-0250 assembly.STEP.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "1314-0016-0250 assembly.STEP.STEP",
+      "name": "1314-0016-0250.STEP.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "1314-0016-0250 assembly.STEP.STEP",
+      "name": "2806-0005-0004_91390A117.STEP.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "spool_subassembly.STEP",
+      "name": "SpoolGuideLarge.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "spool_subassembly.STEP",
+      "name": "6408K84_18000 rpm Buna-N Rubber Spider for 1-5-64 OD Flexible Shaft Coupling Iron Hub_6408K84.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "spool_subassembly.STEP",
+      "name": "6432K12_Set Screw Shaft Collar_6432K12.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    }
+  ],
+  "external_resolution_status": "load_status_unavailable",
+  "hierarchy_truncated": false,
+  "validity_checked": true,
+  "errors": [],
+  "assembly_sequence_available": false,
+  "assembly_feasibility": "not_evaluated"
+}

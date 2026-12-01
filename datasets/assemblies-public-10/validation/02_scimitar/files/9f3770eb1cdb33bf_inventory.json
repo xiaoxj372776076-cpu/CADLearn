@@ -1,0 +1,962 @@
+{
+  "sha256": "be68d503a54ed039a0a62ccc7a45530687d51e244968f0da5d36b5ffc7e2b885",
+  "size_bytes": 11829547,
+  "status": "ok",
+  "read_status": "IFSelect_RetDone",
+  "transfer_status": true,
+  "input_units": {
+    "length": [
+      "millimetre"
+    ],
+    "angle": [
+      "radian"
+    ],
+    "solid_angle": [
+      "steradian"
+    ]
+  },
+  "input_units_scope": "root_file",
+  "output_length_unit": "mm",
+  "step_root_count": 1,
+  "free_shape_count": 1,
+  "assembly_definition_count": 1,
+  "leaf_definition_count": 18,
+  "geometric_leaf_definition_count": 18,
+  "leaf_occurrence_count": 23,
+  "occurrence_count": 24,
+  "definitions": [
+    {
+      "definition_id": "0:1:1:1",
+      "name": "001_Scimitar_V2",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 25,
+      "shells": 29,
+      "faces": 2624,
+      "edges": 6790,
+      "vertices": 4286,
+      "valid": false
+    },
+    {
+      "definition_id": "0:1:1:2",
+      "name": "001_Fuselage_1",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 188,
+      "edges": 566,
+      "vertices": 376,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:3",
+      "name": "002_Fuselage_2",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 3,
+      "faces": 119,
+      "edges": 318,
+      "vertices": 204,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:4",
+      "name": "003_Fuselage_3",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 3,
+      "faces": 303,
+      "edges": 854,
+      "vertices": 560,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:5",
+      "name": "004_Fuselage_4",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 2,
+      "shells": 2,
+      "faces": 205,
+      "edges": 598,
+      "vertices": 386,
+      "valid": false
+    },
+    {
+      "definition_id": "0:1:1:6",
+      "name": "005_Fuselage_5",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 56,
+      "edges": 158,
+      "vertices": 104,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:7",
+      "name": "006_Fuselage_6",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 106,
+      "edges": 304,
+      "vertices": 192,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:8",
+      "name": "007_Fuselage_4_lid",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 82,
+      "edges": 231,
+      "vertices": 147,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:9",
+      "name": "008_Wing_1_Left",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 100,
+      "edges": 266,
+      "vertices": 176,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:10",
+      "name": "009_Wing_1_Right",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 100,
+      "edges": 266,
+      "vertices": 176,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:11",
+      "name": "010_Wing_2_Left",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 143,
+      "edges": 379,
+      "vertices": 251,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:12",
+      "name": "011_Wing_2_Right",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 144,
+      "edges": 382,
+      "vertices": 253,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:13",
+      "name": "012_Wing_3_Left",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 73,
+      "edges": 171,
+      "vertices": 103,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:14",
+      "name": "013_Wing_3_Right",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 73,
+      "edges": 171,
+      "vertices": 103,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:15",
+      "name": "015_Hinges",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 50,
+      "edges": 111,
+      "vertices": 48,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:16",
+      "name": "014_Aileron_Left",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 37,
+      "edges": 96,
+      "vertices": 64,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:17",
+      "name": "016_Aileron_Right",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 37,
+      "edges": 96,
+      "vertices": 64,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:18",
+      "name": "Canopy_surf",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 20,
+      "edges": 54,
+      "vertices": 36,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:19",
+      "name": "023_Sensor_Grid_",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 2,
+      "shells": 2,
+      "faces": 538,
+      "edges": 1214,
+      "vertices": 803,
+      "valid": true
+    }
+  ],
+  "occurrences": [
+    {
+      "occurrence_id": "occ_1",
+      "parent_occurrence_id": null,
+      "label_id": "0:1:1:1",
+      "definition_id": "0:1:1:1",
+      "name": "001_Scimitar_V2",
+      "is_reference": false,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_2",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:1",
+      "definition_id": "0:1:1:2",
+      "name": "NAUO1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          -2.438088387897968e-29,
+          -6.982962677686267e-15,
+          -2.6755905426441773
+        ],
+        [
+          -6.982962677686267e-15,
+          3.4914813388431334e-15,
+          1.0,
+          1.4016896088752513
+        ],
+        [
+          -9.732771543002007e-46,
+          1.0,
+          -3.4914813388431334e-15,
+          -252.99889992986996
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_3",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:2",
+      "definition_id": "0:1:1:3",
+      "name": "NAUO2",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          -5.005941425685819e-16,
+          -6.982962677744266e-15,
+          -2.6755905426439934
+        ],
+        [
+          -6.982962677744268e-15,
+          3.522703636384028e-15,
+          1.0,
+          1.401689608875243
+        ],
+        [
+          -5.005941425685574e-16,
+          1.0,
+          -3.5227036363840316e-15,
+          -252.99889992986996
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_4",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:3",
+      "definition_id": "0:1:1:4",
+      "name": "NAUO3",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          -5.05214557798161e-16,
+          -6.982962677658195e-15,
+          -2.675590542643987
+        ],
+        [
+          -6.982962677658197e-15,
+          3.3723338695418014e-15,
+          1.0,
+          1.4016896088752844
+        ],
+        [
+          -5.052145577981374e-16,
+          1.0,
+          -3.372333869541805e-15,
+          -252.99889992986996
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_5",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:4",
+      "definition_id": "0:1:1:5",
+      "name": "NAUO4",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          1.742175991147976e-11,
+          3.698408112915584e-11,
+          -2.6755905437086427
+        ],
+        [
+          3.69840811287493e-11,
+          -2.333522971523503e-11,
+          1.0,
+          1.4016896084792438
+        ],
+        [
+          1.742175991234279e-11,
+          1.0,
+          2.3335229714590703e-11,
+          -252.99889993087453
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_6",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:5",
+      "definition_id": "0:1:1:6",
+      "name": "NAUO5",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          1.742175991147976e-11,
+          3.698408112915584e-11,
+          -2.6755905437086422
+        ],
+        [
+          3.69840811287493e-11,
+          -2.3335229714590567e-11,
+          1.0,
+          1.401689608479242
+        ],
+        [
+          1.742175991234279e-11,
+          1.0,
+          2.333522971394624e-11,
+          -252.9988999308745
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_7",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:6",
+      "definition_id": "0:1:1:7",
+      "name": "NAUO6",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          1.742175991147976e-11,
+          -3.6984081129155847e-11,
+          -2.6755905437086516
+        ],
+        [
+          -3.6984081128749307e-11,
+          -2.3335229715235025e-11,
+          -1.0,
+          1.4016411752694418
+        ],
+        [
+          -1.742175991234279e-11,
+          1.0,
+          -2.3335229714590697e-11,
+          -252.9988999308745
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_8",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:7",
+      "definition_id": "0:1:1:8",
+      "name": "NAUO7",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          1.7420244270285228e-11,
+          3.698408112915584e-11,
+          -2.6755905436871354
+        ],
+        [
+          3.698408112874933e-11,
+          -2.3335229715234973e-11,
+          1.0,
+          1.9016896084751738
+        ],
+        [
+          1.742024427114826e-11,
+          1.0,
+          2.3335229714590703e-11,
+          -252.82447996819963
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_9",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:8",
+      "definition_id": "0:1:1:9",
+      "name": "NAUO8",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          -5.052145577981729e-16,
+          -6.8585458578442665e-15,
+          -2.675430657120351
+        ],
+        [
+          -6.858545857844268e-15,
+          3.372333871377108e-15,
+          1.0,
+          1.401689608875266
+        ],
+        [
+          -5.052145577981497e-16,
+          1.0,
+          -3.3723338713771115e-15,
+          -252.99889992986996
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_10",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:9",
+      "definition_id": "0:1:1:10",
+      "name": "NAUO9",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          -5.052145581508719e-16,
+          6.982962677631397e-15,
+          -2.675729661023667
+        ],
+        [
+          6.982962677658198e-15,
+          5.304968620313448e-11,
+          -1.0,
+          1.4016896053731867
+        ],
+        [
+          5.05214557780428e-16,
+          1.0,
+          5.304968620313448e-11,
+          -252.99889992970813
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_11",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:10",
+      "definition_id": "0:1:1:11",
+      "name": "NAUO10",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          -1.9564335914970477e-16,
+          -6.8585458578441435e-15,
+          -2.6754276607993766
+        ],
+        [
+          -6.858545857844136e-15,
+          -3.4941245017645364e-14,
+          1.0,
+          1.4016896088736253
+        ],
+        [
+          -1.9564335914994441e-16,
+          1.0,
+          3.4941245017645364e-14,
+          -252.99928211727152
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_12",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:11",
+      "definition_id": "0:1:1:12",
+      "name": "NAUO11",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          1.1041726452872413e-16,
+          6.982962677631393e-15,
+          -2.6757326573446827
+        ],
+        [
+          6.9829626776255394e-15,
+          5.301149453108737e-11,
+          -1.0,
+          1.4016896053715036
+        ],
+        [
+          -1.1041726489890142e-16,
+          1.0,
+          5.301149453108737e-11,
+          -252.9992821171099
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_13",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:12",
+      "definition_id": "0:1:1:13",
+      "name": "NAUO12",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          -1.2755967786522197e-16,
+          -6.858545857844137e-15,
+          -2.6754276607993224
+        ],
+        [
+          -6.8585458578441324e-15,
+          -3.4941245017645364e-14,
+          1.0,
+          1.4016896088735726
+        ],
+        [
+          -1.275596778654616e-16,
+          1.0,
+          3.4941245017645364e-14,
+          -252.99928211727146
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_14",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:13",
+      "definition_id": "0:1:1:14",
+      "name": "NAUO13",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          1.784968326281495e-16,
+          6.982962677631393e-15,
+          -2.6757326573447253
+        ],
+        [
+          6.98296267762193e-15,
+          5.301149453108737e-11,
+          -1.0,
+          1.4016896053715038
+        ],
+        [
+          -1.784968329983268e-16,
+          1.0,
+          5.301149453108737e-11,
+          -252.9992821171099
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_15",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:14",
+      "definition_id": "0:1:1:15",
+      "name": "NAUO14",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.320612990585687,
+          -0.9472102777460253,
+          -6.69487215768965e-15,
+          243.15667572778466
+        ],
+        [
+          3.131365964457737e-14,
+          -1.7667078383419877e-14,
+          1.0,
+          0.7893216474995977
+        ],
+        [
+          -0.9472102777460253,
+          0.320612990585687,
+          3.532491508460462e-14,
+          -345.55940645106836
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_16",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:15",
+      "definition_id": "0:1:1:15",
+      "name": "NAUO15",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.320612990585687,
+          -0.9472102777460253,
+          -6.694872157374733e-15,
+          334.7224101305625
+        ],
+        [
+          3.1313659645661653e-14,
+          -1.766707838345442e-14,
+          1.0,
+          0.789321647501297
+        ],
+        [
+          -0.9472102777460253,
+          0.320612990585687,
+          3.532491508564274e-14,
+          -376.622801199645
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_17",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:16",
+      "definition_id": "0:1:1:15",
+      "name": "NAUO16",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.32061299058568093,
+          -0.9472102777460273,
+          -6.6948721573446195e-15,
+          161.05394420023754
+        ],
+        [
+          3.1313659645664285e-14,
+          -1.7667078383423282e-14,
+          1.0,
+          0.7893216474980731
+        ],
+        [
+          -0.9472102777460273,
+          0.32061299058568093,
+          3.5324915085635206e-14,
+          -317.6659678850049
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_18",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:17",
+      "definition_id": "0:1:1:15",
+      "name": "NAUO17",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.3206129905856871,
+          -0.9472102777460252,
+          -7.097602815179457e-15,
+          -151.2497400744452
+        ],
+        [
+          -5.021036717683592e-11,
+          -1.7002764813859252e-11,
+          1.0,
+          0.7893216408354191
+        ],
+        [
+          -0.9472102777460252,
+          -0.3206129905856871,
+          -5.301108311449716e-11,
+          -312.5361600354398
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_19",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:18",
+      "definition_id": "0:1:1:15",
+      "name": "NAUO18",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.32061299058568676,
+          -0.9472102777460253,
+          -7.0976028151551684e-15,
+          -233.35247160199233
+        ],
+        [
+          -5.021036717683593e-11,
+          -1.700276481385921e-11,
+          1.0,
+          0.7893216393561733
+        ],
+        [
+          -0.9472102777460253,
+          -0.32061299058568676,
+          -5.301108311449716e-11,
+          -340.42959860150313
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_20",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:19",
+      "definition_id": "0:1:1:15",
+      "name": "NAUO19",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.32061299058567566,
+          -0.9472102777460291,
+          -7.095378115647041e-15,
+          -324.91820600476996
+        ],
+        [
+          -5.021034777127368e-11,
+          -1.7002755896752128e-11,
+          1.0,
+          0.7893216377088176
+        ],
+        [
+          -0.9472102777460291,
+          -0.32061299058567566,
+          -5.301106187440878e-11,
+          -371.4929933500801
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_21",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:20",
+      "definition_id": "0:1:1:16",
+      "name": "NAUO20",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          1.1528388547134082e-14,
+          -6.552529684686374e-15,
+          -2.803672857032694
+        ],
+        [
+          -6.552529684686784e-15,
+          -3.5482523651441434e-14,
+          1.0,
+          1.4016896088735966
+        ],
+        [
+          1.152838854713385e-14,
+          1.0,
+          3.548252365144151e-14,
+          -253.37816622836772
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_22",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:21",
+      "definition_id": "0:1:1:17",
+      "name": "NAUO21",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          2.0076130533030128e-16,
+          7.135604526384404e-15,
+          -2.547487461110183
+        ],
+        [
+          7.13560452637376e-15,
+          5.301096917315274e-11,
+          -1.0,
+          1.4016896053513996
+        ],
+        [
+          -2.007613057085666e-16,
+          1.0,
+          5.301096917315274e-11,
+          -253.37816622820876
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_23",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:22",
+      "definition_id": "0:1:1:18",
+      "name": "NAUO22",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.24879099260147242
+        ],
+        [
+          0.0,
+          0.9999619230641713,
+          -0.008726535498374285,
+          -0.7056919790618206
+        ],
+        [
+          0.0,
+          0.008726535498374285,
+          0.9999619230641713,
+          -1.0848519507431469
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_24",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:23",
+      "definition_id": "0:1:1:19",
+      "name": "NAUO23",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          3.3306690738754696e-16,
+          -1.0,
+          -6.983441727753331e-15,
+          -13.05360833622813
+        ],
+        [
+          -3.36927494498384e-15,
+          -6.9834417277533315e-15,
+          1.0,
+          -62.17282447135331
+        ],
+        [
+          -1.0,
+          -3.3306690738752344e-16,
+          -3.3692749449838425e-15,
+          -251.18009665096807
+        ]
+      ]
+    }
+  ],
+  "external_references": [],
+  "external_resolution_status": "no_external_references",
+  "hierarchy_truncated": false,
+  "validity_checked": true,
+  "errors": [],
+  "assembly_sequence_available": false,
+  "assembly_feasibility": "not_evaluated"
+}

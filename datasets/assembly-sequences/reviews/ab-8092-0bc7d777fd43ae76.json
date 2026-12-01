@@ -1,0 +1,110 @@
+{
+  "assembled_object_kind": "released_part_meshes_at_released_terminal_poses",
+  "count_method": "Released order.json part IDs matched one-to-one to released OBJ files; not BRep bodies or inferred BOM definitions.",
+  "display_removed_degenerate_triangles": 4,
+  "display_triangle_count": 5206,
+  "distinct_mesh_sha256_count": 8,
+  "distinct_part_definition_count": null,
+  "files": [
+    {
+      "bytes": 6925,
+      "path": "originals/ab-8092/manual.json",
+      "sha256": "bd9d71976795334d6330222fe374ad074a742e157f0a1d2f32df8259f241ad28"
+    },
+    {
+      "bytes": 294,
+      "path": "originals/ab-8092/meta.json",
+      "sha256": "c311e735c66773193b09ce91ab8b839f1fb81f056b7066934d46d57e50c2605d"
+    },
+    {
+      "bytes": 14830,
+      "path": "originals/ab-8092/motions.json",
+      "sha256": "9fab59c75616d998608f9fa1dfb91fa8540a4fafb988a449d8f1d94c29b6e3fa"
+    },
+    {
+      "bytes": 24614,
+      "path": "originals/ab-8092/objs_normalized/000.obj",
+      "sha256": "3d57e76bf84eaf717c99f9c60ec9fbb65e61d692e7f03a205efad2fba1a64db9"
+    },
+    {
+      "bytes": 12158,
+      "path": "originals/ab-8092/objs_normalized/001.obj",
+      "sha256": "d18af315e0edc0efa688910f94363ebc83fb5381c30bd95d533a4c980dc8c93d"
+    },
+    {
+      "bytes": 10845,
+      "path": "originals/ab-8092/objs_normalized/002.obj",
+      "sha256": "04b98fdf25ca752337f61015bed62c32beb245d1e4b5d1fcda9de03cf17e3ecc"
+    },
+    {
+      "bytes": 13300,
+      "path": "originals/ab-8092/objs_normalized/003.obj",
+      "sha256": "148e01aa6c4834874761e06cf08cccbfad0e64d1664b7dc75c4014807d5be8c5"
+    },
+    {
+      "bytes": 19462,
+      "path": "originals/ab-8092/objs_normalized/004.obj",
+      "sha256": "c002bf6f97de56d9f2e799861b265e55e7e7b0fc8b80168b5982f10288800445"
+    },
+    {
+      "bytes": 25643,
+      "path": "originals/ab-8092/objs_normalized/005.obj",
+      "sha256": "1648047a30f1244a5e3d5e1b41debbae0e07516c428afd2b95abb134e7da874e"
+    },
+    {
+      "bytes": 25783,
+      "path": "originals/ab-8092/objs_normalized/006.obj",
+      "sha256": "381324830a38d811d6930da5e493d5c0bded0ac799c84f8476f8c0ff04daf003"
+    },
+    {
+      "bytes": 23354,
+      "path": "originals/ab-8092/objs_normalized/007.obj",
+      "sha256": "353bf2da9739e802038833bffacceeb9fdd2fec92dbacf88cb282a5666c9969c"
+    },
+    {
+      "bytes": 56,
+      "path": "originals/ab-8092/order.json",
+      "sha256": "70169d317827f1db5211e9ed8e00bdfa591d7de9cfb941d2b65f19d0babad4e9"
+    },
+    {
+      "bytes": 170,
+      "path": "originals/ab-8092/part_names.json",
+      "sha256": "a8e6c5f5ad1fd808a8cef3c5b70a237f53c8f41f452a06d6177aa9a9c2c925c7"
+    },
+    {
+      "bytes": 5831,
+      "path": "originals/ab-8092/poses.json",
+      "sha256": "df645766c1252a9a023533eed1cc57e80e6ff96e7c103c97009ddeec7556b795"
+    }
+  ],
+  "format": "OBJ",
+  "geometry_fingerprint": "076c92e2064295ecc951776b7273eb7a1bb082456bb41b0b3d338410c79c22f8",
+  "id": "ab-8092",
+  "independent_part_file_count": 8,
+  "license_summary": "New annotations: CC-BY-SA-4.0; source geometry: upstream MIT notices and Fusion 360 Gallery non-commercial research terms. Local research subset; not the complete upstream dataset and not cleared for commercial use.",
+  "local_physics_verified": false,
+  "local_validation": "Part IDs, file hashes, finite unit quaternions, source order coverage, cumulative poses and terminal trajectory poses checked locally. No local collision, stability, tool reachability, tolerance or fabrication check.",
+  "native_assembly_step_available": false,
+  "part_instance_count": 8,
+  "real_world_units_known": false,
+  "schema_version": 1,
+  "sequence_direction": "assembly",
+  "sequence_kind": "research_generated_trajectory",
+  "source_bundle_sha256": "7dee05a24632f90f2d02afa2c1f03c67da55cc56282cbfeadd9832ae6b532fe5",
+  "source_claim": "Publisher describes synthetic physically plausible 6-DoF assembly trajectories from the planning pipeline.",
+  "source_dataset": "AssemblyBench v1",
+  "source_id": "8092",
+  "source_order": [
+    "002",
+    "001",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "000"
+  ],
+  "source_url": "https://zenodo.org/records/19742725",
+  "thumbnail_sampling": "At most 2400 original terminal-pose triangles sampled across all part IDs; interactive view retains all nondegenerate source triangles.",
+  "trajectory_frame_count": 96
+}

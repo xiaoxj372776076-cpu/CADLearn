@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "case_id": "09_hemy",
+  "title": "HEMY v1.0 \u8d64\u9053\u4eea\u4e0e\u5e95\u5ea7",
+  "scene_status": "ok",
+  "display_mode": "surface",
+  "scene_path": "/Users/bytedance/Desktop/anti-cad/CADLearn/reports/assembly-motion/scenes/09_hemy.json.gz",
+  "scene_sha256": "8c06788ba0e4fa30cefeac1b8995beca523f0b39251d986822ed6ca1c4587fe8",
+  "scene_file_sha256": "8c06788ba0e4fa30cefeac1b8995beca523f0b39251d986822ed6ca1c4587fe8",
+  "source_sha256": "a8fa56b12f9e46a566b8a99bb563853ba96bad45689c7fe300b2f4c698f47a04",
+  "renderer": "numba-orthographic-zbuffer",
+  "renderer_code_sha256": "2647e0a9aa109421bba62a1755ca95109c49de1338d4e41230b487f06cdac597",
+  "projection": {
+    "azimuth_degrees": 45.0,
+    "elevation_degrees": 25.0,
+    "fit_bounds": {
+      "min": [
+        -169.61405246387665,
+        -82.50000005000254,
+        -150.94037971321092
+      ],
+      "max": [
+        340.77723995677786,
+        190.73911914993323,
+        442.6449272360843
+      ],
+      "projected_min": [
+        -185.44527703859225,
+        -252.7356435442564
+      ],
+      "projected_max": [
+        165.80910887951694,
+        322.9544681234202
+      ]
+    }
+  },
+  "motion": {
+    "kind": "illustrative_explode_assemble",
+    "collision_checked": false,
+    "animated_instance_count": 189,
+    "step_count": 17,
+    "geometry_motion_observed": true
+  },
+  "source_geometry": {
+    "mesh_count": 71,
+    "instance_count": 190,
+    "unique_triangles": 229805,
+    "rendered_triangles_per_frame": 526571,
+    "unique_segments": 0,
+    "rendered_segments_per_frame": 0
+  },
+  "video": {
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "width": 768,
+    "height": 432,
+    "fps": 12.0,
+    "frame_count": 216,
+    "duration_seconds": 18.0,
+    "path": "/Users/bytedance/Desktop/anti-cad/CADLearn/reports/assembly-motion/media/09_hemy/animation.mp4",
+    "bytes": 140984,
+    "sha256": "c57d9fc6d4e6dcdc9bd79ef3a0610977cc1207a1492eee5f552144a5f4e2e20f"
+  },
+  "poster": {
+    "path": "/Users/bytedance/Desktop/anti-cad/CADLearn/reports/assembly-motion/media/09_hemy/poster.jpg",
+    "bytes": 36403,
+    "sha256": "514962aa26ec79ef7907aff8f8ba4c01697841e61cf1501b0bd65f491b60925d"
+  },
+  "exploded": {
+    "path": "/Users/bytedance/Desktop/anti-cad/CADLearn/reports/assembly-motion/media/09_hemy/exploded.jpg",
+    "bytes": 49635,
+    "sha256": "3e6c02934a6991de5afcdcdf0ed54af1621206664068afa540048196be0cd2ef"
+  },
+  "sample_frame_sha256": {
+    "0": "ca57a345128f1f26048d2ab13e28a6094b663b3cdf25158cbb2096c31486990f",
+    "48": "86fcf5771bcde507befb1a661448dec9012890f502b34571af110098e1b79f13",
+    "108": "d40bf10a86e1318ffde88ea8771850e8d75d21caad3331a7e4172cb65a701a9f",
+    "215": "522c8120403240872b81f6ad6b67461a53823cfc50217bea850dfe40be46fc70"
+  },
+  "sample_offset_sha256": {
+    "0": "85028794348b655f714c83fc8bba699c907e628d82ba9a420ca3ac6c50ac94c3",
+    "48": "966a6d46c0eb2a11a2fb87a4f1db3b70dcb142314b433f5222c655dfc42101ad",
+    "108": "6e337a354e9d3f01f73933f2916a10b81f2ddb2ce70bd5ffc2758ab373899d9d",
+    "215": "85028794348b655f714c83fc8bba699c907e628d82ba9a420ca3ac6c50ac94c3"
+  },
+  "changed_frames": 160,
+  "unique_frame_hashes": 207,
+  "unique_geometry_offset_states": 160,
+  "displayed_instance_count": 190,
+  "triangle_count": 526571,
+  "segment_count": 0,
+  "video_sha256": "c57d9fc6d4e6dcdc9bd79ef3a0610977cc1207a1492eee5f552144a5f4e2e20f",
+  "poster_sha256": "514962aa26ec79ef7907aff8f8ba4c01697841e61cf1501b0bd65f491b60925d",
+  "codec": "h264",
+  "pixel_format": "yuv420p",
+  "width": 768,
+  "height": 432,
+  "fps": 12.0,
+  "frame_count": 216,
+  "duration_seconds": 18.0,
+  "elapsed_seconds": 6.284,
+  "warnings": [
+    "Display instances and final source positions only; assembly feasibility and publisher part matching are not evaluated",
+    "Every positive-area source leaf face has usable display triangles; tessellation is not manufacturing-precision evidence",
+    "Illustrative explode/assemble sequence; no collision or manufacturing validation"
+  ]
+}

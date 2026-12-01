@@ -1,0 +1,417 @@
+{
+  "schema_version": 1,
+  "audit_date": "2026-12-01",
+  "collection_id": "assembly-sequences-author-manuals",
+  "source_collection_path": "datasets/assembly-sequences-author-manuals/collection.json",
+  "source_collection_sha256": "f2939fe54e2a9cfab50e419b97a227126158b34511af23efd446afa2699cd61c",
+  "source_commit": "2c3f453a7ed7e3a056939ecca6a888ccfaf5695c",
+  "source_url": "https://github.com/IKEA/IKEA3DAssemblyDataset/tree/2c3f453a7ed7e3a056939ecca6a888ccfaf5695c",
+  "distinct_products": 5,
+  "geometry_versions": 6,
+  "process_kind": "author_manual",
+  "machine_trajectories": false,
+  "factory_execution_validated": false,
+  "geometry_license": "CC-BY-NC-SA-4.0",
+  "pdf_rights_status": "pdf_copyright_grant_not_established",
+  "count_scope": "Customer assembly units represented by the article: count supplied structural units and hardware, including supplied preassembled units once; exclude tools, paper templates, instruction stickers, optional bases/feet and wall-specific fasteners. This is not a factory-level manufacturing BOM.",
+  "method": "Visual review of rendered original PDF pages, quantity aggregation from the drawings, and comparison with ordered OBJ object labels. PDF text extraction was insufficient for some identifiers. Equal quantities are not proof of geometry, fit or physical execution.",
+  "distinct_part_definition_policy": "No distinct engineering definition count is certified. Similar names or repeated geometry are not sufficient to establish manufacturing identity.",
+  "source_validation": {
+    "original_files_hash_checked": 12,
+    "extracted_obj_files_hash_checked": 6,
+    "original_bytes_unchanged": true,
+    "geometry_executed": false
+  },
+  "preview_generation": {
+    "kind": "original_manufacturer_pdf_render",
+    "tool": "pdftoppm",
+    "tool_version": "26.05.0",
+    "format": "PNG",
+    "max_dimension_px": 1500,
+    "max_previews_per_variant": 2,
+    "file_count": 11,
+    "total_bytes": 1058614,
+    "all_final_previews_visually_reviewed": true,
+    "note": "These are original manual diagrams, not 3D mesh renders, animation frames or collision-validated plans. Copyright notices and complete page content are retained."
+  },
+  "unit_audit": {
+    "source_documentation_claim": "OBJ millimeters; GLB meters",
+    "documentation_url": "https://github.com/IKEA/IKEA3DAssemblyDataset/blob/2c3f453a7ed7e3a056939ecca6a888ccfaf5695c/README.md",
+    "observed_obj_numeric_scale": "All six OBJ extents are below 1.0. LACK width/depth 0.55, small EKET width/height 0.35 and two-drawer EKET width 0.70 suggest meters rather than millimeters.",
+    "status": "documentation_numeric_scale_conflict",
+    "candidate_physical_unit": "meter",
+    "physical_unit_validated": false,
+    "original_geometry_rescaled": false,
+    "note": "Do not apply an automatic mm conversion based solely on the README. A normalized preview may display shape without asserting a physical unit."
+  },
+  "variants": [
+    {
+      "product_id": "lack-30449908",
+      "variant_id": "30449908",
+      "title": "LACK side table 55 x 55",
+      "source_url": "https://github.com/IKEA/IKEA3DAssemblyDataset/tree/2c3f453a7ed7e3a056939ecca6a888ccfaf5695c/Dataset/LACK_30449908_55x55",
+      "model_part_instance_count": 9,
+      "distinct_part_definition_count": null,
+      "obj_object_count": 9,
+      "manual_bom_count": null,
+      "manual_hardware_count": 4,
+      "manual_structural_assembly_unit_count": null,
+      "count_status": "model_labels_with_partial_manual_support",
+      "count_note": "OBJ labels identify one tabletop, four legs and four 115980 double-ended screws. The one-page PDF explicitly supports only the four screws and leg attachment motion, not a complete enumerated structural BOM. Nine is a model-derived customer-unit count, not a fully manual-certified BOM.",
+      "manual": {
+        "path": "datasets/assembly-sequences-author-manuals/originals/lack-30449908/30449908/AA-207276-4.pdf",
+        "sha256": "5f8ae60c8e7ac6707df08bcc49b2a5322839153f40c317948d70ab9e5f446025",
+        "bytes": 240992,
+        "document": "AA-207276-4",
+        "pdf_page_count": 1,
+        "printed_page_count": null,
+        "bom_pdf_pages": [1],
+        "assembly_pdf_pages": [1]
+      },
+      "model": {
+        "path": "datasets/assembly-sequences-author-manuals/originals/lack-30449908/30449908/obj/LACK_30449908_55x55.obj",
+        "sha256": "ce0acd8b874c186e6a3b8328822155a4d1a45b619f087efde2fe0d560b10c00b",
+        "bytes": 4484155,
+        "extent_xyz_source_numbers": [0.55, 0.55, 0.449],
+        "named_families": [
+          {"label_family": "table_top_00167769", "instances": 1},
+          {"label_family": "table_leg_00167768", "instances": 4},
+          {"label_family": "115980", "instances": 4}
+        ]
+      },
+      "previews": [
+        {
+          "path": "reports/assembly-author-manuals/previews/lack-30449908-manual-p001.png",
+          "bytes": 71358,
+          "sha256": "e8716835dc43ad951c6fe1cbd77523c30bb8bd1a6c0afa5f5d5c3a0ccc565796",
+          "pdf_page_number": 1,
+          "printed_page_numbers": [],
+          "pdf_sha256": "5f8ae60c8e7ac6707df08bcc49b2a5322839153f40c317948d70ab9e5f446025",
+          "role": "assembly_diagram",
+          "caption": "Original manual: four double-ended screws and leg attachment. This page does not show the complete assembled table."
+        }
+      ]
+    },
+    {
+      "product_id": "bekvam-step-stool",
+      "variant_id": "30178884",
+      "title": "BEKVAM step stool, version 30178884",
+      "source_url": "https://github.com/IKEA/IKEA3DAssemblyDataset/tree/2c3f453a7ed7e3a056939ecca6a888ccfaf5695c/Dataset/BEKV%C3%84M_30178884",
+      "model_part_instance_count": 21,
+      "distinct_part_definition_count": null,
+      "obj_object_count": 21,
+      "manual_bom_count": 21,
+      "manual_hardware_count": 13,
+      "manual_structural_assembly_unit_count": 8,
+      "count_status": "quantity_matches_identifier_mismatch",
+      "count_note": "Two preassembled side frames, four rails, a step and a top are eight customer structural units; 8 + 3 screws and 2 dowels add thirteen. Quantities match 21 OBJ objects, but the eight model screws are labeled 105215 whereas the PDF lists alternatives 100215 / 105251. This mismatch is unresolved; do not certify exact part-number equivalence.",
+      "manual": {
+        "path": "datasets/assembly-sequences-author-manuals/originals/bekvam-step-stool/30178884/AA-444158-9.pdf",
+        "sha256": "15d6c1a130c2c9c3cf4287f555f26c939f2069e2ac8543bed734e7ae90901003",
+        "bytes": 634618,
+        "document": "AA-444158-9",
+        "pdf_page_count": 4,
+        "printed_page_count": 8,
+        "page_layout_note": "Imposed pairs of booklet pages; PDF page 2 contains printed pages 2 and 7, PDF page 3 contains printed pages 6 and 3.",
+        "bom_pdf_pages": [2],
+        "assembly_pdf_pages": [2, 3, 4],
+        "hardware": [
+          {"manual_identifiers_alternatives": ["100215", "105251"], "quantity": 8, "model_identifier": "105215", "identifier_matches": false},
+          {"manual_identifier": "105111", "quantity": 3, "model_identifier": "105111", "identifier_matches": true},
+          {"manual_identifier": "101350", "quantity": 2, "model_identifier": "101350", "identifier_matches": true}
+        ],
+        "excluded": ["Allen key 100092", "handle 121030"]
+      },
+      "model": {
+        "path": "datasets/assembly-sequences-author-manuals/originals/bekvam-step-stool/30178884/obj/BEKVAM_30178884.obj",
+        "sha256": "5ffb68b03d0a32d0f2e1b5856e64bc7b7765d3e57869afca2f97509f8d91c989",
+        "bytes": 7442383,
+        "extent_xyz_source_numbers": [0.388474, 0.427735, 0.497434]
+      },
+      "previews": [
+        {
+          "path": "reports/assembly-author-manuals/previews/bekvam-30178884-manual-p002.png",
+          "bytes": 125439,
+          "sha256": "c3808ae047b9ae385cd49ef8d4f9942d7f134826ae138acf9c99609c0cf61536",
+          "pdf_page_number": 2,
+          "printed_page_numbers": [2, 7],
+          "pdf_sha256": "15d6c1a130c2c9c3cf4287f555f26c939f2069e2ac8543bed734e7ae90901003",
+          "role": "assembled_and_hardware_diagram",
+          "caption": "Original imposed booklet page: hardware and final assembled stool; PDF screw identifiers differ from the model labels."
+        },
+        {
+          "path": "reports/assembly-author-manuals/previews/bekvam-30178884-manual-p003.png",
+          "bytes": 128102,
+          "sha256": "313ffacc4207caa1ea991f56c56157393ed22a5a65037b8f55877437b2e81b90",
+          "pdf_page_number": 3,
+          "printed_page_numbers": [6, 3],
+          "pdf_sha256": "15d6c1a130c2c9c3cf4287f555f26c939f2069e2ac8543bed734e7ae90901003",
+          "role": "assembly_diagram",
+          "caption": "Original instructions: attach rails to a preassembled side frame and secure the top/step. Printed booklet order differs from PDF page order."
+        }
+      ]
+    },
+    {
+      "product_id": "bekvam-step-stool",
+      "variant_id": "40463852",
+      "title": "BEKVAM step stool, version 40463852",
+      "source_url": "https://github.com/IKEA/IKEA3DAssemblyDataset/tree/2c3f453a7ed7e3a056939ecca6a888ccfaf5695c/Dataset/BEKV%C3%84M_40463852",
+      "model_part_instance_count": 21,
+      "distinct_part_definition_count": null,
+      "obj_object_count": 21,
+      "manual_bom_count": 21,
+      "manual_hardware_count": 13,
+      "manual_structural_assembly_unit_count": 8,
+      "count_status": "manual_quantity_and_labels_match",
+      "count_note": "Eight structural units plus thirteen hardware units match the OBJ labels and PDF quantities. The model uses the 10044407 screw alternative in the manual. Side frames count once each; internal factory joints are not separate customer steps. Tools and the paper instruction sticker shown at step 8 are excluded.",
+      "manual": {
+        "path": "datasets/assembly-sequences-author-manuals/originals/bekvam-step-stool/40463852/AA-323406-7.pdf",
+        "sha256": "ad991523a7e27e00fa4d44ed27f02e3669d66a8eff1696498c11244de4409383",
+        "bytes": 974727,
+        "document": "AA-323406-7",
+        "pdf_page_count": 8,
+        "printed_page_count": 8,
+        "bom_pdf_pages": [2],
+        "assembly_pdf_pages": [3, 4, 5, 6, 7],
+        "hardware": [
+          {"manual_identifiers_alternatives": ["10044407", "100086"], "quantity": 8, "model_identifier": "10044407", "identifier_matches": true},
+          {"manual_identifier": "105111", "quantity": 3, "model_identifier": "105111", "identifier_matches": true},
+          {"manual_identifier": "101350", "quantity": 2, "model_identifier": "101350", "identifier_matches": true}
+        ],
+        "excluded": ["Allen key 100092", "handle 121030", "paper instruction sticker"]
+      },
+      "model": {
+        "path": "datasets/assembly-sequences-author-manuals/originals/bekvam-step-stool/40463852/obj/BEKVAM_40463852.obj",
+        "sha256": "caf47d6f01ad182bb5ea7ed1c361df12c15ad41b09cd5d2b74dd4d39126fb9fc",
+        "bytes": 11539300,
+        "extent_xyz_source_numbers": [0.38848, 0.428009, 0.497546]
+      },
+      "previews": [
+        {
+          "path": "reports/assembly-author-manuals/previews/bekvam-40463852-manual-p007.png",
+          "bytes": 79716,
+          "sha256": "f3c6d3904a007d8397aea4196421f06099a65f6a8148903820ea7e8bd9f62b1d",
+          "pdf_page_number": 7,
+          "printed_page_numbers": [7],
+          "pdf_sha256": "ad991523a7e27e00fa4d44ed27f02e3669d66a8eff1696498c11244de4409383",
+          "role": "assembled_diagram",
+          "caption": "Original manual: assembled stool and attaching its instruction sticker; the sticker is excluded from the model part count."
+        },
+        {
+          "path": "reports/assembly-author-manuals/previews/bekvam-40463852-manual-p002.png",
+          "bytes": 124070,
+          "sha256": "4226e882b1eab60264639703d2b6209c529e9530a95c1225f6e210473158745f",
+          "pdf_page_number": 2,
+          "printed_page_numbers": [2],
+          "pdf_sha256": "ad991523a7e27e00fa4d44ed27f02e3669d66a8eff1696498c11244de4409383",
+          "role": "hardware_diagram",
+          "caption": "Original manual: thirteen supplied hardware units; the two pictured tools are not counted as assembled parts."
+        }
+      ]
+    },
+    {
+      "product_id": "dalfred-60155602",
+      "variant_id": "60155602",
+      "title": "DALFRED bar stool",
+      "source_url": "https://github.com/IKEA/IKEA3DAssemblyDataset/tree/2c3f453a7ed7e3a056939ecca6a888ccfaf5695c/Dataset/DALFRED_60155602",
+      "model_part_instance_count": 33,
+      "distinct_part_definition_count": null,
+      "obj_object_count": 33,
+      "manual_bom_count": 33,
+      "manual_hardware_count": 22,
+      "manual_structural_assembly_unit_count": 11,
+      "count_status": "manual_quantity_and_labels_match",
+      "count_note": "Eleven structural units (two rings, four legs, pole, seat plate, footrest, support pin and seat) plus 22 hardware units match the PDF drawings and OBJ label counts. Support_pin_1214213 corresponds to the short tubular support on PDF page 2; cone_with_plate_55167 corresponds to the metal seat plate on page 3. This is a quantity/label audit, not a tolerance or fit certification.",
+      "manual": {
+        "path": "datasets/assembly-sequences-author-manuals/originals/dalfred-60155602/60155602/AA-399492-11.pdf",
+        "sha256": "d22ab89d99eb182433620932d1524c55ed39f77493cbcfcd2fee0a124c3a41d9",
+        "bytes": 496830,
+        "document": "AA-399492-11",
+        "pdf_page_count": 8,
+        "printed_page_count": 8,
+        "bom_pdf_pages": [2, 3],
+        "assembly_pdf_pages": [4, 5, 6, 7, 8],
+        "hardware": [
+          {"manual_identifier": "105251", "quantity": 8},
+          {"manual_identifier": "100212", "quantity": 4},
+          {"manual_identifier": "108443", "quantity": 5},
+          {"manual_identifier": "107675", "quantity": 1},
+          {"manual_identifier": "105298", "quantity": 4}
+        ],
+        "excluded": ["Allen key 100092", "other user tools"]
+      },
+      "model": {
+        "path": "datasets/assembly-sequences-author-manuals/originals/dalfred-60155602/60155602/obj/DALFRED_60155602.obj",
+        "sha256": "6d23fc3557f35643133080f6bb99867f292b1d96e1d6b1b0c2f5e20bf728a01e",
+        "bytes": 35883037,
+        "extent_xyz_source_numbers": [0.495512, 0.495512, 0.776088]
+      },
+      "previews": [
+        {
+          "path": "reports/assembly-author-manuals/previews/dalfred-60155602-manual-p008.png",
+          "bytes": 156519,
+          "sha256": "e28260cbd6c8457499fd388a23283a741bb8dfd5e1857fa5237e092557839472",
+          "pdf_page_number": 8,
+          "printed_page_numbers": [8],
+          "pdf_sha256": "d22ab89d99eb182433620932d1524c55ed39f77493cbcfcd2fee0a124c3a41d9",
+          "role": "assembled_diagram",
+          "caption": "Original manual: threaded seat insertion and height adjustment of the assembled stool."
+        },
+        {
+          "path": "reports/assembly-author-manuals/previews/dalfred-60155602-manual-p003.png",
+          "bytes": 71130,
+          "sha256": "bd2fd718370cd67f4d339cc1fa55d14bb8e3c6a891ede9ed5efde8a2ef8b5e61",
+          "pdf_page_number": 3,
+          "printed_page_numbers": [3],
+          "pdf_sha256": "d22ab89d99eb182433620932d1524c55ed39f77493cbcfcd2fee0a124c3a41d9",
+          "role": "hardware_diagram",
+          "caption": "Original manual: seat plate and 22 hardware units; the Allen key is excluded."
+        }
+      ]
+    },
+    {
+      "product_id": "eket-70332124",
+      "variant_id": "70332124",
+      "title": "EKET cabinet 35 x 25 x 35",
+      "source_url": "https://github.com/IKEA/IKEA3DAssemblyDataset/tree/2c3f453a7ed7e3a056939ecca6a888ccfaf5695c/Dataset/EKET_70332124_35x25x35",
+      "model_part_instance_count": 21,
+      "distinct_part_definition_count": null,
+      "obj_object_count": 21,
+      "manual_bom_count": 21,
+      "manual_hardware_count": 16,
+      "manual_structural_assembly_unit_count": 5,
+      "count_status": "manual_quantity_and_labels_match",
+      "count_note": "Five cabinet panels plus sixteen listed hardware units match the OBJ object occurrences and PDF drawings. The two side-panel occurrences reuse the same OBJ name; object-name uniqueness is not a part count. This count excludes the paper template, optional bases and wall-specific screws; it does not certify complete wall attachment.",
+      "manual": {
+        "path": "datasets/assembly-sequences-author-manuals/originals/eket-70332124/70332124/AA-1914763-5.pdf",
+        "sha256": "35bcd6ee94b494637ee6ca82f839516168339240ed6214ebb6cae5137bf8938a",
+        "bytes": 3112517,
+        "document": "AA-1914763-5",
+        "pdf_page_count": 20,
+        "printed_page_count": 20,
+        "bom_pdf_pages": [7],
+        "structural_evidence_pdf_pages": [8, 9, 10],
+        "hardware": [
+          {"manual_identifier": "139434", "quantity": 4},
+          {"manual_identifier": "139435", "quantity": 4},
+          {"manual_identifier": "141413", "quantity": 2},
+          {"manual_identifier": "141414", "quantity": 2},
+          {"manual_identifier": "152650", "quantity": 2},
+          {"manual_identifier": "152651", "quantity": 2}
+        ],
+        "excluded": ["paper template", "user tools", "optional base/feet", "wall-specific screws not supplied"]
+      },
+      "model": {
+        "path": "datasets/assembly-sequences-author-manuals/originals/eket-70332124/70332124/obj/EKET_70332124_35x25x35.obj",
+        "sha256": "aa2c00b1afec3c868f62673d13d9ae7847721583b9052486e68e181ff325ff88",
+        "bytes": 35808219,
+        "extent_xyz_source_numbers": [0.267, 0.35, 0.35]
+      },
+      "previews": [
+        {
+          "path": "reports/assembly-author-manuals/previews/eket-70332124-manual-p001.png",
+          "bytes": 38527,
+          "sha256": "04f7b7b8315d83b67dc93f4e2664fd4ed14afdd110fc154386de18c0fefd4793",
+          "pdf_page_number": 1,
+          "printed_page_numbers": [],
+          "pdf_sha256": "35bcd6ee94b494637ee6ca82f839516168339240ed6214ebb6cae5137bf8938a",
+          "role": "assembled_diagram",
+          "caption": "Original manual cover: assembled open cabinet, not evidence that wall mounting is complete."
+        },
+        {
+          "path": "reports/assembly-author-manuals/previews/eket-70332124-manual-p007.png",
+          "bytes": 106638,
+          "sha256": "f8346d3602bbc49ddc79d761a656a9bbe68c52fbb8cfb8aff6161c27b6eb68ec",
+          "pdf_page_number": 7,
+          "printed_page_numbers": [7],
+          "pdf_sha256": "35bcd6ee94b494637ee6ca82f839516168339240ed6214ebb6cae5137bf8938a",
+          "role": "hardware_diagram",
+          "caption": "Original manual: sixteen supplied hardware units and a paper alignment template that is excluded from the part count."
+        }
+      ]
+    },
+    {
+      "product_id": "eket-00333947",
+      "variant_id": "00333947",
+      "title": "EKET two-drawer cabinet 70 x 35 x 35",
+      "source_url": "https://github.com/IKEA/IKEA3DAssemblyDataset/tree/2c3f453a7ed7e3a056939ecca6a888ccfaf5695c/Dataset/EKET_00333947_70x35x35",
+      "model_part_instance_count": null,
+      "distinct_part_definition_count": null,
+      "obj_object_count": 105,
+      "manual_bom_count": 81,
+      "manual_hardware_count": 66,
+      "manual_structural_assembly_unit_count": 15,
+      "count_status": "manual_customer_bom_model_subcomponents_unresolved",
+      "count_note": "Reviewer aggregation of PDF pages 7-8 yields 66 hardware/slide units; five cabinet boards and ten boards across two drawers yield 81 customer assembly units. This is not a publisher-stated aggregate. The 105 OBJ objects include slide segments and internal labeled subobjects; a complete engineering mapping has not been certified, so model part instances remain null. Do not display 105 as a customer BOM count or as 105 assembly steps.",
+      "manual": {
+        "path": "datasets/assembly-sequences-author-manuals/originals/eket-00333947/00333947/AA-1914748-7.pdf",
+        "sha256": "05cc7e68b36affd45c1e4a777b664c79b8aee1280d344a0e3c9e9758a7bcee67",
+        "bytes": 5214775,
+        "document": "AA-1914748-7",
+        "pdf_page_count": 32,
+        "printed_page_count": 32,
+        "bom_pdf_pages": [7, 8],
+        "structural_evidence_pdf_pages": [10, 11, 12, 24, 25, 26, 27],
+        "assembly_and_adjustment_evidence_pdf_pages": [9, 10, 11, 12, 24, 25, 26, 27, 28, 29, 30, 31],
+        "hardware": [
+          {"manual_identifier": "110519", "quantity": 8, "pdf_page": 7},
+          {"manual_identifier": "109041", "quantity": 8, "pdf_page": 7},
+          {"manual_identifier": "100349", "quantity": 8, "pdf_page": 7},
+          {"manual_identifier": "139434", "quantity": 8, "pdf_page": 7},
+          {"manual_identifier": "139435", "quantity": 8, "pdf_page": 7},
+          {"manual_identifier": "141413", "quantity": 2, "pdf_page": 7},
+          {"manual_identifier": "141414", "quantity": 2, "pdf_page": 7},
+          {"manual_identifier": "152650", "quantity": 2, "pdf_page": 7},
+          {"manual_identifier": "152651", "quantity": 2, "pdf_page": 7},
+          {"manual_identifier": "145572", "quantity": 4, "pdf_page": 8},
+          {"manual_identifier": "147222", "quantity": 4, "pdf_page": 8},
+          {"manual_identifier": "120162", "quantity": 2, "pdf_page": 8},
+          {"manual_identifier": "120161", "quantity": 2, "pdf_page": 8},
+          {"manual_identifier": "150593", "quantity": 2, "pdf_page": 8, "kind": "supplied_slide_assembly"},
+          {"manual_identifier": "150592", "quantity": 2, "pdf_page": 8, "kind": "supplied_slide_assembly"},
+          {"manual_identifier": "150594", "quantity": 2, "pdf_page": 8}
+        ],
+        "excluded": ["paper template", "user tools", "optional base/feet", "separate suspension rail", "wall-specific screws not supplied", "components already internal to a supplied slide assembly"]
+      },
+      "model": {
+        "path": "datasets/assembly-sequences-author-manuals/originals/eket-00333947/00333947/obj/EKET_00333947_70x35x35.obj",
+        "sha256": "d19b71b46429177a82c6f63aa14886f8c6505dc6190e41b87dd5dfeb46f93ea9",
+        "bytes": 124309366,
+        "extent_xyz_source_numbers": [0.367, 0.7, 0.35],
+        "slide_segment_objects": 12,
+        "manual_supplied_slide_assemblies": 4,
+        "named_slide_plastic_subobjects": [
+          {"label_family": "147219", "instances": 2},
+          {"label_family": "145568", "instances": 2},
+          {"label_family": "145569", "instances": 2},
+          {"label_family": "147221", "instances": 2}
+        ],
+        "unresolved_objects": [{"label_family": "128918", "instances": 8, "note": "Not separately listed in the customer hardware table; apparently preinstalled in drawer boards, but this identification is not certified."}],
+        "candidate_reconciliation": "105 - 8 excess slide-segment objects - 8 slide internal subobjects - 8 unlisted 128918 objects = 81. This bookkeeping is a candidate grouping, not a verified factory BOM.",
+        "grouping_verified": false
+      },
+      "previews": [
+        {
+          "path": "reports/assembly-author-manuals/previews/eket-00333947-manual-p001.png",
+          "bytes": 30242,
+          "sha256": "f64e9571945845ad314bd026d3373587cbe9b693b788c1076bc4a6d5e32fdade",
+          "pdf_page_number": 1,
+          "printed_page_numbers": [],
+          "pdf_sha256": "05cc7e68b36affd45c1e4a777b664c79b8aee1280d344a0e3c9e9758a7bcee67",
+          "role": "assembled_diagram",
+          "caption": "Original manual cover: assembled two-drawer cabinet. Optional base and wall suspension are separate procedures."
+        },
+        {
+          "path": "reports/assembly-author-manuals/previews/eket-00333947-manual-p007.png",
+          "bytes": 126873,
+          "sha256": "31c105594ae9c9f8d8f0902cde3ac2296a4d287db490a92f8845d94294289e23",
+          "pdf_page_number": 7,
+          "printed_page_numbers": [7],
+          "pdf_sha256": "05cc7e68b36affd45c1e4a777b664c79b8aee1280d344a0e3c9e9758a7bcee67",
+          "role": "partial_hardware_diagram",
+          "caption": "Original manual page 7: only the first hardware table (48 units). Page 8 contains another 18 supplied units, including four preassembled slides; this preview alone is not the complete BOM."
+        }
+      ]
+    }
+  ]
+}

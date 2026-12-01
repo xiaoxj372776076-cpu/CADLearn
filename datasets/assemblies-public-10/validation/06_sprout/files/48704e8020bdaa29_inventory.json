@@ -1,0 +1,7335 @@
+{
+  "sha256": "e0c013f72c22eccad40b1befc28d798f81583a0888d06cc5e8f912cc5ed37c20",
+  "size_bytes": 9796,
+  "status": "ok",
+  "read_status": "IFSelect_RetDone",
+  "transfer_status": true,
+  "input_units": {
+    "length": [
+      "INCH"
+    ],
+    "angle": [
+      "radian"
+    ],
+    "solid_angle": [
+      "steradian"
+    ]
+  },
+  "input_units_scope": "root_file",
+  "output_length_unit": "mm",
+  "step_root_count": 1,
+  "free_shape_count": 1,
+  "assembly_definition_count": 12,
+  "leaf_definition_count": 74,
+  "geometric_leaf_definition_count": 73,
+  "leaf_occurrence_count": 170,
+  "occurrence_count": 186,
+  "definitions": [
+    {
+      "definition_id": "0:1:1:86",
+      "name": "SPROUT_assembly",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 818,
+      "shells": 2243,
+      "faces": 64306,
+      "edges": 182811,
+      "vertices": 122239,
+      "valid": false
+    },
+    {
+      "definition_id": "0:1:1:85",
+      "name": "Base_assembly",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 204,
+      "shells": 204,
+      "faces": 12875,
+      "edges": 35230,
+      "vertices": 22720,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:83",
+      "name": "84865K315_Clear Scratch- and UV-Resistant Cast Acrylic Tube_84865K315",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 12,
+      "edges": 30,
+      "vertices": 20,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:57",
+      "name": "mounting_plate_subassembly",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 9,
+      "shells": 9,
+      "faces": 230,
+      "edges": 584,
+      "vertices": 372,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:55",
+      "name": "95462A029_Medium-Strength Steel Hex Nut_95462A029",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 44,
+      "edges": 113,
+      "vertices": 71,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:54",
+      "name": "HexHolder",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 10,
+      "edges": 24,
+      "vertices": 16,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:56",
+      "name": "Holder Plate Large",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 14,
+      "edges": 36,
+      "vertices": 24,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:49",
+      "name": "96006A709_Black Oxide 18-8 Stainless Steel Socket Head Screw_96006A709",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 378,
+      "edges": 1094,
+      "vertices": 720,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:70",
+      "name": "BearingPlateLarge",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 22,
+      "edges": 60,
+      "vertices": 40,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:51",
+      "name": "BearingHolder",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 6,
+      "edges": 12,
+      "vertices": 8,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:69",
+      "name": "MotorPlateLarge",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 30,
+      "edges": 84,
+      "vertices": 56,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:65",
+      "name": "90480A195_Low-Strength Steel Hex Nut_90480A195",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 40,
+      "edges": 94,
+      "vertices": 56,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:66",
+      "name": "60355K151_Ball Bearing_60355K151",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 20,
+      "shells": 20,
+      "faces": 598,
+      "edges": 1556,
+      "vertices": 930,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:68",
+      "name": "6409K27_Compact Square-Face DC Gearmotor_6409K27",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 5,
+      "shells": 5,
+      "faces": 426,
+      "edges": 1111,
+      "vertices": 714,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:81",
+      "name": "spool_subassembly",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 29,
+      "shells": 29,
+      "faces": 3502,
+      "edges": 9045,
+      "vertices": 5641,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:71",
+      "name": "6408K111_Flexible Shaft Coupling Iron Hub_6408K111",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 2,
+      "shells": 2,
+      "faces": 119,
+      "edges": 284,
+      "vertices": 165,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:74",
+      "name": "94180A331_Tapered Heat-Set Inserts for Plastic_94180A331",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 233,
+      "edges": 589,
+      "vertices": 360,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:80",
+      "name": "6408K84_18000 rpm Buna-N Rubber Spider for 1-5-64 OD Flexible Shaft Coupling Iron Hub_6408K84",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 131,
+      "edges": 303,
+      "vertices": 182,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:72",
+      "name": "SpoolGuideLarge",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 14,
+      "edges": 36,
+      "vertices": 24,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:79",
+      "name": "SpoolBig",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 59,
+      "edges": 129,
+      "vertices": 84,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:58",
+      "name": "6432K12_Set Screw Shaft Collar_6432K12",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 2,
+      "shells": 2,
+      "faces": 33,
+      "edges": 72,
+      "vertices": 43,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:75",
+      "name": "8632T139_D-Profile Rotary Shaft_8632T139",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 12,
+      "edges": 26,
+      "vertices": 16,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:73",
+      "name": "91290A121_Alloy Steel Socket Head Screw_91290A121",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 100,
+      "edges": 278,
+      "vertices": 182,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:78",
+      "name": "1314-0016-0250 assembly.STEP",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 2,
+      "shells": 2,
+      "faces": 337,
+      "edges": 939,
+      "vertices": 602,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:77",
+      "name": "1314-0016-0250.STEP",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 297,
+      "edges": 845,
+      "vertices": 549,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:76",
+      "name": "2806-0005-0004_91390A117.STEP",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 40,
+      "edges": 94,
+      "vertices": 53,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:23",
+      "name": "feet_assembly",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 2,
+      "shells": 2,
+      "faces": 46,
+      "edges": 120,
+      "vertices": 80,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:22",
+      "name": "feet_part_1",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 20,
+      "edges": 54,
+      "vertices": 36,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:21",
+      "name": "feet_part_2",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 26,
+      "edges": 66,
+      "vertices": 44,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:52",
+      "name": "98957A801_Grade B7 Medium-Strength Steel Threaded Rod_98957A801",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 3,
+      "shells": 3,
+      "faces": 699,
+      "edges": 2066,
+      "vertices": 1373,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:84",
+      "name": "5779K119_Push-to-Connect Tube Fitting for Air_5779K119",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 4,
+      "shells": 4,
+      "faces": 124,
+      "edges": 313,
+      "vertices": 202,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:67",
+      "name": "50785K142_High-Pressure Brass Pipe Fitting_50785K142",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 38,
+      "edges": 100,
+      "vertices": 64,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:50",
+      "name": "90630A110_High-Strength Steel Nylon-Insert Locknut_90630A110",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 2,
+      "shells": 2,
+      "faces": 53,
+      "edges": 124,
+      "vertices": 77,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:62",
+      "name": "outlet_subassembly",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 68,
+      "shells": 68,
+      "faces": 344,
+      "edges": 876,
+      "vertices": 572,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:59",
+      "name": "8585K391_Impact-Resistant Polycarbonate Round Tube_8585K391",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 10,
+      "edges": 36,
+      "vertices": 24,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:61",
+      "name": "1886K1_Rotary Shaft_1886K1",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 8,
+      "edges": 14,
+      "vertices": 8,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:60",
+      "name": "57155K336_Stainless Steel Ball Bearing_57155K336",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 31,
+      "shells": 31,
+      "faces": 130,
+      "edges": 341,
+      "vertices": 227,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:63",
+      "name": "Assem1^outlet_subassembly",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 0,
+      "shells": 0,
+      "faces": 0,
+      "edges": 0,
+      "vertices": 0,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:53",
+      "name": "4511K115_Low-Pressure Connector for Drain, Waste and Vent_4511K115",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 2,
+      "shells": 2,
+      "faces": 306,
+      "edges": 867,
+      "vertices": 574,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:82",
+      "name": "69915K54_Plastic Submersible Cord Grip (1)_69915K54",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 5,
+      "shells": 5,
+      "faces": 169,
+      "edges": 421,
+      "vertices": 265,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:64",
+      "name": "safety_plate",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 18,
+      "edges": 48,
+      "vertices": 32,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:48",
+      "name": "compute_box",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 614,
+      "shells": 2039,
+      "faces": 51431,
+      "edges": 147581,
+      "vertices": 99519,
+      "valid": false
+    },
+    {
+      "definition_id": "0:1:1:31",
+      "name": "QB3-3D",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 15,
+      "shells": 15,
+      "faces": 956,
+      "edges": 2327,
+      "vertices": 1419,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:6",
+      "name": "arduino uno",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 159,
+      "shells": 159,
+      "faces": 9010,
+      "edges": 23616,
+      "vertices": 15219,
+      "valid": false
+    },
+    {
+      "definition_id": "0:1:1:13",
+      "name": "4830K133_Standard-Wall 304-304L Stainless Steel Pipe Nipple_4830K133",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 78,
+      "edges": 562,
+      "vertices": 486,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:25",
+      "name": "3V210-08NC SOLENOID VALVE",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 0,
+      "shells": 136,
+      "faces": 612,
+      "edges": 3934,
+      "vertices": 3427,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:46",
+      "name": "jetson_subassembly",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 1,
+      "shells": 1038,
+      "faces": 3893,
+      "edges": 21504,
+      "vertices": 18506,
+      "valid": false
+    },
+    {
+      "definition_id": "0:1:1:45",
+      "name": "jetson_computer",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 0,
+      "shells": 1037,
+      "faces": 3873,
+      "edges": 21450,
+      "vertices": 18470,
+      "valid": false
+    },
+    {
+      "definition_id": "0:1:1:44",
+      "name": "jetson_base",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 20,
+      "edges": 54,
+      "vertices": 36,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:1",
+      "name": "7699N53_Universal-Thread Push-to-Connect Tube Fittings_7699N53",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 2,
+      "shells": 2,
+      "faces": 89,
+      "edges": 202,
+      "vertices": 126,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:5",
+      "name": "5779K109_Push-to-Connect Tube Fitting for Air_5779K109",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 4,
+      "shells": 4,
+      "faces": 124,
+      "edges": 314,
+      "vertices": 203,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:10",
+      "name": "xl6009_DCDC_BoostBuck",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 67,
+      "shells": 67,
+      "faces": 2001,
+      "edges": 5205,
+      "vertices": 3322,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:33",
+      "name": "vine_robot_arduino_shield",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 18,
+      "shells": 18,
+      "faces": 2570,
+      "edges": 6610,
+      "vertices": 4228,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:28",
+      "name": "MDDS10",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 0,
+      "shells": 216,
+      "faces": 7615,
+      "edges": 20648,
+      "vertices": 13479,
+      "valid": false
+    },
+    {
+      "definition_id": "0:1:1:3",
+      "name": "acrylic_top",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 46,
+      "edges": 132,
+      "vertices": 88,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:7",
+      "name": "screen",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 46,
+      "edges": 120,
+      "vertices": 80,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:42",
+      "name": "1_8 NPT - 1_4 Inch Push to Connect Elbow Fitting",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 4,
+      "shells": 4,
+      "faces": 144,
+      "edges": 338,
+      "vertices": 204,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:41",
+      "name": "1_8 NPT - 1_4 Inch Push to Connect Elbow Fitting.step",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 4,
+      "shells": 4,
+      "faces": 144,
+      "edges": 338,
+      "vertices": 204,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:37",
+      "name": "Body003.step",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 38,
+      "edges": 96,
+      "vertices": 59,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:40",
+      "name": "Body022.step",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 9,
+      "edges": 18,
+      "vertices": 12,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:38",
+      "name": "Body023.step",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 12,
+      "edges": 24,
+      "vertices": 14,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:39",
+      "name": "Cut.step",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 85,
+      "edges": 200,
+      "vertices": 119,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:4",
+      "name": "M18 battery mount",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 0,
+      "shells": 3,
+      "faces": 494,
+      "edges": 1372,
+      "vertices": 792,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:26",
+      "name": "M18 Battery 8Ah",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 0,
+      "shells": 23,
+      "faces": 616,
+      "edges": 1881,
+      "vertices": 1267,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:29",
+      "name": "5779K131_Push-to-Connect Tube Fitting for Air_5779K131",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 73,
+      "edges": 175,
+      "vertices": 110,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:36",
+      "name": "5779K445_Push-to-Connect Tube Fitting for Air_5779K445",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 72,
+      "edges": 174,
+      "vertices": 108,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:43",
+      "name": "1860N13_Wet-Location HDMI Connector_1860N13",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 4,
+      "shells": 4,
+      "faces": 676,
+      "edges": 1916,
+      "vertices": 1254,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:2",
+      "name": "CNLINKO YU-USB",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 26,
+      "shells": 26,
+      "faces": 941,
+      "edges": 2489,
+      "vertices": 1598,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:11",
+      "name": "96016A237_Plastic-Head Thumb Screws_96016A237",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 2,
+      "shells": 2,
+      "faces": 562,
+      "edges": 1337,
+      "vertices": 783,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:12",
+      "name": "Antenna_assembly v4",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 0,
+      "shells": 5,
+      "faces": 423,
+      "edges": 1460,
+      "vertices": 1024,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:30",
+      "name": "69915K54_Plastic Submersible Cord Grip_69915K54",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 5,
+      "shells": 5,
+      "faces": 169,
+      "edges": 421,
+      "vertices": 265,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:8",
+      "name": "5697T29_Wet-Location Data Connector_5697T29",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 23,
+      "shells": 23,
+      "faces": 330,
+      "edges": 838,
+      "vertices": 554,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:35",
+      "name": "Push button 12mm",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 54,
+      "edges": 120,
+      "vertices": 74,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:32",
+      "name": "CASE_930_R1_Top_INNER_SURFACE",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 3,
+      "shells": 3,
+      "faces": 1014,
+      "edges": 2454,
+      "vertices": 1524,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:34",
+      "name": "8903T45_Mil. Spec. Signal-Power Connector_8903T45",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 2,
+      "shells": 2,
+      "faces": 170,
+      "edges": 390,
+      "vertices": 246,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:27",
+      "name": "5602K14_Industrial Quick-Disconnect Hose Coupling Set for Air_5602K14",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 14,
+      "shells": 14,
+      "faces": 3798,
+      "edges": 8203,
+      "vertices": 4428,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:47",
+      "name": "small_emergency_button",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 13,
+      "edges": 24,
+      "vertices": 16,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:9",
+      "name": "1568A64_Threaded-Hole Round Pull Handle_1568A64",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 68,
+      "edges": 188,
+      "vertices": 124,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:24",
+      "name": "case",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 27,
+      "shells": 27,
+      "faces": 1902,
+      "edges": 4738,
+      "vertices": 3021,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:14",
+      "name": "plate_corner_holder",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 18,
+      "edges": 45,
+      "vertices": 29,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:15",
+      "name": "92000A318_Passivated 18-8 Stainless Steel Pan Head Phillips Screws_92000A318",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 90,
+      "edges": 242,
+      "vertices": 155,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:17",
+      "name": "base_bottom_insert_simplified",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 2,
+      "shells": 2,
+      "faces": 46,
+      "edges": 114,
+      "vertices": 76,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:20",
+      "name": "CASE_930_R1_Btm_INNER_SURFACE",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 2,
+      "shells": 2,
+      "faces": 1138,
+      "edges": 2762,
+      "vertices": 1733,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:16",
+      "name": "plate_interface",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 14,
+      "edges": 30,
+      "vertices": 20,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:18",
+      "name": "feet_rail_simplified",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 2,
+      "shells": 2,
+      "faces": 32,
+      "edges": 84,
+      "vertices": 56,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:19",
+      "name": "bottom_panel_7335K41",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 28,
+      "edges": 72,
+      "vertices": 48,
+      "valid": true
+    }
+  ],
+  "occurrences": [
+    {
+      "occurrence_id": "occ_1",
+      "parent_occurrence_id": null,
+      "label_id": "0:1:1:86",
+      "definition_id": "0:1:1:86",
+      "name": "SPROUT_assembly",
+      "is_reference": false,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_2",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:86:1",
+      "definition_id": "0:1:1:85",
+      "name": "NAUO169",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          3.131913065363201e-32,
+          -1.224646799147353e-16,
+          1.0,
+          -1.9721522630525295e-31
+        ],
+        [
+          -1.0,
+          -3.771356811665852e-16,
+          -1.4866669824859512e-32,
+          -271.5618349461897
+        ],
+        [
+          3.771356811665852e-16,
+          -1.0,
+          -1.224646799147353e-16,
+          8.230741850054349
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_3",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:85:1",
+      "definition_id": "0:1:1:83",
+      "name": "NAUO46",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.1102230246251564e-16,
+          -5.2054367686704005e-17,
+          -1.0,
+          -1.9721522630525295e-31
+        ],
+        [
+          1.0,
+          -7.310192702658539e-16,
+          -1.110223024625156e-16,
+          -271.5618349461897
+        ],
+        [
+          -7.310192702658539e-16,
+          -1.0,
+          5.205436768670408e-17,
+          8.230741850054349
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_4",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:85:2",
+      "definition_id": "0:1:1:57",
+      "name": "NAUO47",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          2.1688792743258233e-15,
+          -1.90451157119873e-15,
+          -1.0,
+          325.3787558276097
+        ],
+        [
+          -0.2842723656444003,
+          0.9587435643230865,
+          -2.4424906541753444e-15,
+          -342.9078975878507
+        ],
+        [
+          0.9587435643230867,
+          0.2842723656444002,
+          1.5379990363118121e-15,
+          -192.53706286945516
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_5",
+      "parent_occurrence_id": "occ_4",
+      "label_id": "0:1:1:57:1",
+      "definition_id": "0:1:1:55",
+      "name": "NAUO1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0050221791885951e-15,
+          -2.7406369308724644e-15,
+          -1.0,
+          100.72974957494563
+        ],
+        [
+          0.19528906972977184,
+          0.9807457260901422,
+          -2.491598110286445e-15,
+          -232.89120759720157
+        ],
+        [
+          0.9807457260901424,
+          -0.195289069729772,
+          1.5208876435621558e-15,
+          -123.03780739726882
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_6",
+      "parent_occurrence_id": "occ_4",
+      "label_id": "0:1:1:57:2",
+      "definition_id": "0:1:1:55",
+      "name": "NAUO2",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          9.770166009988498e-16,
+          -2.715997089984196e-15,
+          -1.0,
+          100.72974957494571
+        ],
+        [
+          0.214956625626662,
+          0.9766235964276099,
+          -2.4424906541753448e-15,
+          -140.80902719759152
+        ],
+        [
+          0.9766235964276101,
+          -0.2149566256266622,
+          1.537999036311812e-15,
+          46.66494244154072
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_7",
+      "parent_occurrence_id": "occ_4",
+      "label_id": "0:1:1:57:3",
+      "definition_id": "0:1:1:54",
+      "name": "NAUO3",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          2.1664337293699677e-15,
+          -1.9564573248019406e-15,
+          -1.0,
+          104.30162457494572
+        ],
+        [
+          -0.2842723656444006,
+          0.9587435643230864,
+          -2.491598110286445e-15,
+          -140.2579776893941
+        ],
+        [
+          0.9587435643230866,
+          0.28427236564440056,
+          1.5208876435621558e-15,
+          46.51114547883702
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_8",
+      "parent_occurrence_id": "occ_4",
+      "label_id": "0:1:1:57:4",
+      "definition_id": "0:1:1:54",
+      "name": "NAUO4",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          2.1664337293699677e-15,
+          -1.9564573248019406e-15,
+          -1.0,
+          104.3016245749462
+        ],
+        [
+          -0.2842723656444006,
+          0.9587435643230864,
+          -2.491598110286445e-15,
+          -402.73031925626435
+        ],
+        [
+          0.9587435643230866,
+          0.28427236564440056,
+          1.5208876435621558e-15,
+          -30.63050078234079
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_9",
+      "parent_occurrence_id": "occ_4",
+      "label_id": "0:1:1:57:5",
+      "definition_id": "0:1:1:56",
+      "name": "NAUO5",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          2.1664337293699677e-15,
+          -1.9564573248019406e-15,
+          -1.0,
+          110.65162457494597
+        ],
+        [
+          -0.2842723656444006,
+          0.9587435643230864,
+          -2.491598110286445e-15,
+          -271.7014923168008
+        ],
+        [
+          0.9587435643230866,
+          0.28427236564440056,
+          1.5208876435621558e-15,
+          7.854657721939134
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_10",
+      "parent_occurrence_id": "occ_4",
+      "label_id": "0:1:1:57:6",
+      "definition_id": "0:1:1:54",
+      "name": "NAUO6",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          2.1664337293699677e-15,
+          -1.9564573248019406e-15,
+          -1.0,
+          104.30162457494626
+        ],
+        [
+          -0.2842723656444006,
+          0.9587435643230864,
+          -2.491598110286445e-15,
+          -310.56977975226107
+        ],
+        [
+          0.9587435643230866,
+          0.28427236564440056,
+          1.5208876435621558e-15,
+          138.727379378068
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_11",
+      "parent_occurrence_id": "occ_4",
+      "label_id": "0:1:1:57:7",
+      "definition_id": "0:1:1:54",
+      "name": "NAUO7",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          2.206710396142969e-15,
+          -1.8605458497399376e-15,
+          -1.0,
+          104.30162457494563
+        ],
+        [
+          -0.3034798468444752,
+          0.9528378574339151,
+          -2.4424906541753444e-15,
+          -232.91613575498388
+        ],
+        [
+          0.9528378574339154,
+          0.3034798468444752,
+          1.537999036311812e-15,
+          -123.06315592548515
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_12",
+      "parent_occurrence_id": "occ_4",
+      "label_id": "0:1:1:57:8",
+      "definition_id": "0:1:1:55",
+      "name": "NAUO8",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          9.770166009988498e-16,
+          -2.715997089984196e-15,
+          -1.0,
+          101.52349957494627
+        ],
+        [
+          0.214956625626662,
+          0.9766235964276099,
+          -2.4424906541753448e-15,
+          -310.5117770364015
+        ],
+        [
+          0.9766235964276101,
+          -0.2149566256266622,
+          1.537999036311812e-15,
+          138.74712284115066
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_13",
+      "parent_occurrence_id": "occ_4",
+      "label_id": "0:1:1:57:9",
+      "definition_id": "0:1:1:55",
+      "name": "NAUO9",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          9.770166009988498e-16,
+          -2.715997089984196e-15,
+          -1.0,
+          101.52349957494621
+        ],
+        [
+          0.214956625626662,
+          0.9766235964276099,
+          -2.4424906541753448e-15,
+          -402.5939574360113
+        ],
+        [
+          0.9766235964276101,
+          -0.2149566256266622,
+          1.537999036311812e-15,
+          -30.955626997659238
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_14",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:85:3",
+      "definition_id": "0:1:1:49",
+      "name": "NAUO48",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -3.817178801790926e-17,
+          2.6551070128185586e-15,
+          1.0,
+          107.4766245749456
+        ],
+        [
+          0.590697810406543,
+          -0.8068928657392602,
+          2.1649348980190553e-15,
+          -232.8912075972016
+        ],
+        [
+          0.8068928657392602,
+          0.590697810406543,
+          -1.5375653554428173e-15,
+          -123.0378073972688
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_15",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:85:4",
+      "definition_id": "0:1:1:70",
+      "name": "NAUO49",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          2.074197556644892e-15,
+          -1.5851858172519368e-15,
+          -1.0,
+          117.00162457494588
+        ],
+        [
+          -0.28427236564439545,
+          0.958743564323088,
+          -2.1094237467877974e-15,
+          -271.70149231680114
+        ],
+        [
+          0.958743564323088,
+          0.28427236564439545,
+          1.5379990363118113e-15,
+          7.854657721939983
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_16",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:85:5",
+      "definition_id": "0:1:1:51",
+      "name": "NAUO50",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.9314511697649116e-15,
+          -1.7402121183013227e-15,
+          1.0,
+          117.00162457494588
+        ],
+        [
+          0.14292649819064276,
+          0.9897333055500154,
+          1.998401444325282e-15,
+          -271.30195474381713
+        ],
+        [
+          -0.9897333055500154,
+          0.14292649819064276,
+          -1.6628991265821416e-15,
+          7.912354584197697
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_17",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:85:6",
+      "definition_id": "0:1:1:57",
+      "name": "NAUO51",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          -1.8624093714201014e-15,
+          -2.1972362488013697e-15,
+          1.0,
+          -254.68455926801568
+        ],
+        [
+          0.2696680490132042,
+          0.9629533443222534,
+          2.618068295704128e-15,
+          -438.50797988328185
+        ],
+        [
+          -0.9629533443222534,
+          0.2696680490132042,
+          -1.2008889202707356e-15,
+          139.97359184142326
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_18",
+      "parent_occurrence_id": "occ_17",
+      "label_id": "0:1:1:57:1",
+      "definition_id": "0:1:1:55",
+      "name": "NAUO1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -2.6454091323479895e-15,
+          -1.0312842804158968e-15,
+          1.0,
+          -30.035553015352093
+        ],
+        [
+          0.6873599141604538,
+          0.7263169751598361,
+          2.5673874732115562e-15,
+          -308.3782653377189
+        ],
+        [
+          -0.7263169751598361,
+          0.6873599141604538,
+          -1.2125420846055017e-15,
+          139.69794718364818
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_19",
+      "parent_occurrence_id": "occ_17",
+      "label_id": "0:1:1:57:2",
+      "definition_id": "0:1:1:55",
+      "name": "NAUO2",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -2.6928648817804047e-15,
+          -1.022200825803784e-15,
+          1.0,
+          -30.03555301535266
+        ],
+        [
+          0.7018156594496184,
+          0.7123586036199027,
+          2.6180682957041277e-15,
+          -140.09462961259442
+        ],
+        [
+          -0.7123586036199027,
+          0.7018156594496184,
+          -1.2008889202707354e-15,
+          45.04717224158286
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_20",
+      "parent_occurrence_id": "occ_17",
+      "label_id": "0:1:1:57:3",
+      "definition_id": "0:1:1:54",
+      "name": "NAUO3",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.8599638264642442e-15,
+          -2.1452904951981592e-15,
+          1.0,
+          -33.607428015352696
+        ],
+        [
+          0.26966804901320385,
+          0.9629533443222535,
+          2.5673874732115562e-15,
+          -139.70999334389495
+        ],
+        [
+          -0.9629533443222535,
+          0.26966804901320385,
+          -1.2125420846055017e-15,
+          45.47068612213752
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_21",
+      "parent_occurrence_id": "occ_17",
+      "label_id": "0:1:1:57:4",
+      "definition_id": "0:1:1:54",
+      "name": "NAUO4",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.8599638264642442e-15,
+          -2.1452904951981592e-15,
+          1.0,
+          -33.60742801535204
+        ],
+        [
+          0.26966804901320385,
+          0.9629533443222535,
+          2.5673874732115562e-15,
+          -402.9714202504712
+        ],
+        [
+          -0.9629533443222535,
+          0.26966804901320385,
+          -1.2125420846055017e-15,
+          -28.933512540262683
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_22",
+      "parent_occurrence_id": "occ_17",
+      "label_id": "0:1:1:57:5",
+      "definition_id": "0:1:1:56",
+      "name": "NAUO5",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.8599638264642442e-15,
+          -2.1452904951981592e-15,
+          1.0,
+          -39.95742801535238
+        ],
+        [
+          0.26966804901320385,
+          0.9629533443222535,
+          2.5673874732115562e-15,
+          -271.56183494618995
+        ],
+        [
+          -0.9629533443222535,
+          0.26966804901320385,
+          -1.2125420846055017e-15,
+          8.230741850055097
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_23",
+      "parent_occurrence_id": "occ_17",
+      "label_id": "0:1:1:57:6",
+      "definition_id": "0:1:1:54",
+      "name": "NAUO6",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.8599638264642442e-15,
+          -2.1452904951981592e-15,
+          1.0,
+          -33.60742801535264
+        ],
+        [
+          0.26966804901320385,
+          0.9629533443222535,
+          2.5673874732115562e-15,
+          -234.8050168106205
+        ],
+        [
+          -0.9629533443222535,
+          0.26966804901320385,
+          -1.2125420846055017e-15,
+          -123.25062322650936
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_24",
+      "parent_occurrence_id": "occ_17",
+      "label_id": "0:1:1:57:7",
+      "definition_id": "0:1:1:54",
+      "name": "NAUO7",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.8178823489017414e-15,
+          -2.2342156488019726e-15,
+          1.0,
+          -33.6074280153521
+        ],
+        [
+          0.25026413513267237,
+          0.9681775987215858,
+          2.618068295704128e-15,
+          -308.4128612763362
+        ],
+        [
+          -0.9681775987215858,
+          0.2502641351326723,
+          -1.2008889202707354e-15,
+          139.70613754165913
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_25",
+      "parent_occurrence_id": "occ_17",
+      "label_id": "0:1:1:57:8",
+      "definition_id": "0:1:1:55",
+      "name": "NAUO8",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -2.6928648817804047e-15,
+          -1.022200825803784e-15,
+          1.0,
+          -30.82930301535265
+        ],
+        [
+          0.7018156594496184,
+          0.7123586036199027,
+          2.6180682957041277e-15,
+          -234.74540455466015
+        ],
+        [
+          -0.7123586036199027,
+          0.7018156594496184,
+          -1.2008889202707354e-15,
+          -123.23646348354177
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_26",
+      "parent_occurrence_id": "occ_17",
+      "label_id": "0:1:1:57:9",
+      "definition_id": "0:1:1:55",
+      "name": "NAUO9",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -2.6928648817804047e-15,
+          -1.022200825803784e-15,
+          1.0,
+          -30.829303015352053
+        ],
+        [
+          0.7018156594496184,
+          0.7123586036199027,
+          2.6180682957041277e-15,
+          -403.0290402797847
+        ],
+        [
+          -0.7123586036199027,
+          0.7018156594496184,
+          -1.2008889202707354e-15,
+          -28.58568854147603
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_27",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:85:7",
+      "definition_id": "0:1:1:69",
+      "name": "NAUO52",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.5293424640325588e-15,
+          -5.31901711863649e-16,
+          1.0,
+          -46.30742801535242
+        ],
+        [
+          0.2696680490132083,
+          0.9629533443222522,
+          9.246113308385446e-16,
+          -271.5618349461897
+        ],
+        [
+          -0.9629533443222522,
+          0.2696680490132083,
+          -1.3292485434491303e-15,
+          8.230741850054372
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_28",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:85:8",
+      "definition_id": "0:1:1:49",
+      "name": "NAUO53",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -8.69888771069049e-16,
+          2.5957312265974507e-15,
+          1.0,
+          107.47662457494617
+        ],
+        [
+          0.7980212846584936,
+          -0.6026292635045262,
+          2.2584533519386423e-15,
+          -310.51177703640144
+        ],
+        [
+          0.6026292635045262,
+          0.7980212846584936,
+          -1.5472283386372663e-15,
+          138.74712284115128
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_29",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:85:9",
+      "definition_id": "0:1:1:65",
+      "name": "NAUO54",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.6397893702475598e-15,
+          1.0,
+          -1.1988636484197866e-16,
+          -38.36992801535237
+        ],
+        [
+          -0.38090238658421677,
+          7.354484465592782e-16,
+          0.9246152561441153,
+          -301.24966669659136
+        ],
+        [
+          0.9246152561441153,
+          -1.470509266106629e-15,
+          0.38090238658421677,
+          26.063895699271406
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_30",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:85:10",
+      "definition_id": "0:1:1:49",
+      "name": "NAUO55",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.047031227863529e-15,
+          1.1995531154749242e-15,
+          -1.0,
+          -36.78242801535262
+        ],
+        [
+          -0.2982601751185788,
+          -0.9544846085392026,
+          -8.326672684688671e-16,
+          -234.74540455465996
+        ],
+        [
+          -0.9544846085392026,
+          0.2982601751185788,
+          1.3571541139412288e-15,
+          -123.23646348354201
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_31",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:85:11",
+      "definition_id": "0:1:1:66",
+      "name": "NAUO56",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -2.754988634734912e-15,
+          6.390872003938046e-16,
+          -1.0,
+          119.49082457494588
+        ],
+        [
+          0.6741353153417469,
+          -0.7386078638960484,
+          -2.3292699639661225e-15,
+          -271.70149231680114
+        ],
+        [
+          -0.7386078638960484,
+          -0.6741353153417469,
+          1.6040250191910922e-15,
+          7.854657721939978
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_32",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:85:12",
+      "definition_id": "0:1:1:49",
+      "name": "NAUO57",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.047031227863529e-15,
+          1.1995531154749242e-15,
+          -1.0,
+          -36.78242801535248
+        ],
+        [
+          -0.2982601751185788,
+          -0.9544846085392026,
+          -8.326672684688671e-16,
+          -140.09462961259425
+        ],
+        [
+          -0.9544846085392026,
+          0.2982601751185788,
+          1.3571541139412288e-15,
+          45.04717224158256
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_33",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:85:13",
+      "definition_id": "0:1:1:65",
+      "name": "NAUO58",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.40607102186511e-15,
+          -1.0,
+          8.912136549698074e-16,
+          -38.36992801535247
+        ],
+        [
+          -0.03812408921752127,
+          -9.441709310050375e-16,
+          -0.9992730126553676,
+          -271.4754428553343
+        ],
+        [
+          0.9992730126553676,
+          1.3710721171326176e-15,
+          -0.03812408921752127,
+          -26.401342503282464
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_34",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:85:14",
+      "definition_id": "0:1:1:49",
+      "name": "NAUO59",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.047031227863529e-15,
+          1.1995531154749242e-15,
+          -1.0,
+          -36.7824280153522
+        ],
+        [
+          -0.2982601751185788,
+          -0.9544846085392026,
+          -8.326672684688671e-16,
+          -308.37826533771886
+        ],
+        [
+          -0.9544846085392026,
+          0.2982601751185788,
+          1.3571541139412288e-15,
+          139.69794718364838
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_35",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:85:15",
+      "definition_id": "0:1:1:49",
+      "name": "NAUO60",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -7.588664686065333e-16,
+          2.484708924134936e-15,
+          1.0,
+          107.47662457494567
+        ],
+        [
+          0.7980212846584954,
+          -0.6026292635045237,
+          2.1029499031361954e-15,
+          -140.80902719759152
+        ],
+        [
+          0.6026292635045237,
+          0.7980212846584954,
+          -1.5255354665659555e-15,
+          46.664942441541044
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_36",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:85:16",
+      "definition_id": "0:1:1:68",
+      "name": "NAUO61",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.4748352044798665e-15,
+          1.076811240683567e-15,
+          -1.0,
+          -56.899228015352435
+        ],
+        [
+          0.49356359455047,
+          -0.8697097091181744,
+          -1.6644381558027457e-15,
+          -258.7492715114608
+        ],
+        [
+          -0.8697097091181744,
+          -0.49356359455047,
+          7.512036700812953e-16,
+          15.501920724971892
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_37",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:85:17",
+      "definition_id": "0:1:1:65",
+      "name": "NAUO62",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.6159295499386884e-15,
+          1.0,
+          6.05434685672607e-16,
+          -38.36992801535237
+        ],
+        [
+          -0.864202843342035,
+          1.091870346440661e-15,
+          0.5031435635676383,
+          -246.0231001675873
+        ],
+        [
+          0.5031435635676383,
+          -1.3362629290465596e-15,
+          0.864202843342035,
+          57.40518395322625
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_38",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:85:18",
+      "definition_id": "0:1:1:49",
+      "name": "NAUO63",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -6.957355036282416e-16,
+          2.7560135707709156e-15,
+          1.0,
+          107.47662457494611
+        ],
+        [
+          0.7469771017589049,
+          -0.6648497645693098,
+          2.3520334637678622e-15,
+          -402.59395743601146
+        ],
+        [
+          0.6648497645693098,
+          0.7469771017589049,
+          -1.5961194437129222e-15,
+          -30.95562699765869
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_39",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:85:19",
+      "definition_id": "0:1:1:49",
+      "name": "NAUO64",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -3.3623925221409196e-17,
+          2.3679946885900377e-15,
+          -1.0,
+          -36.78242801535235
+        ],
+        [
+          -0.2982601751185774,
+          -0.954484608539203,
+          -2.2501858055370624e-15,
+          -403.0290402797847
+        ],
+        [
+          -0.954484608539203,
+          0.2982601751185774,
+          7.38372029601234e-16,
+          -28.58568854147603
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_40",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:85:20",
+      "definition_id": "0:1:1:65",
+      "name": "NAUO65",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.3921932340572953e-15,
+          -1.0,
+          8.27998414085803e-16,
+          -38.36992801535247
+        ],
+        [
+          -0.038124089217520626,
+          -8.804725687806159e-16,
+          -0.9992730126553676,
+          -216.24887632633022
+        ],
+        [
+          0.9992730126553676,
+          1.3596144417842803e-15,
+          -0.038124089217520626,
+          4.939945750672356
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_41",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:85:21",
+      "definition_id": "0:1:1:81",
+      "name": "NAUO66",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          0.020581112716453156,
+          -0.10760159206974369,
+          0.9939810436740779,
+          -231.70402951604476
+        ],
+        [
+          -0.4518398753920807,
+          0.8858681526387088,
+          0.10525370846744724,
+          -273.75794525445684
+        ],
+        [
+          -0.8918616175197931,
+          -0.45128650935357895,
+          -0.030386537651409088,
+          155.67264739675684
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_42",
+      "parent_occurrence_id": "occ_41",
+      "label_id": "0:1:1:81:1",
+      "definition_id": "0:1:1:71",
+      "name": "NAUO12",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -5.11090670818404e-16,
+          1.081401770614471e-15,
+          -1.0,
+          -7.889928015352126
+        ],
+        [
+          0.33367342678503903,
+          -0.9426887313729434,
+          -1.1795258929221398e-15,
+          -271.70149231680125
+        ],
+        [
+          -0.9426887313729435,
+          -0.333673426785039,
+          1.2136995405958193e-16,
+          7.854657721940157
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_43",
+      "parent_occurrence_id": "occ_41",
+      "label_id": "0:1:1:81:2",
+      "definition_id": "0:1:1:74",
+      "name": "NAUO13",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          4.1515285698226204e-16,
+          -5.859151334971497e-16,
+          1.0,
+          75.23557198464786
+        ],
+        [
+          -0.45292626407399184,
+          0.8915479792540482,
+          6.938033196486337e-16,
+          -243.12743448016576
+        ],
+        [
+          -0.8915479792540482,
+          -0.45292626407399195,
+          1.2149133257717107e-16,
+          7.622615164173254
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_44",
+      "parent_occurrence_id": "occ_41",
+      "label_id": "0:1:1:81:3",
+      "definition_id": "0:1:1:80",
+      "name": "NAUO14",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -5.258796528047876e-17,
+          -1.3091345800952879e-15,
+          1.0,
+          -15.573428015352391
+        ],
+        [
+          -0.45367587044689406,
+          0.8911667658604944,
+          1.1378925294986964e-15,
+          -271.5584341893494
+        ],
+        [
+          -0.8911667658604943,
+          -0.4536758704468941,
+          -6.313786559967632e-16,
+          7.846051411844769
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_45",
+      "parent_occurrence_id": "occ_41",
+      "label_id": "0:1:1:81:4",
+      "definition_id": "0:1:1:72",
+      "name": "NAUO15",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          2.79101950169153e-15,
+          -2.112834805801117e-15,
+          1.0,
+          -0.7144280153525244
+        ],
+        [
+          -0.9999936881827187,
+          0.0035529698455376273,
+          2.7849647211265365e-15,
+          -271.7014923168004
+        ],
+        [
+          -0.003552969845537602,
+          -0.9999936881827189,
+          -2.0918240956131743e-15,
+          7.854657721938935
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_46",
+      "parent_occurrence_id": "occ_41",
+      "label_id": "0:1:1:81:5",
+      "definition_id": "0:1:1:79",
+      "name": "NAUO16",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          2.546995291304009e-15,
+          -1.6355018507772673e-15,
+          1.0,
+          5.635571984647527
+        ],
+        [
+          -0.9999670284036887,
+          -0.008120474462531566,
+          2.5351645405858763e-15,
+          -271.7014923168004
+        ],
+        [
+          0.008120474462531588,
+          -0.9999670284036887,
+          -1.6477348857631117e-15,
+          7.854657721938935
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_47",
+      "parent_occurrence_id": "occ_41",
+      "label_id": "0:1:1:81:6",
+      "definition_id": "0:1:1:72",
+      "name": "NAUO17",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          3.026022153077159e-15,
+          3.001203448019682e-15,
+          1.0,
+          76.75557198464745
+        ],
+        [
+          0.00812047446252506,
+          -0.9999670284036889,
+          2.9631836838770844e-15,
+          -271.7014923167993
+        ],
+        [
+          0.9999670284036888,
+          0.008120474462525047,
+          -3.0423566968704344e-15,
+          7.854657721938821
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_48",
+      "parent_occurrence_id": "occ_41",
+      "label_id": "0:1:1:81:7",
+      "definition_id": "0:1:1:58",
+      "name": "NAUO18",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -2.0364062809252948e-16,
+          -1.6717722535972753e-15,
+          1.0,
+          126.92349957494591
+        ],
+        [
+          -0.1996000308141772,
+          0.9798774554499046,
+          1.607545036213348e-15,
+          -271.70149231680114
+        ],
+        [
+          -0.9798774554499046,
+          -0.19960003081417724,
+          -5.23729936908171e-16,
+          7.854657721940072
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_49",
+      "parent_occurrence_id": "occ_41",
+      "label_id": "0:1:1:81:8",
+      "definition_id": "0:1:1:75",
+      "name": "NAUO19",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.1919567488007385e-15,
+          6.83921370283481e-17,
+          1.0,
+          65.96057198464783
+        ],
+        [
+          -0.9960988248200675,
+          -0.0882447233101236,
+          1.1795258929221398e-15,
+          -271.70149231680125
+        ],
+        [
+          0.08824472331012362,
+          -0.9960988248200676,
+          -3.116433330878795e-17,
+          7.8546577219401
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_50",
+      "parent_occurrence_id": "occ_41",
+      "label_id": "0:1:1:81:9",
+      "definition_id": "0:1:1:71",
+      "name": "NAUO20",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0947372717139145e-15,
+          -4.259154909646707e-16,
+          1.0,
+          -23.764928015352154
+        ],
+        [
+          -0.9574594528171759,
+          0.2885678364111883,
+          1.1656481051143253e-15,
+          -271.5618349461898
+        ],
+        [
+          -0.2885678364111884,
+          -0.9574594528171759,
+          -9.01449314919994e-17,
+          8.230741850054443
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_51",
+      "parent_occurrence_id": "occ_41",
+      "label_id": "0:1:1:81:10",
+      "definition_id": "0:1:1:74",
+      "name": "NAUO21",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -3.65345185780227e-16,
+          -6.923320044839708e-16,
+          1.0,
+          75.23557198464786
+        ],
+        [
+          0.5460530153517681,
+          0.83775062185906,
+          7.63192258687706e-16,
+          -300.27555015343654
+        ],
+        [
+          -0.8377506218590602,
+          0.5460530153517681,
+          9.373575696154215e-17,
+          8.08670027970689
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_52",
+      "parent_occurrence_id": "occ_41",
+      "label_id": "0:1:1:81:11",
+      "definition_id": "0:1:1:74",
+      "name": "NAUO22",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          4.1515285698226204e-16,
+          -5.859151334971497e-16,
+          1.0,
+          75.23557198464786
+        ],
+        [
+          -0.45292626407399184,
+          0.8915479792540482,
+          6.938033196486337e-16,
+          -271.46944975903443
+        ],
+        [
+          -0.8915479792540482,
+          -0.45292626407399195,
+          1.2149133257717107e-16,
+          36.42871555857549
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_53",
+      "parent_occurrence_id": "occ_41",
+      "label_id": "0:1:1:81:12",
+      "definition_id": "0:1:1:73",
+      "name": "NAUO23",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.2247040491241982e-16,
+          -6.230032405881287e-16,
+          -1.0,
+          6.785571984647845
+        ],
+        [
+          0.013105837169801142,
+          0.9999141148279079,
+          -6.10536592801747e-16,
+          -271.8030184301375
+        ],
+        [
+          0.999914114827908,
+          -0.01310583716980118,
+          -1.2496077952912468e-16,
+          36.42947736176117
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_54",
+      "parent_occurrence_id": "occ_41",
+      "label_id": "0:1:1:81:13",
+      "definition_id": "0:1:1:73",
+      "name": "NAUO24",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.2247040491241982e-16,
+          -6.230032405881287e-16,
+          -1.0,
+          6.785571984647817
+        ],
+        [
+          0.013105837169801142,
+          0.9999141148279079,
+          -6.10536592801747e-16,
+          -243.12667267697998
+        ],
+        [
+          0.999914114827908,
+          -0.01310583716980118,
+          -1.2496077952912468e-16,
+          7.956183835276278
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_55",
+      "parent_occurrence_id": "occ_41",
+      "label_id": "0:1:1:81:14",
+      "definition_id": "0:1:1:74",
+      "name": "NAUO25",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.1216647630495355e-16,
+          -6.921415902310541e-16,
+          -1.0,
+          7.155571984647878
+        ],
+        [
+          0.0131058371698012,
+          0.9999141148279082,
+          -6.799255318408193e-16,
+          -243.12743448016573
+        ],
+        [
+          0.999914114827908,
+          -0.013105837169801243,
+          -1.1802188562521745e-16,
+          7.622615164173141
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_56",
+      "parent_occurrence_id": "occ_41",
+      "label_id": "0:1:1:81:15",
+      "definition_id": "0:1:1:74",
+      "name": "NAUO26",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.1216647630495355e-16,
+          -6.921415902310541e-16,
+          -1.0,
+          7.1555719846479064
+        ],
+        [
+          0.0131058371698012,
+          0.9999141148279082,
+          -6.799255318408193e-16,
+          -271.93353487456795
+        ],
+        [
+          0.999914114827908,
+          -0.013105837169801243,
+          -1.1802188562521745e-16,
+          -20.71940011469539
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_57",
+      "parent_occurrence_id": "occ_41",
+      "label_id": "0:1:1:81:16",
+      "definition_id": "0:1:1:74",
+      "name": "NAUO27",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          4.1515285698226204e-16,
+          -5.859151334971497e-16,
+          1.0,
+          75.23557198464792
+        ],
+        [
+          -0.45292626407399184,
+          0.8915479792540482,
+          6.938033196486337e-16,
+          -271.933534874568
+        ],
+        [
+          -0.8915479792540482,
+          -0.45292626407399195,
+          1.2149133257717107e-16,
+          -20.71940011469536
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_58",
+      "parent_occurrence_id": "occ_41",
+      "label_id": "0:1:1:81:17",
+      "definition_id": "0:1:1:74",
+      "name": "NAUO28",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.1216647630495355e-16,
+          -6.921415902310541e-16,
+          -1.0,
+          7.155571984647821
+        ],
+        [
+          0.0131058371698012,
+          0.9999141148279082,
+          -6.799255318408193e-16,
+          -271.4694497590344
+        ],
+        [
+          0.999914114827908,
+          -0.013105837169801243,
+          -1.1802188562521745e-16,
+          36.42871555857543
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_59",
+      "parent_occurrence_id": "occ_41",
+      "label_id": "0:1:1:81:18",
+      "definition_id": "0:1:1:73",
+      "name": "NAUO29",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.4961339030710997e-16,
+          -1.4826254338872879e-15,
+          1.0,
+          75.60557198464764
+        ],
+        [
+          -0.4529262640739919,
+          0.8915479792540482,
+          1.3738149222315422e-15,
+          -243.12743448016576
+        ],
+        [
+          -0.8915479792540482,
+          -0.45292626407399195,
+          -5.238258004862011e-16,
+          7.622615164173254
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_60",
+      "parent_occurrence_id": "occ_41",
+      "label_id": "0:1:1:81:19",
+      "definition_id": "0:1:1:74",
+      "name": "NAUO30",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.1216647630495355e-16,
+          -6.921415902310541e-16,
+          -1.0,
+          7.155571984647821
+        ],
+        [
+          0.0131058371698012,
+          0.9999141148279082,
+          -6.799255318408193e-16,
+          -300.2755501534365
+        ],
+        [
+          0.999914114827908,
+          -0.013105837169801243,
+          -1.1802188562521745e-16,
+          8.08670027970689
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_61",
+      "parent_occurrence_id": "occ_41",
+      "label_id": "0:1:1:81:20",
+      "definition_id": "0:1:1:73",
+      "name": "NAUO31",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.169169266580082e-17,
+          -1.5377189361249674e-15,
+          1.0,
+          75.6055719846477
+        ],
+        [
+          -0.45292626407399195,
+          0.8915479792540482,
+          1.3738149222315422e-15,
+          -300.27555015343654
+        ],
+        [
+          -0.891547979254048,
+          -0.452926264073992,
+          -6.799509133241138e-16,
+          8.086700279706918
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_62",
+      "parent_occurrence_id": "occ_41",
+      "label_id": "0:1:1:81:21",
+      "definition_id": "0:1:1:73",
+      "name": "NAUO32",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          2.2899302120846484e-16,
+          -1.5791017101522638e-15,
+          1.0,
+          75.60557198464775
+        ],
+        [
+          -0.452926264073992,
+          0.8915479792540482,
+          1.5104005215586467e-15,
+          -271.93353487456795
+        ],
+        [
+          -0.8915479792540482,
+          -0.45292626407399206,
+          -4.994438082444957e-16,
+          -20.719400114695333
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_63",
+      "parent_occurrence_id": "occ_41",
+      "label_id": "0:1:1:81:22",
+      "definition_id": "0:1:1:73",
+      "name": "NAUO33",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          9.445724072039366e-17,
+          -1.68953930402377e-15,
+          1.0,
+          75.60557198464775
+        ],
+        [
+          -0.45292626407399195,
+          0.8915479792540482,
+          1.5381560971742756e-15,
+          -271.4694497590344
+        ],
+        [
+          -0.891547979254048,
+          -0.452926264073992,
+          -6.659772619382691e-16,
+          36.42871555857545
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_64",
+      "parent_occurrence_id": "occ_41",
+      "label_id": "0:1:1:81:23",
+      "definition_id": "0:1:1:73",
+      "name": "NAUO34",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.9492686286992236e-16,
+          4.89856506225752e-16,
+          -1.0,
+          6.785571984647817
+        ],
+        [
+          -0.09193720780438575,
+          -0.9957648064784842,
+          -5.017065690902715e-16,
+          -300.27555015343654
+        ],
+        [
+          -0.9957648064784843,
+          0.09193720780438577,
+          -1.5608993851867697e-16,
+          8.08670027970686
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_65",
+      "parent_occurrence_id": "occ_41",
+      "label_id": "0:1:1:81:24",
+      "definition_id": "0:1:1:78",
+      "name": "NAUO35",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          -1.3222676413798088e-15,
+          -1.0,
+          1.0132787521969062e-15,
+          91.8252005865958
+        ],
+        [
+          0.008120474462283622,
+          -1.0268702270361808e-15,
+          -0.9999670284036906,
+          -256.6307193843366
+        ],
+        [
+          0.9999670284036907,
+          -1.3219199779531215e-15,
+          0.008120474462283636,
+          46.7741843895753
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_66",
+      "parent_occurrence_id": "occ_65",
+      "label_id": "0:1:1:78:1",
+      "definition_id": "0:1:1:77",
+      "name": "NAUO10",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.3279631355823951e-15,
+          -1.0,
+          9.964879188811128e-16,
+          87.10557198464787
+        ],
+        [
+          0.008120474462283844,
+          -1.0101261974561875e-15,
+          -0.9999670284036906,
+          -271.7014923167644
+        ],
+        [
+          0.9999670284036907,
+          -1.3277516338993135e-15,
+          0.008120474462283858,
+          7.8546577219401215
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_67",
+      "parent_occurrence_id": "occ_65",
+      "label_id": "0:1:1:78:2",
+      "definition_id": "0:1:1:76",
+      "name": "NAUO11",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.38304900806323927,
+          -0.9237280213470676,
+          -9.964879188811128e-16,
+          83.10557198464785
+        ],
+        [
+          -0.007501109807444465,
+          -0.003110539687781616,
+          0.9999670284036906,
+          -266.0451317898367
+        ],
+        [
+          -0.9236975645596481,
+          -0.3830363783259787,
+          -0.008120474462283858,
+          7.808723876219503
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_68",
+      "parent_occurrence_id": "occ_41",
+      "label_id": "0:1:1:81:25",
+      "definition_id": "0:1:1:73",
+      "name": "NAUO36",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.2247040491241982e-16,
+          -6.230032405881287e-16,
+          -1.0,
+          6.7855719846478735
+        ],
+        [
+          0.013105837169801142,
+          0.9999141148279079,
+          -6.10536592801747e-16,
+          -271.59996620346493
+        ],
+        [
+          0.999914114827908,
+          -0.01310583716980118,
+          -1.2496077952912468e-16,
+          -20.720161917881256
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_69",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:85:22",
+      "definition_id": "0:1:1:23",
+      "name": "NAUO67",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.1830388481246412e-15,
+          6.635317111102443e-16,
+          1.0,
+          -316.79433464142784
+        ],
+        [
+          -1.2733550062592468e-16,
+          1.0,
+          -6.635317111102441e-16,
+          -451.96156535155177
+        ],
+        [
+          -1.0,
+          -1.2733550062592387e-16,
+          1.1830388481246412e-15,
+          -16.666083943997663
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_70",
+      "parent_occurrence_id": "occ_69",
+      "label_id": "0:1:1:23:1",
+      "definition_id": "0:1:1:22",
+      "name": "NAUO37",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.1830388481246412e-15,
+          6.635317111102443e-16,
+          1.0,
+          -108.27440663329949
+        ],
+        [
+          -1.2733550062592485e-16,
+          1.0,
+          -6.635317111102441e-16,
+          -457.0683715577597
+        ],
+        [
+          -1.0,
+          -1.2733550062592404e-16,
+          1.1830388481246412e-15,
+          122.53074185005455
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_71",
+      "parent_occurrence_id": "occ_69",
+      "label_id": "0:1:1:23:2",
+      "definition_id": "0:1:1:21",
+      "name": "NAUO38",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.1830388481246412e-15,
+          6.635317111102443e-16,
+          1.0,
+          -108.19433464142799
+        ],
+        [
+          -1.2733550062592485e-16,
+          1.0,
+          -6.635317111102441e-16,
+          -457.06837155775975
+        ],
+        [
+          -1.0,
+          -1.2733550062592404e-16,
+          1.1830388481246412e-15,
+          122.53074185005458
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_72",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:85:23",
+      "definition_id": "0:1:1:52",
+      "name": "NAUO68",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.1662113843776262e-16,
+          3.737790652375776e-17,
+          1.0,
+          15.505665358572543
+        ],
+        [
+          0.30521376898042535,
+          0.9522838627346175,
+          -2.0525394103462423e-32,
+          -126.86837155776007
+        ],
+        [
+          -0.9522838627346175,
+          0.30521376898042535,
+          -1.2246467991473527e-16,
+          -144.16925814994576
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_73",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:85:24",
+      "definition_id": "0:1:1:23",
+      "name": "NAUO69",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.1218065081672728e-15,
+          6.635317111102443e-16,
+          1.0,
+          -111.86729351580848
+        ],
+        [
+          -1.2733550062592468e-16,
+          1.0,
+          -6.635317111102441e-16,
+          -451.96156535155194
+        ],
+        [
+          -1.0,
+          -1.2733550062592391e-16,
+          1.1218065081672728e-15,
+          -16.666083943997442
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_74",
+      "parent_occurrence_id": "occ_73",
+      "label_id": "0:1:1:23:1",
+      "definition_id": "0:1:1:22",
+      "name": "NAUO37",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.1218065081672728e-15,
+          6.635317111102443e-16,
+          1.0,
+          96.65263449231986
+        ],
+        [
+          -1.2733550062592485e-16,
+          1.0,
+          -6.635317111102441e-16,
+          -457.06837155775986
+        ],
+        [
+          -1.0,
+          -1.2733550062592409e-16,
+          1.1218065081672728e-15,
+          122.53074185005474
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_75",
+      "parent_occurrence_id": "occ_73",
+      "label_id": "0:1:1:23:2",
+      "definition_id": "0:1:1:21",
+      "name": "NAUO38",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.1218065081672728e-15,
+          6.635317111102443e-16,
+          1.0,
+          96.73270648419137
+        ],
+        [
+          -1.2733550062592485e-16,
+          1.0,
+          -6.635317111102441e-16,
+          -457.0683715577599
+        ],
+        [
+          -1.0,
+          -1.2733550062592409e-16,
+          1.1218065081672728e-15,
+          122.53074185005477
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_76",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:85:25",
+      "definition_id": "0:1:1:84",
+      "name": "NAUO70",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.7100422613590235,
+          -0.7041590637662519,
+          3.4417672460711833e-16,
+          42.13628628628687
+        ],
+        [
+          -0.7041545243155317,
+          0.7100376839815237,
+          0.0035907119240501297,
+          -272.0683026188823
+        ],
+        [
+          -0.002528432346693701,
+          0.0025495572144411216,
+          -0.9999935533731599,
+          149.27920755736776
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_77",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:85:26",
+      "definition_id": "0:1:1:67",
+      "name": "NAUO71",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.9420243361759773,
+          -0.33554455747666273,
+          -3.659507836979085e-17,
+          42.13628628628686
+        ],
+        [
+          -0.3355423943461124,
+          0.9420182632966075,
+          0.003590711924050754,
+          -272.0748556681437
+        ],
+        [
+          -0.001204843843581752,
+          0.0033825380166530904,
+          -0.9999935533731598,
+          151.10419579227357
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_78",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:85:27",
+      "definition_id": "0:1:1:50",
+      "name": "NAUO72",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          2.987078096062637e-33,
+          -1.0,
+          -1.2246467991473532e-16,
+          -182.49433464142743
+        ],
+        [
+          -1.0,
+          9.207945546256605e-33,
+          -9.957992501029596e-17,
+          -431.66837155776
+        ],
+        [
+          9.957992501029596e-17,
+          1.2246467991473532e-16,
+          -1.0,
+          160.63074185005445
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_79",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:85:28",
+      "definition_id": "0:1:1:62",
+      "name": "NAUO73",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          -2.284020274418901e-15,
+          -2.235220390345756e-17,
+          113.95840193084837
+        ],
+        [
+          -2.283763456123466e-15,
+          0.9999670284036887,
+          -0.008120474462531252,
+          -354.33385636188416
+        ],
+        [
+          4.089879522593608e-17,
+          -0.008120474462531252,
+          -0.9999670284036887,
+          -87.24904963866474
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_80",
+      "parent_occurrence_id": "occ_79",
+      "label_id": "0:1:1:62:1",
+      "definition_id": "0:1:1:59",
+      "name": "NAUO39",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          -2.284020274418901e-15,
+          -2.235220390345756e-17,
+          41.195571984647515
+        ],
+        [
+          -2.283763456123466e-15,
+          0.9999670284036887,
+          -0.008120474462531252,
+          -272.59214254500154
+        ],
+        [
+          4.089879522593608e-17,
+          -0.008120474462531252,
+          -0.9999670284036887,
+          -118.64283341691024
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_81",
+      "parent_occurrence_id": "occ_79",
+      "label_id": "0:1:1:62:2",
+      "definition_id": "0:1:1:58",
+      "name": "NAUO40",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.0003298027770843354,
+          0.001063154942595638,
+          0.9999993804656563,
+          -2.017466439612832
+        ],
+        [
+          -0.30402888097619496,
+          0.9526621649597332,
+          -0.0011130977481628762,
+          -272.67394736946284
+        ],
+        [
+          -0.9526627581481765,
+          -0.30402905972259026,
+          9.039179874767392e-06,
+          -134.63993794379192
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_82",
+      "parent_occurrence_id": "occ_79",
+      "label_id": "0:1:1:62:3",
+      "definition_id": "0:1:1:61",
+      "name": "NAUO41",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.0009805381511740427,
+          -0.0005268901572721474,
+          -0.9999993804656563,
+          41.08697859229822
+        ],
+        [
+          -0.8846943977802039,
+          -0.4661701229698507,
+          0.001113097748162878,
+          -272.72192685988864
+        ],
+        [
+          -0.46617042064169706,
+          0.8846949411164488,
+          -9.03917987476581e-06,
+          -134.63954831471855
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_83",
+      "parent_occurrence_id": "occ_79",
+      "label_id": "0:1:1:62:4",
+      "definition_id": "0:1:1:60",
+      "name": "NAUO42",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -6.44182505066172e-06,
+          0.0011131158100697704,
+          -0.9999993804656563,
+          78.76229023269693
+        ],
+        [
+          0.002333428676943418,
+          0.9999966580564223,
+          0.0011130977481625152,
+          -272.7638631904179
+        ],
+        [
+          0.9999972775308504,
+          -0.0023334200609232566,
+          -9.039179874421767e-06,
+          -134.63920776058885
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_84",
+      "parent_occurrence_id": "occ_79",
+      "label_id": "0:1:1:62:5",
+      "definition_id": "0:1:1:58",
+      "name": "NAUO43",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.00022966324040373388,
+          0.0010891846031528972,
+          0.9999993804656563,
+          84.52266661514876
+        ],
+        [
+          -0.21426003078013942,
+          0.9767760235711649,
+          -0.0011130977481628777,
+          -272.77027505637085
+        ],
+        [
+          -0.9767766307938012,
+          -0.2142601536763276,
+          9.039179874766016e-06,
+          -134.6391556914793
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_85",
+      "parent_occurrence_id": "occ_79",
+      "label_id": "0:1:1:62:6",
+      "definition_id": "0:1:1:60",
+      "name": "NAUO44",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.0005635585609950153,
+          -0.0009599323163987657,
+          0.9999993804656563,
+          3.607972825718079
+        ],
+        [
+          -0.4992609155029159,
+          -0.8664509791468837,
+          -0.001113097748162607,
+          -272.68020903712073
+        ],
+        [
+          0.8664515108492447,
+          -0.49926123348939755,
+          9.039179874657249e-06,
+          -134.63988709440312
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_86",
+      "parent_occurrence_id": "occ_79",
+      "label_id": "0:1:1:62:7",
+      "definition_id": "0:1:1:63",
+      "name": "NAUO45",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          -2.284020274418901e-15,
+          -2.235220390345756e-17,
+          113.95840193084837
+        ],
+        [
+          -2.283763456123466e-15,
+          0.9999670284036887,
+          -0.008120474462531252,
+          -354.33385636188416
+        ],
+        [
+          4.089879522593608e-17,
+          -0.008120474462531252,
+          -0.9999670284036887,
+          -87.24904963866474
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_87",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:85:29",
+      "definition_id": "0:1:1:53",
+      "name": "NAUO74",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0737790194459107e-15,
+          -4.62178007988736e-16,
+          -1.0,
+          -118.99433464142786
+        ],
+        [
+          2.106022274728101e-16,
+          1.0,
+          -4.621780079887363e-16,
+          -271.5618349462122
+        ],
+        [
+          1.0,
+          -2.1060222747281058e-16,
+          -1.0737790194459105e-15,
+          8.230741850073029
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_88",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:85:30",
+      "definition_id": "0:1:1:53",
+      "name": "NAUO75",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          8.767246440493996e-16,
+          2.4946583427180585e-16,
+          1.0,
+          147.53270648419158
+        ],
+        [
+          0.9630574919642426,
+          -0.2692958729196251,
+          -7.771561172376095e-16,
+          -271.5618349461898
+        ],
+        [
+          0.2692958729196251,
+          0.9630574919642426,
+          -4.763482690140034e-16,
+          8.23074185005273
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_89",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:85:31",
+      "definition_id": "0:1:1:82",
+      "name": "NAUO76",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.9935939332667403,
+          0.1130092729625698,
+          -2.8744514416792515e-16,
+          -26.814000364000723
+        ],
+        [
+          -0.11300919201517813,
+          0.9935932215655219,
+          0.0011969039746807502,
+          -271.3753891590152
+        ],
+        [
+          0.00013526124798496721,
+          -0.001189236527945609,
+          0.9999992837101812,
+          164.00401821096006
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_90",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:85:32",
+      "definition_id": "0:1:1:64",
+      "name": "NAUO77",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          5.965118321120137e-32,
+          -1.2246467991473527e-16,
+          1.0,
+          198.33270648419153
+        ],
+        [
+          -1.0,
+          -6.546914373228744e-16,
+          -2.0525394103462423e-32,
+          -279.2683715577602
+        ],
+        [
+          6.546914373228744e-16,
+          -1.0,
+          -1.2246467991473527e-16,
+          8.230741850054331
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_91",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:85:33",
+      "definition_id": "0:1:1:64",
+      "name": "NAUO78",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          5.965118321120137e-32,
+          -1.2246467991473527e-16,
+          1.0,
+          -182.49433464142746
+        ],
+        [
+          -1.0,
+          -6.546914373228744e-16,
+          -2.0525394103462423e-32,
+          -279.26837155776013
+        ],
+        [
+          6.546914373228744e-16,
+          -1.0,
+          -1.2246467991473527e-16,
+          8.230741850054384
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_92",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:85:34",
+      "definition_id": "0:1:1:52",
+      "name": "NAUO79",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.1017756609762804e-16,
+          5.346495820087555e-17,
+          1.0,
+          15.505665358572543
+        ],
+        [
+          0.4365745146935422,
+          0.899668101646434,
+          -2.0525394103462423e-32,
+          -431.6683715577601
+        ],
+        [
+          -0.899668101646434,
+          0.4365745146935422,
+          -1.2246467991473527e-16,
+          -144.1692581499457
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_93",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:85:35",
+      "definition_id": "0:1:1:52",
+      "name": "NAUO80",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0254496746321454e-16,
+          6.694869285196562e-17,
+          1.0,
+          15.505665358572584
+        ],
+        [
+          0.5466775636745054,
+          0.8373432040536946,
+          -2.0525394103462423e-32,
+          -431.66837155776
+        ],
+        [
+          -0.8373432040536946,
+          0.5466775636745054,
+          -1.2246467991473527e-16,
+          160.63074185005442
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_94",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:85:36",
+      "definition_id": "0:1:1:50",
+      "name": "NAUO81",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          2.987078096062637e-33,
+          -1.0,
+          -1.2246467991473532e-16,
+          -182.49433464142749
+        ],
+        [
+          -1.0,
+          9.207945546256605e-33,
+          -9.957992501029596e-17,
+          -126.8683715577601
+        ],
+        [
+          9.957992501029596e-17,
+          1.2246467991473532e-16,
+          -1.0,
+          -144.16925814994568
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_95",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:85:37",
+      "definition_id": "0:1:1:52",
+      "name": "NAUO82",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0499972043637377e-16,
+          -6.302901343747907e-17,
+          1.0,
+          15.505665358572584
+        ],
+        [
+          -0.5146709523216191,
+          -0.8573877832325102,
+          -2.0525394103462423e-32,
+          -126.86837155776001
+        ],
+        [
+          0.8573877832325102,
+          -0.5146709523216191,
+          -1.2246467991473527e-16,
+          160.63074185005425
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_96",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:85:38",
+      "definition_id": "0:1:1:50",
+      "name": "NAUO83",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          4.690997416412127e-17,
+          1.0,
+          -1.1312405646254051e-16,
+          211.03270648419155
+        ],
+        [
+          0.9237280213470682,
+          4.0191043779389805e-33,
+          0.38304900806323766,
+          -431.66837155776
+        ],
+        [
+          0.38304900806323766,
+          -1.2246467991473535e-16,
+          -0.9237280213470682,
+          160.63074185005436
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_97",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:85:39",
+      "definition_id": "0:1:1:50",
+      "name": "NAUO84",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          4.690997416412127e-17,
+          1.0,
+          -1.1312405646254051e-16,
+          211.03270648419155
+        ],
+        [
+          0.9237280213470682,
+          4.0191043779389805e-33,
+          0.38304900806323766,
+          -126.86837155776004
+        ],
+        [
+          0.38304900806323766,
+          -1.2246467991473535e-16,
+          -0.9237280213470682,
+          160.63074185005416
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_98",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:85:40",
+      "definition_id": "0:1:1:50",
+      "name": "NAUO85",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          4.690997416412127e-17,
+          1.0,
+          -1.1312405646254051e-16,
+          211.0327064841915
+        ],
+        [
+          0.9237280213470682,
+          4.0191043779389805e-33,
+          0.38304900806323766,
+          -126.86837155776007
+        ],
+        [
+          0.38304900806323766,
+          -1.2246467991473535e-16,
+          -0.9237280213470682,
+          -144.16925814994576
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_99",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:85:41",
+      "definition_id": "0:1:1:50",
+      "name": "NAUO86",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          2.987078096062637e-33,
+          -1.0,
+          -1.2246467991473532e-16,
+          -182.49433464142743
+        ],
+        [
+          -1.0,
+          9.207945546256605e-33,
+          -9.957992501029596e-17,
+          -126.86837155776007
+        ],
+        [
+          9.957992501029596e-17,
+          1.2246467991473532e-16,
+          -1.0,
+          160.63074185005425
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_100",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:85:42",
+      "definition_id": "0:1:1:50",
+      "name": "NAUO87",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          4.690997416412127e-17,
+          1.0,
+          -1.1312405646254051e-16,
+          211.0327064841915
+        ],
+        [
+          0.9237280213470682,
+          4.0191043779389805e-33,
+          0.38304900806323766,
+          -431.6683715577601
+        ],
+        [
+          0.38304900806323766,
+          -1.2246467991473535e-16,
+          -0.9237280213470682,
+          -144.16925814994573
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_101",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:85:43",
+      "definition_id": "0:1:1:50",
+      "name": "NAUO88",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          2.987078096062637e-33,
+          -1.0,
+          -1.2246467991473532e-16,
+          -182.49433464142749
+        ],
+        [
+          -1.0,
+          9.207945546256605e-33,
+          -9.957992501029596e-17,
+          -431.6683715577601
+        ],
+        [
+          9.957992501029596e-17,
+          1.2246467991473532e-16,
+          -1.0,
+          -144.16925814994562
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_102",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:86:2",
+      "definition_id": "0:1:1:48",
+      "name": "NAUO170",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_103",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:1",
+      "definition_id": "0:1:1:31",
+      "name": "NAUO116",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -2.2204460492503126e-16,
+          2.198922010061991e-32,
+          -1.0,
+          -18.97507500947604
+        ],
+        [
+          1.1991659011195992e-17,
+          -1.0,
+          -2.4651903288156613e-32,
+          6.173023546784557
+        ],
+        [
+          -1.0,
+          -1.1991659011195992e-17,
+          2.2204460492503126e-16,
+          -101.5870000000014
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_104",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:2",
+      "definition_id": "0:1:1:6",
+      "name": "NAUO117",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          8.223000000000063
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -39.246976453215424
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          53.01300000000003
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_105",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:3",
+      "definition_id": "0:1:1:13",
+      "name": "NAUO118",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -3.983673497353345e-15,
+          1.6653345369377486e-16,
+          1.0,
+          -72.9971125142139
+        ],
+        [
+          -3.421514306926742e-16,
+          -1.0,
+          1.665334536937735e-16,
+          -9.701976453215423
+        ],
+        [
+          1.0,
+          -3.4215143069267355e-16,
+          3.983673497353345e-15,
+          -155.0667000000017
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_106",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:4",
+      "definition_id": "0:1:1:13",
+      "name": "NAUO119",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -3.9836734973533445e-15,
+          -3.885780586188032e-16,
+          1.0,
+          -17.197075009475398
+        ],
+        [
+          -3.421514306926738e-16,
+          -1.0,
+          -3.885780586188046e-16,
+          -9.701976453215405
+        ],
+        [
+          1.0,
+          -3.4215143069267533e-16,
+          3.9836734973533445e-15,
+          -155.06670000000148
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_107",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:5",
+      "definition_id": "0:1:1:13",
+      "name": "NAUO120",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -3.768686589505665e-15,
+          1.6653345369377476e-16,
+          1.0,
+          94.4030000000016
+        ],
+        [
+          -3.421514306926744e-16,
+          -1.0,
+          1.6653345369377348e-16,
+          -9.701976453215401
+        ],
+        [
+          1.0,
+          -3.4215143069267375e-16,
+          3.768686589505665e-15,
+          -155.06670000000102
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_108",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:6",
+      "definition_id": "0:1:1:25",
+      "name": "NAUO121",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.47528143507517e-16,
+          -1.3123807195226456e-33,
+          -1.0,
+          134.025000000001
+        ],
+        [
+          -1.1991659011195995e-17,
+          1.0,
+          4.567264719742865e-34,
+          -18.396976453215405
+        ],
+        [
+          1.0,
+          1.1991659011195995e-17,
+          -1.47528143507517e-16,
+          -109.48700000000146
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_109",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:7",
+      "definition_id": "0:1:1:31",
+      "name": "NAUO122",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -2.2204460492503126e-16,
+          2.198922010061991e-32,
+          -1.0,
+          92.625000000001
+        ],
+        [
+          1.1991659011195992e-17,
+          -1.0,
+          -2.4651903288156613e-32,
+          6.173023546784551
+        ],
+        [
+          -1.0,
+          -1.1991659011195992e-17,
+          2.2204460492503126e-16,
+          -101.58700000000142
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_110",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:8",
+      "definition_id": "0:1:1:31",
+      "name": "NAUO123",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -2.2204460492503126e-16,
+          2.198922010061991e-32,
+          -1.0,
+          36.82496249526248
+        ],
+        [
+          1.1991659011195992e-17,
+          -1.0,
+          -2.4651903288156613e-32,
+          6.1730235467845604
+        ],
+        [
+          -1.0,
+          -1.1991659011195992e-17,
+          2.2204460492503126e-16,
+          -101.5870000000014
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_111",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:9",
+      "definition_id": "0:1:1:31",
+      "name": "NAUO124",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -2.2204460492503126e-16,
+          2.198922010061991e-32,
+          -1.0,
+          -74.77511251421456
+        ],
+        [
+          1.1991659011195992e-17,
+          -1.0,
+          -2.4651903288156613e-32,
+          6.173023546784557
+        ],
+        [
+          -1.0,
+          -1.1991659011195992e-17,
+          2.2204460492503126e-16,
+          -101.58700000000138
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_112",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:10",
+      "definition_id": "0:1:1:13",
+      "name": "NAUO125",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -3.973575189030487e-15,
+          1.5770992292207345e-30,
+          -1.0,
+          38.60296249526313
+        ],
+        [
+          -1.3220690492321898e-16,
+          1.0,
+          2.10243330644215e-30,
+          -9.70197645321544
+        ],
+        [
+          1.0,
+          1.3220690492321898e-16,
+          -3.973575189030487e-15,
+          -155.06670000000125
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_113",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:11",
+      "definition_id": "0:1:1:13",
+      "name": "NAUO126",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -3.658170920671066e-15,
+          1.6653345369377474e-16,
+          1.0,
+          132.5250000000016
+        ],
+        [
+          -3.4215143069267415e-16,
+          -1.0,
+          1.6653345369377348e-16,
+          -18.396976453215373
+        ],
+        [
+          1.0,
+          -3.4215143069267355e-16,
+          3.658170920671066e-15,
+          -154.28700000000094
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_114",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:12",
+      "definition_id": "0:1:1:46",
+      "name": "NAUO127",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.3526046193995768e-16,
+          1.0179494176689013e-16,
+          1.0,
+          -88.15380845167005
+        ],
+        [
+          -2.2204460492502657e-16,
+          1.0,
+          -1.0179494176689011e-16,
+          -45.89697645321548
+        ],
+        [
+          -1.0,
+          -2.2204460492502655e-16,
+          1.352604619399577e-16,
+          133.290061543301
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_115",
+      "parent_occurrence_id": "occ_114",
+      "label_id": "0:1:1:46:1",
+      "definition_id": "0:1:1:45",
+      "name": "NAUO89",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.3526046193995768e-16,
+          -1.0,
+          1.0179494176689016e-16,
+          -99.15380845167006
+        ],
+        [
+          -2.2204460492502662e-16,
+          1.0179494176689013e-16,
+          1.0,
+          -37.89697645321548
+        ],
+        [
+          -1.0,
+          -1.352604619399577e-16,
+          -2.220446049250266e-16,
+          128.29006154330096
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_116",
+      "parent_occurrence_id": "occ_114",
+      "label_id": "0:1:1:46:2",
+      "definition_id": "0:1:1:44",
+      "name": "NAUO90",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.3526046193995768e-16,
+          1.0179494176689011e-16,
+          1.0,
+          -88.15380845167005
+        ],
+        [
+          -2.2204460492502653e-16,
+          1.0,
+          -1.0179494176689008e-16,
+          -45.89697645321548
+        ],
+        [
+          -1.0,
+          -2.220446049250265e-16,
+          1.352604619399577e-16,
+          133.290061543301
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_117",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:13",
+      "definition_id": "0:1:1:1",
+      "name": "NAUO128",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.2696407937514242e-15,
+          9.846440222481584e-15,
+          1.0,
+          38.602962495263
+        ],
+        [
+          -1.0,
+          1.1992049873962247e-17,
+          1.269640793751424e-15,
+          -9.701976453215401
+        ],
+        [
+          -1.1992049873949746e-17,
+          -1.0,
+          9.846440222481584e-15,
+          -50.53859996356367
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_118",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:14",
+      "definition_id": "0:1:1:5",
+      "name": "NAUO129",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          5.5511151231256416e-17,
+          4.1312773232101946e-15,
+          135.52500000000143
+        ],
+        [
+          5.551115123125783e-17,
+          1.0,
+          3.421514306926742e-16,
+          -7.896976453215395
+        ],
+        [
+          -4.1312773232101946e-15,
+          3.4215143069267444e-16,
+          -1.0,
+          -100.72802500000095
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_119",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:15",
+      "definition_id": "0:1:1:10",
+      "name": "NAUO130",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -4.229240414525069e-15,
+          1.0179494176688882e-16,
+          -1.0,
+          117.27499999999996
+        ],
+        [
+          1.1102230246251686e-16,
+          1.0,
+          1.0179494176688835e-16,
+          -8.93697645321544
+        ],
+        [
+          1.0,
+          -1.1102230246251644e-16,
+          -4.229240414525069e-15,
+          28.513000000000545
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_120",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:16",
+      "definition_id": "0:1:1:33",
+      "name": "NAUO131",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          4.106768093994905e-15,
+          -1.0,
+          2.0115115794670586e-16,
+          8.157999999999822
+        ],
+        [
+          -5.665538892222076e-16,
+          2.0115115794670354e-16,
+          1.0,
+          -28.1469764532154
+        ],
+        [
+          -1.0,
+          -4.106768093994905e-15,
+          -5.665538892222068e-16,
+          53.01300000000008
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_121",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:17",
+      "definition_id": "0:1:1:28",
+      "name": "NAUO132",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          -4.520637533849257e-15,
+          2.0358988353378133e-16,
+          95.02500000000033
+        ],
+        [
+          2.0358988353377933e-16,
+          4.440892098500537e-16,
+          1.0,
+          -40.89697645321547
+        ],
+        [
+          -4.520637533849257e-15,
+          1.0,
+          -4.4408920985005276e-16,
+          -53.15899999999953
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_122",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:18",
+      "definition_id": "0:1:1:10",
+      "name": "NAUO133",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -4.229240414525069e-15,
+          1.0179494176688877e-16,
+          -1.0,
+          117.27499999999996
+        ],
+        [
+          1.1102230246251686e-16,
+          1.0,
+          1.017949417668883e-16,
+          -39.91697645321544
+        ],
+        [
+          1.0,
+          -1.1102230246251644e-16,
+          -4.229240414525069e-15,
+          28.513000000000538
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_123",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:19",
+      "definition_id": "0:1:1:3",
+      "name": "NAUO134",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          2.2783895276671277e-32,
+          -9.413312474910376e-33,
+          1.0,
+          1.0120976973221125e-29
+        ],
+        [
+          -7.395570986446994e-32,
+          1.0,
+          9.413312474910376e-33,
+          60.96097645321497
+        ],
+        [
+          -1.0,
+          -7.395570986446994e-32,
+          2.2783895276671277e-32,
+          -7.893190747297309e-13
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_124",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:20",
+      "definition_id": "0:1:1:7",
+      "name": "NAUO135",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          -1.2137927594779177e-16,
+          3.600277058649506e-17,
+          -1.6249999999999907
+        ],
+        [
+          1.2157069389292796e-16,
+          -0.9999856067758228,
+          0.005365281091390379,
+          98.16251729189231
+        ],
+        [
+          3.535101845641766e-17,
+          0.005365281091390379,
+          0.9999856067758228,
+          -17.799645140192332
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_125",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:21",
+      "definition_id": "0:1:1:10",
+      "name": "NAUO136",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -4.229240414525069e-15,
+          1.0179494176688882e-16,
+          -1.0,
+          117.27499999999995
+        ],
+        [
+          1.1102230246251686e-16,
+          1.0,
+          1.0179494176688835e-16,
+          -24.91697645321544
+        ],
+        [
+          1.0,
+          -1.1102230246251644e-16,
+          -4.229240414525069e-15,
+          28.51300000000055
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_126",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:22",
+      "definition_id": "0:1:1:42",
+      "name": "NAUO137",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          9.453299041341195e-15,
+          6.529980506630958e-10,
+          1.0,
+          -72.99711251421532
+        ],
+        [
+          5.554952386082446e-16,
+          -1.0,
+          6.529980506630958e-10,
+          -9.701976453215627
+        ],
+        [
+          1.0,
+          5.554952324352587e-16,
+          -9.453299041703933e-15,
+          -83.68700000000071
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_127",
+      "parent_occurrence_id": "occ_126",
+      "label_id": "0:1:1:42:1",
+      "definition_id": "0:1:1:41",
+      "name": "NAUO95",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          9.453299041212632e-15,
+          6.529979396407935e-10,
+          1.0,
+          -72.99711251421532
+        ],
+        [
+          5.55494919609911e-16,
+          -1.0,
+          6.529979396407935e-10,
+          -9.701976453215627
+        ],
+        [
+          1.0,
+          5.554949134369262e-16,
+          -9.453299041575369e-15,
+          -83.68700000000071
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_128",
+      "parent_occurrence_id": "occ_127",
+      "label_id": "0:1:1:41:1",
+      "definition_id": "0:1:1:37",
+      "name": "NAUO91",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0506630961276804e-15,
+          1.0,
+          6.529885467009586e-10,
+          -72.99711251421532
+        ],
+        [
+          1.0,
+          1.0506630965412707e-15,
+          -5.550681943354853e-16,
+          -9.701976453215627
+        ],
+        [
+          -5.550681950215561e-16,
+          6.529885467009587e-10,
+          -1.0,
+          -83.68700000000071
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_129",
+      "parent_occurrence_id": "occ_127",
+      "label_id": "0:1:1:41:2",
+      "definition_id": "0:1:1:40",
+      "name": "NAUO92",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0506630961276804e-15,
+          1.0,
+          6.529885467009586e-10,
+          -72.99711251421532
+        ],
+        [
+          1.0,
+          1.0506630965412707e-15,
+          -5.550681943354853e-16,
+          -9.701976453215627
+        ],
+        [
+          -5.550681950215561e-16,
+          6.529885467009587e-10,
+          -1.0,
+          -83.68700000000071
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_130",
+      "parent_occurrence_id": "occ_127",
+      "label_id": "0:1:1:41:3",
+      "definition_id": "0:1:1:38",
+      "name": "NAUO93",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0506630961276804e-15,
+          1.0,
+          6.529885467009586e-10,
+          -72.99711251421532
+        ],
+        [
+          1.0,
+          1.0506630965412707e-15,
+          -5.550681943354853e-16,
+          -9.701976453215627
+        ],
+        [
+          -5.550681950215561e-16,
+          6.529885467009587e-10,
+          -1.0,
+          -83.68700000000071
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_131",
+      "parent_occurrence_id": "occ_127",
+      "label_id": "0:1:1:41:4",
+      "definition_id": "0:1:1:39",
+      "name": "NAUO94",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          9.453299041084068e-15,
+          6.529978286184911e-10,
+          1.0,
+          -145.99711251421562
+        ],
+        [
+          5.554946006115775e-16,
+          -1.0,
+          6.529978286184911e-10,
+          -9.701976500884484
+        ],
+        [
+          1.0,
+          5.554945944385938e-16,
+          -9.453299041446805e-15,
+          -112.62774000000002
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_132",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:23",
+      "definition_id": "0:1:1:1",
+      "name": "NAUO138",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.2696407937514242e-15,
+          9.846440222481584e-15,
+          1.0,
+          -17.19707500947551
+        ],
+        [
+          -1.0,
+          1.1991668375201128e-17,
+          1.269640793751424e-15,
+          -9.701976453215472
+        ],
+        [
+          -1.1991668375188626e-17,
+          -1.0,
+          9.846440222481584e-15,
+          -50.53859996356423
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_133",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:24",
+      "definition_id": "0:1:1:1",
+      "name": "NAUO139",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.2696407937514244e-15,
+          9.846440222481582e-15,
+          1.0,
+          94.40300000000151
+        ],
+        [
+          -1.0,
+          1.1991697897272378e-17,
+          1.2696407937514242e-15,
+          -9.701976453215332
+        ],
+        [
+          -1.1991697897259876e-17,
+          -1.0,
+          9.846440222481582e-15,
+          -50.53859996356312
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_134",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:25",
+      "definition_id": "0:1:1:4",
+      "name": "NAUO140",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0047518372857667e-14,
+          0.0,
+          -1.0,
+          248.706479506684
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          35.0
+        ],
+        [
+          -1.0,
+          0.0,
+          -1.0047518372857667e-14,
+          -29.999999999997492
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_135",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:26",
+      "definition_id": "0:1:1:26",
+      "name": "NAUO141",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0047518372857667e-14,
+          -6.618434684054067e-33,
+          -1.0,
+          286.3664795066844
+        ],
+        [
+          -6.618434684054e-33,
+          -1.0,
+          6.618434684054e-33,
+          4.999999999999994
+        ],
+        [
+          -1.0,
+          6.618434684053933e-33,
+          -1.0047518372857667e-14,
+          -88.68839877593985
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_136",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:27",
+      "definition_id": "0:1:1:29",
+      "name": "NAUO142",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -72.99711251421455
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -9.70197645321544
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -185.16670000000138
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_137",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:28",
+      "definition_id": "0:1:1:29",
+      "name": "NAUO143",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          38.602962495262474
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -9.701976453215437
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -185.1667000000014
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_138",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:29",
+      "definition_id": "0:1:1:29",
+      "name": "NAUO144",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -17.19707500947605
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -9.701976453215444
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -185.1667000000014
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_139",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:30",
+      "definition_id": "0:1:1:36",
+      "name": "NAUO145",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          94.40300000000099
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -9.70197645321545
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -185.1667000000014
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_140",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:31",
+      "definition_id": "0:1:1:43",
+      "name": "NAUO146",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          1.6653345369377348e-16,
+          -1.232595164407831e-31,
+          -51.74799999999991
+        ],
+        [
+          1.6023737137301798e-31,
+          -2.2204460492503106e-16,
+          1.0,
+          55.67726845321503
+        ],
+        [
+          1.6653345369377348e-16,
+          -1.0,
+          -2.2204460492503106e-16,
+          130.38699999999935
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_141",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:32",
+      "definition_id": "0:1:1:2",
+      "name": "NAUO147",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          1.2325951644078312e-32,
+          2.2204460492503126e-16,
+          -11.747999999999939
+        ],
+        [
+          -1.2325951644078312e-32,
+          -1.0,
+          2.7369110631344077e-48,
+          57.19641959321502
+        ],
+        [
+          2.2204460492503126e-16,
+          -6.07716335728627e-64,
+          1.0,
+          130.38699999999926
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_142",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:33",
+      "definition_id": "0:1:1:11",
+      "name": "NAUO148",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.8601473997242593e-31,
+          -4.0135671048883035e-47,
+          -1.0,
+          218.2520000000001
+        ],
+        [
+          -1.0,
+          2.1576607883242255e-16,
+          -1.8601473997242593e-31,
+          61.38597645321503
+        ],
+        [
+          2.1576607883242255e-16,
+          1.0,
+          0.0,
+          155.38699999999926
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_143",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:34",
+      "definition_id": "0:1:1:12",
+      "name": "NAUO149",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.0,
+          0.0,
+          -1.0,
+          -257.99792919983537
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          -1.0335844641266416e-13
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0,
+          1.290061543297006
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_144",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:35",
+      "definition_id": "0:1:1:30",
+      "name": "NAUO150",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          242.8054795066826
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          4.999999999999985
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0,
+          11.311601224056632
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_145",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:36",
+      "definition_id": "0:1:1:12",
+      "name": "NAUO151",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.0,
+          0.0,
+          -1.0,
+          -257.9979291998355
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          -1.0326796460236694e-13
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0,
+          51.29006154329701
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_146",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:37",
+      "definition_id": "0:1:1:8",
+      "name": "NAUO152",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          1.2325951644078307e-32,
+          1.5238590813246243e-32,
+          68.25200000000007
+        ],
+        [
+          -1.5238590813246238e-32,
+          -5.282063047118696e-16,
+          1.0,
+          63.88197645321505
+        ],
+        [
+          1.2325951644078315e-32,
+          -1.0,
+          -5.282063047118696e-16,
+          130.38699999999992
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_147",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:38",
+      "definition_id": "0:1:1:2",
+      "name": "NAUO153",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          1.2325951644078315e-32,
+          -7.216449660063516e-16,
+          28.252000000000027
+        ],
+        [
+          -1.2325951644078315e-32,
+          -1.0,
+          -1.2316099784104835e-47,
+          57.19641959321502
+        ],
+        [
+          -7.216449660063516e-16,
+          -3.421138828918007e-48,
+          1.0,
+          130.38699999999918
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_148",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:39",
+      "definition_id": "0:1:1:35",
+      "name": "NAUO154",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          9.413312474910376e-33,
+          -9.413312474910376e-33,
+          133.25200000000007
+        ],
+        [
+          9.413312474910378e-33,
+          -2.220446049250313e-16,
+          1.0,
+          67.53597645321504
+        ],
+        [
+          9.413312474910373e-33,
+          -1.0,
+          -2.220446049250313e-16,
+          130.38699999999992
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_149",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:40",
+      "definition_id": "0:1:1:32",
+      "name": "NAUO155",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          1.2137927594779165e-16,
+          1.1351629747575426e-17,
+          64.97177319273324
+        ],
+        [
+          -1.214384335931036e-16,
+          0.9999856067758227,
+          0.00536528109139034,
+          56.82306520118934
+        ],
+        [
+          -1.0700232426894355e-17,
+          -0.00536528109139034,
+          0.9999856067758227,
+          -22.358876866301134
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_150",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:41",
+      "definition_id": "0:1:1:34",
+      "name": "NAUO156",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0500832114011438e-28,
+          -1.0136476601137501e-14,
+          1.0,
+          265.77527950668343
+        ],
+        [
+          -1.0,
+          -1.0358521206062532e-14,
+          9.413312474910332e-33,
+          5.0000000000009415
+        ],
+        [
+          1.0358521206062532e-14,
+          -1.0,
+          -1.0136476601137501e-14,
+          91.31160122405387
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_151",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:42",
+      "definition_id": "0:1:1:27",
+      "name": "NAUO157",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          132.52500000000103
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -18.39697645321541
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -206.3440300000014
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_152",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:43",
+      "definition_id": "0:1:1:47",
+      "name": "NAUO158",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          193.25200000000007
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          76.96297645321515
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0,
+          130.3869999999992
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_153",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:44",
+      "definition_id": "0:1:1:9",
+      "name": "NAUO159",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          5.551115123125784e-17,
+          2.4035575146701766e-16,
+          -1.0,
+          218.2520000000001
+        ],
+        [
+          -8.438326279774175e-17,
+          -1.0,
+          -2.4035575146701766e-16,
+          87.154726453215
+        ],
+        [
+          -1.0,
+          8.438326279774176e-17,
+          -5.5511151231257815e-17,
+          -8.119919008252328e-13
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_154",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:45",
+      "definition_id": "0:1:1:11",
+      "name": "NAUO160",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.2613129068881925e-16,
+          -0.549216970042537,
+          0.8356797950275543,
+          175.99999999999994
+        ],
+        [
+          0.9999856067758228,
+          0.004483657002718398,
+          0.002946703424439837,
+          86.81636111508006
+        ],
+        [
+          -0.005365281091390384,
+          0.8356677669009239,
+          0.5492090650395652,
+          -135.9654706102133
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_155",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:46",
+      "definition_id": "0:1:1:11",
+      "name": "NAUO161",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.154080128066425e-16,
+          0.9506587989772761,
+          -0.3102383727508302,
+          -176.0000000000001
+        ],
+        [
+          0.9999856067758228,
+          -0.0016645160751438777,
+          -0.0051005516785166865,
+          86.81636111508008
+        ],
+        [
+          -0.005365281091390438,
+          -0.31023390742038287,
+          -0.9506451159320662,
+          -135.9654706102132
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_156",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:47",
+      "definition_id": "0:1:1:11",
+      "name": "NAUO162",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.154080128066425e-16,
+          0.9506587989772761,
+          -0.3102383727508302,
+          -176.00000000000006
+        ],
+        [
+          0.9999856067758228,
+          -0.0016645160751438777,
+          -0.0051005516785166865,
+          88.08337224481184
+        ],
+        [
+          -0.005365281091390438,
+          -0.31023390742038287,
+          -0.9506451159320662,
+          100.18113042989785
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_157",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:48",
+      "definition_id": "0:1:1:11",
+      "name": "NAUO163",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.2525089626220111e-16,
+          -0.5492169700425372,
+          0.8356797950275542,
+          176.00000000000009
+        ],
+        [
+          0.9999856067758227,
+          0.004483657002718452,
+          0.0029467034244398753,
+          88.08337224481195
+        ],
+        [
+          -0.005365281091390449,
+          0.8356677669009239,
+          0.5492090650395655,
+          100.18113042989796
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_158",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:49",
+      "definition_id": "0:1:1:11",
+      "name": "NAUO164",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.7601194132376473e-31,
+          -3.797740640711115e-47,
+          -1.0,
+          218.25200000000007
+        ],
+        [
+          -1.0,
+          2.1576607883242255e-16,
+          -1.7601194132376473e-31,
+          61.38597645321496
+        ],
+        [
+          2.1576607883242255e-16,
+          1.0,
+          0.0,
+          -155.38700000000088
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_159",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:50",
+      "definition_id": "0:1:1:11",
+      "name": "NAUO165",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.7601194132376473e-31,
+          -3.797740640711115e-47,
+          -1.0,
+          -218.252
+        ],
+        [
+          -1.0,
+          2.1576607883242255e-16,
+          -1.7601194132376473e-31,
+          61.38597645321496
+        ],
+        [
+          2.1576607883242255e-16,
+          1.0,
+          0.0,
+          -155.38700000000082
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_160",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:51",
+      "definition_id": "0:1:1:9",
+      "name": "NAUO166",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          5.551115123125784e-17,
+          2.4035575146701766e-16,
+          -1.0,
+          -218.25199999999995
+        ],
+        [
+          -8.438326279774175e-17,
+          -1.0,
+          -2.4035575146701766e-16,
+          87.154726453215
+        ],
+        [
+          -1.0,
+          8.438326279774176e-17,
+          -5.5511151231257815e-17,
+          -8.362780294889081e-13
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_161",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:52",
+      "definition_id": "0:1:1:11",
+      "name": "NAUO167",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          2.608672109672511e-31,
+          -5.628629520635417e-47,
+          -1.0,
+          -218.25199999999845
+        ],
+        [
+          -1.0,
+          2.157660788324228e-16,
+          -2.608672109672511e-31,
+          61.38597645321559
+        ],
+        [
+          2.157660788324228e-16,
+          1.0,
+          0.0,
+          155.38700000000227
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_162",
+      "parent_occurrence_id": "occ_102",
+      "label_id": "0:1:1:48:53",
+      "definition_id": "0:1:1:24",
+      "name": "NAUO168",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          1.1102230246251563e-16,
+          0.0,
+          -0.0
+        ],
+        [
+          1.1102230246251563e-16,
+          1.0,
+          0.0,
+          -0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          -0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_163",
+      "parent_occurrence_id": "occ_162",
+      "label_id": "0:1:1:24:1",
+      "definition_id": "0:1:1:14",
+      "name": "NAUO96",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.0,
+          5.259976890223255e-21,
+          -1.0,
+          89.95093133659286
+        ],
+        [
+          -9.921991012749488e-18,
+          1.0,
+          5.259976890223255e-21,
+          133.11319750504964
+        ],
+        [
+          1.0,
+          9.921991012749488e-18,
+          5.218944343216657e-38,
+          27.737692399804384
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_164",
+      "parent_occurrence_id": "occ_162",
+      "label_id": "0:1:1:24:2",
+      "definition_id": "0:1:1:14",
+      "name": "NAUO97",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          2.2204460492503126e-16,
+          0.0,
+          35.12878369419216
+        ],
+        [
+          2.2204460492503126e-16,
+          1.0,
+          0.0,
+          133.1131975050497
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          27.084568140040894
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_165",
+      "parent_occurrence_id": "occ_162",
+      "label_id": "0:1:1:24:3",
+      "definition_id": "0:1:1:15",
+      "name": "NAUO98",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.9930539465197659,
+          0.11765993073905029,
+          2.3636546452373236e-17,
+          -178.94300000000007
+        ],
+        [
+          -3.52890197912107e-17,
+          9.695190068913293e-17,
+          1.0,
+          -47.94697645321539
+        ],
+        [
+          0.11765993073905029,
+          -0.9930539465197659,
+          1.0043057122641867e-16,
+          -133.47700000000003
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_166",
+      "parent_occurrence_id": "occ_162",
+      "label_id": "0:1:1:24:4",
+      "definition_id": "0:1:1:14",
+      "name": "NAUO99",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.7347234759768065e-17,
+          1.110223122919004e-16,
+          1.0,
+          -89.95076115155621
+        ],
+        [
+          2.096368035755652e-22,
+          1.0,
+          -1.110223122919004e-16,
+          133.11319750504967
+        ],
+        [
+          -1.0,
+          2.0963680357749114e-22,
+          1.7347234759768065e-17,
+          -27.737299448349805
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_167",
+      "parent_occurrence_id": "occ_162",
+      "label_id": "0:1:1:24:5",
+      "definition_id": "0:1:1:17",
+      "name": "NAUO100",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          -2.2204460492503126e-16,
+          4.857225732735059e-16,
+          2.7755575615628923e-14
+        ],
+        [
+          -2.2204460492503126e-16,
+          -1.0,
+          -5.392603844284258e-32,
+          -70.25297645321545
+        ],
+        [
+          4.857225732735059e-16,
+          -5.392603844284258e-32,
+          -1.0,
+          -8.881784197001252e-13
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_168",
+      "parent_occurrence_id": "occ_162",
+      "label_id": "0:1:1:24:6",
+      "definition_id": "0:1:1:15",
+      "name": "NAUO101",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.9727319427733448,
+          -0.23193224766813755,
+          -1.3019845023947375e-16,
+          178.94300000000004
+        ],
+        [
+          1.5051849577225154e-16,
+          6.991567037108334e-17,
+          1.0,
+          -47.946976453215534
+        ],
+        [
+          -0.23193224766813755,
+          -0.9727319427733448,
+          1.0291929891045003e-16,
+          133.47699999999995
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_169",
+      "parent_occurrence_id": "occ_162",
+      "label_id": "0:1:1:24:7",
+      "definition_id": "0:1:1:15",
+      "name": "NAUO102",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          1.0179494176689007e-16,
+          -1.0179494176689013e-16,
+          -178.94300000000004
+        ],
+        [
+          -1.0179494176689016e-16,
+          -3.445092848397617e-16,
+          1.0,
+          -47.94697645321546
+        ],
+        [
+          1.0179494176689004e-16,
+          1.0,
+          3.445092848397617e-16,
+          133.47699999999992
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_170",
+      "parent_occurrence_id": "occ_162",
+      "label_id": "0:1:1:24:8",
+      "definition_id": "0:1:1:15",
+      "name": "NAUO103",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.225326527582922,
+          0.9742833037507226,
+          1.285426536357283e-16,
+          178.94300000000007
+        ],
+        [
+          -2.1425518212207805e-16,
+          -1.8148728317444653e-16,
+          1.0,
+          -47.946976453215484
+        ],
+        [
+          0.9742833037507226,
+          0.225326527582922,
+          2.496391460017674e-16,
+          -133.47700000000003
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_171",
+      "parent_occurrence_id": "occ_162",
+      "label_id": "0:1:1:24:9",
+      "definition_id": "0:1:1:14",
+      "name": "NAUO104",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          1.1102230246251563e-16,
+          0.0,
+          -35.128696342491565
+        ],
+        [
+          -1.1102230246251563e-16,
+          1.0,
+          0.0,
+          133.11319750504964
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -27.08470950837447
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_172",
+      "parent_occurrence_id": "occ_162",
+      "label_id": "0:1:1:24:10",
+      "definition_id": "0:1:1:20",
+      "name": "NAUO105",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          2.2204460492503126e-16,
+          0.0,
+          35.12878369419251
+        ],
+        [
+          2.2204460492503126e-16,
+          1.0,
+          0.0,
+          133.11319750504964
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          27.084568140040247
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_173",
+      "parent_occurrence_id": "occ_162",
+      "label_id": "0:1:1:24:11",
+      "definition_id": "0:1:1:16",
+      "name": "NAUO106",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          2.2204460492503126e-16,
+          0.0,
+          -202.66416943917147
+        ],
+        [
+          2.2204460492503126e-16,
+          1.0,
+          0.0,
+          -58.214976453215414
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          136.549590828024
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_174",
+      "parent_occurrence_id": "occ_162",
+      "label_id": "0:1:1:24:12",
+      "definition_id": "0:1:1:18",
+      "name": "NAUO107",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          -2.2204460492503126e-16,
+          -2.0494023145189994e-13,
+          -5.1837534738289215e-14
+        ],
+        [
+          2.2204460492503126e-16,
+          -1.0,
+          2.2752936362990793e-29,
+          -79.15297645321546
+        ],
+        [
+          -2.0494023145189994e-13,
+          -2.2752936362990793e-29,
+          1.0,
+          -8.465450562766819e-13
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_175",
+      "parent_occurrence_id": "occ_162",
+      "label_id": "0:1:1:24:13",
+      "definition_id": "0:1:1:18",
+      "name": "NAUO108",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          2.2204460492503126e-16,
+          0.0,
+          -2.7755575615628926e-14
+        ],
+        [
+          2.2204460492503126e-16,
+          1.0,
+          0.0,
+          -87.25297645321545
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          -9.159339953157541e-13
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_176",
+      "parent_occurrence_id": "occ_162",
+      "label_id": "0:1:1:24:14",
+      "definition_id": "0:1:1:23",
+      "name": "NAUO109",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          0.0,
+          -2.2204460492503126e-16,
+          -1.0,
+          123.60000000000001
+        ],
+        [
+          0.0,
+          -1.0,
+          2.2204460492503126e-16,
+          -92.25978265942337
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0,
+          -24.896825794052905
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_177",
+      "parent_occurrence_id": "occ_176",
+      "label_id": "0:1:1:23:1",
+      "definition_id": "0:1:1:22",
+      "name": "NAUO37",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          3.8316754883881697e-47,
+          -2.220446049250312e-16,
+          -1.0,
+          -84.91992800812851
+        ],
+        [
+          1.7256332301709633e-31,
+          -1.0,
+          2.220446049250312e-16,
+          -87.15297645321553
+        ],
+        [
+          -1.0,
+          -1.7256332301709633e-31,
+          0.0,
+          114.29999999999906
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_178",
+      "parent_occurrence_id": "occ_176",
+      "label_id": "0:1:1:23:2",
+      "definition_id": "0:1:1:21",
+      "name": "NAUO38",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          3.8316754883881697e-47,
+          -2.220446049250312e-16,
+          -1.0,
+          -85.00000000000001
+        ],
+        [
+          1.7256332301709633e-31,
+          -1.0,
+          2.220446049250312e-16,
+          -87.15297645321547
+        ],
+        [
+          -1.0,
+          -1.7256332301709633e-31,
+          0.0,
+          114.29999999999909
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_179",
+      "parent_occurrence_id": "occ_162",
+      "label_id": "0:1:1:24:15",
+      "definition_id": "0:1:1:17",
+      "name": "NAUO110",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          -2.2204460492503126e-16,
+          -2.7755575615628907e-17,
+          2.0816681711721698e-14
+        ],
+        [
+          2.2204460492503126e-16,
+          -1.0,
+          3.081487911019576e-33,
+          -70.15297645321547
+        ],
+        [
+          -2.7755575615628907e-17,
+          -3.081487911019576e-33,
+          1.0,
+          -8.985867605559861e-13
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_180",
+      "parent_occurrence_id": "occ_162",
+      "label_id": "0:1:1:24:16",
+      "definition_id": "0:1:1:16",
+      "name": "NAUO111",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -4.0655743094985585e-15,
+          3.330669073875508e-16,
+          -1.0,
+          202.66416943917304
+        ],
+        [
+          -2.2204460492502983e-16,
+          1.0,
+          3.330669073875517e-16,
+          -58.21497645321555
+        ],
+        [
+          1.0,
+          2.2204460492503118e-16,
+          -4.0655743094985585e-15,
+          136.5495908280248
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_181",
+      "parent_occurrence_id": "occ_162",
+      "label_id": "0:1:1:24:17",
+      "definition_id": "0:1:1:16",
+      "name": "NAUO112",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          3.997490628213729e-15,
+          3.422942680831734e-16,
+          1.0,
+          -202.66416943917204
+        ],
+        [
+          -1.816904661026638e-17,
+          1.0,
+          -3.422942680831734e-16,
+          -58.214976453215435
+        ],
+        [
+          -1.0,
+          -1.816904661026501e-17,
+          3.997490628213729e-15,
+          -136.5495908280218
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_182",
+      "parent_occurrence_id": "occ_162",
+      "label_id": "0:1:1:24:18",
+      "definition_id": "0:1:1:16",
+      "name": "NAUO113",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          1.1102230246251563e-16,
+          0.0,
+          202.66416943917153
+        ],
+        [
+          -1.1102230246251563e-16,
+          1.0,
+          0.0,
+          -58.21497645321546
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -136.54959082802014
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_183",
+      "parent_occurrence_id": "occ_162",
+      "label_id": "0:1:1:24:19",
+      "definition_id": "0:1:1:19",
+      "name": "NAUO114",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          3.997490628199329e-15,
+          1.0,
+          1.0179494176689016e-16,
+          4.891855324606098e-15
+        ],
+        [
+          2.2204460492502692e-16,
+          1.0179494176688927e-16,
+          -1.0,
+          -48.055976453215465
+        ],
+        [
+          -1.0,
+          3.997490628199329e-15,
+          -2.220446049250265e-16,
+          2.4240884688921606e-15
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_184",
+      "parent_occurrence_id": "occ_162",
+      "label_id": "0:1:1:24:20",
+      "definition_id": "0:1:1:23",
+      "name": "NAUO115",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          0.0,
+          -2.2204460492503126e-16,
+          -1.0,
+          333.60000000000014
+        ],
+        [
+          0.0,
+          -1.0,
+          2.2204460492503126e-16,
+          -92.35978265942342
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0,
+          -24.896825794052905
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_185",
+      "parent_occurrence_id": "occ_184",
+      "label_id": "0:1:1:23:1",
+      "definition_id": "0:1:1:22",
+      "name": "NAUO37",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          3.8316754883881697e-47,
+          -2.220446049250312e-16,
+          -1.0,
+          125.08007199187162
+        ],
+        [
+          1.7256332301709633e-31,
+          -1.0,
+          2.220446049250312e-16,
+          -87.25297645321558
+        ],
+        [
+          -1.0,
+          -1.7256332301709633e-31,
+          0.0,
+          114.29999999999906
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_186",
+      "parent_occurrence_id": "occ_184",
+      "label_id": "0:1:1:23:2",
+      "definition_id": "0:1:1:21",
+      "name": "NAUO38",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          3.8316754883881697e-47,
+          -2.220446049250312e-16,
+          -1.0,
+          125.00000000000011
+        ],
+        [
+          1.7256332301709633e-31,
+          -1.0,
+          2.220446049250312e-16,
+          -87.25297645321552
+        ],
+        [
+          -1.0,
+          -1.7256332301709633e-31,
+          0.0,
+          114.29999999999909
+        ]
+      ]
+    }
+  ],
+  "external_references": [
+    {
+      "source_file": "SPROUT_assembly.STEP",
+      "name": "Base_assembly.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "Base_assembly.STEP",
+      "name": "90630A110_High-Strength Steel Nylon-Insert Locknut_90630A110.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "Base_assembly.STEP",
+      "name": "BearingPlateLarge.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "Base_assembly.STEP",
+      "name": "60355K151_Ball Bearing_60355K151.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "Base_assembly.STEP",
+      "name": "98957A801_Grade B7 Medium-Strength Steel Threaded Rod_98957A801.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "Base_assembly.STEP",
+      "name": "96006A709_Black Oxide 18-8 Stainless Steel Socket Head Screw_96006A709.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "Base_assembly.STEP",
+      "name": "safety_plate.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "Base_assembly.STEP",
+      "name": "69915K54_Plastic Submersible Cord Grip (1)_69915K54.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "Base_assembly.STEP",
+      "name": "mounting_plate_subassembly.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "mounting_plate_subassembly.STEP",
+      "name": "HexHolder.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "mounting_plate_subassembly.STEP",
+      "name": "95462A029_Medium-Strength Steel Hex Nut_95462A029.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "mounting_plate_subassembly.STEP",
+      "name": "Holder Plate Large.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "Base_assembly.STEP",
+      "name": "5779K119_Push-to-Connect Tube Fitting for Air_5779K119.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "Base_assembly.STEP",
+      "name": "90480A195_Low-Strength Steel Hex Nut_90480A195.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "Base_assembly.STEP",
+      "name": "4511K115_Low-Pressure Connector for Drain, Waste and Vent_4511K115.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "Base_assembly.STEP",
+      "name": "50785K142_High-Pressure Brass Pipe Fitting_50785K142.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "Base_assembly.STEP",
+      "name": "feet_assembly.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "feet_assembly.STEP",
+      "name": "feet_part_1.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "feet_assembly.STEP",
+      "name": "feet_part_2.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "Base_assembly.STEP",
+      "name": "MotorPlateLarge.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "Base_assembly.STEP",
+      "name": "84865K315_Clear Scratch- and UV-Resistant Cast Acrylic Tube_84865K315.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "Base_assembly.STEP",
+      "name": "6409K27_Compact Square-Face DC Gearmotor_6409K27.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "Base_assembly.STEP",
+      "name": "spool_subassembly.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "spool_subassembly.STEP",
+      "name": "94180A331_Tapered Heat-Set Inserts for Plastic_94180A331.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "spool_subassembly.STEP",
+      "name": "91290A121_Alloy Steel Socket Head Screw_91290A121.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "spool_subassembly.STEP",
+      "name": "SpoolBig.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "spool_subassembly.STEP",
+      "name": "8632T139_D-Profile Rotary Shaft_8632T139.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "spool_subassembly.STEP",
+      "name": "6408K111_Flexible Shaft Coupling Iron Hub_6408K111.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "spool_subassembly.STEP",
+      "name": "1314-0016-0250 assembly.STEP.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "1314-0016-0250 assembly.STEP.STEP",
+      "name": "1314-0016-0250.STEP.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "1314-0016-0250 assembly.STEP.STEP",
+      "name": "2806-0005-0004_91390A117.STEP.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "spool_subassembly.STEP",
+      "name": "SpoolGuideLarge.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "spool_subassembly.STEP",
+      "name": "6408K84_18000 rpm Buna-N Rubber Spider for 1-5-64 OD Flexible Shaft Coupling Iron Hub_6408K84.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "spool_subassembly.STEP",
+      "name": "6432K12_Set Screw Shaft Collar_6432K12.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "Base_assembly.STEP",
+      "name": "BearingHolder.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "Base_assembly.STEP",
+      "name": "outlet_subassembly.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "outlet_subassembly.STEP",
+      "name": "Assem1^outlet_subassembly.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "outlet_subassembly.STEP",
+      "name": "6432K12_Set Screw Shaft Collar_6432K12.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "outlet_subassembly.STEP",
+      "name": "57155K336_Stainless Steel Ball Bearing_57155K336.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "outlet_subassembly.STEP",
+      "name": "1886K1_Rotary Shaft_1886K1.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "outlet_subassembly.STEP",
+      "name": "8585K391_Impact-Resistant Polycarbonate Round Tube_8585K391.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "SPROUT_assembly.STEP",
+      "name": "compute_box.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "compute_box.STEP",
+      "name": "96016A237_Plastic-Head Thumb Screws_96016A237.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "compute_box.STEP",
+      "name": "vine_robot_arduino_shield.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "compute_box.STEP",
+      "name": "xl6009_DCDC_BoostBuck.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "compute_box.STEP",
+      "name": "7699N53_Universal-Thread Push-to-Connect Tube Fittings_7699N53.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "compute_box.STEP",
+      "name": "QB3-3D.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "compute_box.STEP",
+      "name": "acrylic_top.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "compute_box.STEP",
+      "name": "5779K445_Push-to-Connect Tube Fitting for Air_5779K445.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "compute_box.STEP",
+      "name": "CASE_930_R1_Top_INNER_SURFACE.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "compute_box.STEP",
+      "name": "Antenna_assembly v4.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "compute_box.STEP",
+      "name": "4830K133_Standard-Wall 304-304L Stainless Steel Pipe Nipple_4830K133.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "compute_box.STEP",
+      "name": "case.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "case.STEP",
+      "name": "92000A318_Passivated 18-8 Stainless Steel Pan Head Phillips Screws_92000A318.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "case.STEP",
+      "name": "base_bottom_insert_simplified.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "case.STEP",
+      "name": "feet_rail_simplified.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "case.STEP",
+      "name": "CASE_930_R1_Btm_INNER_SURFACE.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "case.STEP",
+      "name": "plate_interface.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "case.STEP",
+      "name": "feet_assembly.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "case.STEP",
+      "name": "plate_corner_holder.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "case.STEP",
+      "name": "bottom_panel_7335K41.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "compute_box.STEP",
+      "name": "5779K131_Push-to-Connect Tube Fitting for Air_5779K131.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "compute_box.STEP",
+      "name": "arduino uno.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "compute_box.STEP",
+      "name": "jetson_subassembly.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "jetson_subassembly.STEP",
+      "name": "jetson_base.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "jetson_subassembly.STEP",
+      "name": "jetson_computer.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "compute_box.STEP",
+      "name": "small_emergency_button.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "compute_box.STEP",
+      "name": "CNLINKO YU-USB.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "compute_box.STEP",
+      "name": "5697T29_Wet-Location Data Connector_5697T29.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "compute_box.STEP",
+      "name": "1860N13_Wet-Location HDMI Connector_1860N13.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "compute_box.STEP",
+      "name": "8903T45_Mil. Spec. Signal-Power Connector_8903T45.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "compute_box.STEP",
+      "name": "1568A64_Threaded-Hole Round Pull Handle_1568A64.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "compute_box.STEP",
+      "name": "69915K54_Plastic Submersible Cord Grip_69915K54.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "compute_box.STEP",
+      "name": "M18 Battery 8Ah.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "compute_box.STEP",
+      "name": "5602K14_Industrial Quick-Disconnect Hose Coupling Set for Air_5602K14.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "compute_box.STEP",
+      "name": "5779K109_Push-to-Connect Tube Fitting for Air_5779K109.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "compute_box.STEP",
+      "name": "1_8 NPT - 1_4 Inch Push to Connect Elbow Fitting.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "1_8 NPT - 1_4 Inch Push to Connect Elbow Fitting.STEP",
+      "name": "1_8 NPT - 1_4 Inch Push to Connect Elbow Fitting.step.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "1_8 NPT - 1_4 Inch Push to Connect Elbow Fitting.step.STEP",
+      "name": "Cut.step.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "1_8 NPT - 1_4 Inch Push to Connect Elbow Fitting.step.STEP",
+      "name": "Body003.step.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "1_8 NPT - 1_4 Inch Push to Connect Elbow Fitting.step.STEP",
+      "name": "Body022.step.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "1_8 NPT - 1_4 Inch Push to Connect Elbow Fitting.step.STEP",
+      "name": "Body023.step.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "compute_box.STEP",
+      "name": "M18 battery mount.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "compute_box.STEP",
+      "name": "3V210-08NC SOLENOID VALVE.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "compute_box.STEP",
+      "name": "screen.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "compute_box.STEP",
+      "name": "Push button 12mm.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "compute_box.STEP",
+      "name": "MDDS10.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    }
+  ],
+  "external_resolution_status": "load_status_unavailable",
+  "hierarchy_truncated": false,
+  "validity_checked": true,
+  "errors": [],
+  "assembly_sequence_available": false,
+  "assembly_feasibility": "not_evaluated"
+}

@@ -1,0 +1,79 @@
+{
+  "sha256": "0e383b5058a9376ca10356134f8b9588fbd14e6a438f78634765de986bfd2012",
+  "size_bytes": 523307,
+  "status": "ok",
+  "read_status": "IFSelect_RetDone",
+  "transfer_status": true,
+  "input_units": {
+    "length": [
+      "millimetre"
+    ],
+    "angle": [
+      "radian"
+    ],
+    "solid_angle": [
+      "steradian"
+    ]
+  },
+  "input_units_scope": "root_file",
+  "output_length_unit": "mm",
+  "step_root_count": 1,
+  "free_shape_count": 1,
+  "assembly_definition_count": 0,
+  "leaf_definition_count": 1,
+  "geometric_leaf_definition_count": 1,
+  "leaf_occurrence_count": 1,
+  "occurrence_count": 1,
+  "definitions": [
+    {
+      "definition_id": "0:1:1:1",
+      "name": "027_frsky_x8r_reciver",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 35,
+      "shells": 35,
+      "faces": 267,
+      "edges": 554,
+      "vertices": 356,
+      "valid": true
+    }
+  ],
+  "occurrences": [
+    {
+      "occurrence_id": "occ_1",
+      "parent_occurrence_id": null,
+      "label_id": "0:1:1:1",
+      "definition_id": "0:1:1:1",
+      "name": "027_frsky_x8r_reciver",
+      "is_reference": false,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    }
+  ],
+  "external_references": [],
+  "external_resolution_status": "no_external_references",
+  "hierarchy_truncated": false,
+  "validity_checked": true,
+  "errors": [],
+  "assembly_sequence_available": false,
+  "assembly_feasibility": "not_evaluated"
+}

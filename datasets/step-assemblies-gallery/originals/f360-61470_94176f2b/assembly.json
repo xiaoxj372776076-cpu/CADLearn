@@ -1,0 +1,193 @@
+{
+    "tree": {
+        "root": {}
+    },
+    "root": {
+        "component": "5fb4720c-060d-11ec-bc5a-0a17b33ae929",
+        "bodies": {
+            "5fb3d5cc-060d-11ec-b2f1-0a17b33ae929": {
+                "is_visible": true
+            },
+            "5fb44b2e-060d-11ec-bdc7-0a17b33ae929": {
+                "is_visible": true
+            }
+        }
+    },
+    "occurrences": {},
+    "components": {
+        "5fb4720c-060d-11ec-bc5a-0a17b33ae929": {
+            "name": "root",
+            "type": "Component",
+            "part_number": "Untitled",
+            "bodies": [
+                "5fb3d5cc-060d-11ec-b2f1-0a17b33ae929",
+                "5fb44b2e-060d-11ec-bdc7-0a17b33ae929"
+            ]
+        }
+    },
+    "bodies": {
+        "5fb3d5cc-060d-11ec-b2f1-0a17b33ae929": {
+            "name": "Body1",
+            "type": "BRepBody",
+            "png": "5fb3d5cc-060d-11ec-b2f1-0a17b33ae929.png",
+            "smt": "5fb3d5cc-060d-11ec-b2f1-0a17b33ae929.smt",
+            "step": "5fb3d5cc-060d-11ec-b2f1-0a17b33ae929.step",
+            "obj": "5fb3d5cc-060d-11ec-b2f1-0a17b33ae929.obj",
+            "physical_properties": {
+                "center_of_mass": {
+                    "type": "Point3D",
+                    "x": -13.000000000000062,
+                    "y": -0.8370472880041039,
+                    "z": -2.1423387000348078e-14
+                },
+                "area": 3382.4041237750935,
+                "volume": 1698.1342898919788,
+                "density": 0.00785,
+                "mass": 13.330354175652033
+            },
+            "appearance": {
+                "id": "Prism-174",
+                "name": "Concrete"
+            },
+            "material": {
+                "appearance": {
+                    "id": "PrismMaterial-018_physmat_aspects:Prism-256",
+                    "name": "Steel - Satin"
+                },
+                "id": "PrismMaterial-018",
+                "name": "Steel"
+            }
+        },
+        "5fb44b2e-060d-11ec-bdc7-0a17b33ae929": {
+            "name": "Body2",
+            "type": "BRepBody",
+            "png": "5fb44b2e-060d-11ec-bdc7-0a17b33ae929.png",
+            "smt": "5fb44b2e-060d-11ec-bdc7-0a17b33ae929.smt",
+            "step": "5fb44b2e-060d-11ec-bdc7-0a17b33ae929.step",
+            "obj": "5fb44b2e-060d-11ec-bdc7-0a17b33ae929.obj",
+            "physical_properties": {
+                "center_of_mass": {
+                    "type": "Point3D",
+                    "x": -12.338898798103612,
+                    "y": -5.226574278132178,
+                    "z": -13.484159640488157
+                },
+                "area": 55.74756163795088,
+                "volume": 9.621127501618744,
+                "density": 0.00785,
+                "mass": 0.07552585088770714
+            },
+            "appearance": {
+                "id": "PrismMaterial-018_physmat_aspects:Prism-256",
+                "name": "Steel - Satin"
+            },
+            "material": {
+                "appearance": {
+                    "id": "PrismMaterial-018_physmat_aspects:Prism-256",
+                    "name": "Steel - Satin"
+                },
+                "id": "PrismMaterial-018",
+                "name": "Steel"
+            }
+        }
+    },
+    "properties": {
+        "name": "Untitled",
+        "bounding_box": {
+            "type": "BoundingBox3D",
+            "max_point": {
+                "type": "Point3D",
+                "x": 7.0,
+                "y": 1.5,
+                "z": 20.0
+            },
+            "min_point": {
+                "type": "Point3D",
+                "x": -33.0,
+                "y": -6.0,
+                "z": -25.98415964048816
+            }
+        },
+        "vertex_count": 19,
+        "edge_count": 19,
+        "face_count": 21,
+        "loop_count": 38,
+        "shell_count": 2,
+        "body_count": 2,
+        "area": 3438.1516854130446,
+        "volume": 1707.7554173935976,
+        "density": 0.00785,
+        "mass": 13.40588002653974,
+        "center_of_mass": {
+            "type": "Point3D",
+            "x": -12.996275497714702,
+            "y": -0.8617769409823239,
+            "z": -0.0759668614322739
+        },
+        "principal_axes": {
+            "x_axis": {
+                "type": "Vector3D",
+                "x": 0.9992752833267887,
+                "y": -3.253466517919459e-05,
+                "z": 0.038064511998206714,
+                "length": 0.9999999999999999
+            },
+            "y_axis": {
+                "type": "Vector3D",
+                "x": 0.00014464233990399428,
+                "y": 0.9999956605186341,
+                "z": -0.002942451782864547,
+                "length": 1.0
+            },
+            "z_axis": {
+                "type": "Vector3D",
+                "x": -0.038064251086282634,
+                "y": 0.0029458250790801097,
+                "z": 0.9992709516962074,
+                "length": 1.0
+            }
+        },
+        "xyz_moments_of_inertia": {
+            "xx": 1564.9298187920551,
+            "yy": 5312.349649568896,
+            "zz": 3811.5947374783136,
+            "xy": -149.92645358584204,
+            "yz": -5.32275699258846,
+            "xz": -12.565966991664999
+        },
+        "surface_types": [
+            {
+                "surface_type": "PlaneSurfaceType",
+                "face_count": 10
+            },
+            {
+                "surface_type": "CylinderSurfaceType",
+                "face_count": 7
+            },
+            {
+                "surface_type": "ConeSurfaceType",
+                "face_count": 4
+            }
+        ],
+        "vertex_valence": [
+            {
+                "valence": 1,
+                "count": 19
+            }
+        ],
+        "design_type": "ParametricDesignType",
+        "likes_count": 0,
+        "comments_count": 0,
+        "views_count": 429,
+        "products": [
+            "Fusion 360"
+        ],
+        "categories": [
+            "Water & Wastewater"
+        ],
+        "industries": [
+            "Architecture, Engineering & Construction",
+            "Civil Infrastructure"
+        ]
+    }
+}

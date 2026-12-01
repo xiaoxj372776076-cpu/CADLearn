@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>CADLearn | STEP / OBJ 装配数据目录</title>
+  <style>__CATALOG_CSS__</style>
+</head>
+<body>
+  <a class="skip" href="#catalog">跳到数据目录</a>
+  <header class="shell masthead"><a class="brand" href="cad-atlas.html#assemblies">CADLearn</a><span>源格式 / 组件结构 / 流程证据</span></header>
+  <main class="shell">
+    <section class="heading"><div><p class="eyebrow">ASSEMBLY / SOURCE FORMAT</p><h1>真正的 CAD，<br><span>和网格分开看。</span></h1></div><p>源文件是什么，就标什么。STEP 的显示预览不改变源格式；组件树和多实体设计分开统计，最终位姿不等于装配工艺。</p></section>
+    <section class="stats" aria-label="数据统计" id="stats"></section>
+    <p class="boundary" id="summary-note"></p>
+    <aside class="notice"><strong>研究子集，不是完整源数据集。</strong> Fusion 360 Gallery 仅限非商业研究；许可、来源收据与失败记录都保留。新增 STEP 没有发布者装配流程，局部几何体与总装的精确配准、避碰、间隙、工具可达未验证。<a href="../datasets/step-assemblies-gallery/LICENSE.md">许可原文</a></aside>
+    <section class="study" aria-labelledby="detail-title">
+      <div><p class="eyebrow" id="detail-format"></p><h2 id="detail-title">正在读取目录</h2><figure class="final-preview"><img id="detail-image" alt="当前项目的总装预览" hidden><p id="detail-image-empty" hidden>没有可用的总装预览</p><figcaption id="detail-image-note"></figcaption></figure><div class="links" id="detail-links"></div></div>
+      <aside class="record"><h3>数据与装配证据</h3><dl id="detail-counts"></dl><p class="notice warning" id="detail-warning"></p><p id="detail-process"></p><p class="muted" id="detail-license"></p></aside>
+    </section>
+    <section class="parts-section"><header class="section-heading"><h3>独立几何体 / 零件文件</h3><p id="parts-note"></p></header><div class="parts" id="parts"></div></section>
+    <section id="catalog" class="catalog"><header class="section-heading"><div><p class="eyebrow">COLLECTION INDEX</p><h2>逐套核对，不混淆格式。</h2></div><div class="links"><a href="../datasets/assembly-format-catalog.csv" download>下载逐套 CSV</a><a href="assembly-catalog/index.json">完整 JSON</a></div></header>
+      <form class="filters" id="filters" role="search" aria-label="筛选装配数据">
+        <label class="search">名称 / 编号 / 来源<input id="search" type="search" placeholder="项目编号或领域" autocomplete="off"></label>
+        <label>源文件格式<select id="format"><option value="STEP">STEP / B-Rep CAD</option><option value="OBJ">OBJ / 网格</option><option value="">全部格式</option></select></label>
+        <label>组件结构<select id="structure"><option value="component_tree">组件层级装配</option><option value="multi_body_design">多实体设计</option><option value="">全部结构</option></select></label>
+        <label>流程证据<select id="process"><option value="">全部证据</option><option value="not_provided">未提供流程</option><option value="research_generated_trajectory">研究生成轨迹</option><option value="author_manual">原厂 PDF 说明书</option><option value="inferred_demo">展开 / 装回示意</option></select></label>
+        <label>读取状态<select id="read"><option value="">全部状态</option><option value="valid">B-Rep 检查通过</option><option value="issues">无效 / 读取失败</option></select></label>
+      </form>
+      <div class="result-bar"><p id="result" role="status" aria-live="polite"></p><button id="reset" type="button">显示全部数据</button></div>
+      <div class="cards" id="cards"></div><p class="notice" id="empty" hidden>没有匹配项目。OBJ 数据没有 STEP 组件树标签，可清除结构筛选。</p>
+      <div class="pagination"><button id="previous" type="button">上一页</button><span id="page"></span><button id="next" type="button">下一页</button></div>
+    </section>
+  </main>
+  <footer class="shell"><span>CADLearn / 本地可复现档案</span><a href="../docs/step-assembly-collection.md">收集策略与统计口径</a><a href="cad-atlas.html#assemblies">返回 CAD 档案</a></footer>
+  <noscript>需要 JavaScript 显示目录。逐套数据也可从上方 CSV / JSON 查看。</noscript>
+  <script id="catalog-data" type="application/json">__CATALOG_DATA__</script>
+  <script>__CATALOG_JS__</script>
+</body>
+</html>

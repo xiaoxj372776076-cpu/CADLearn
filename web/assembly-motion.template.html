@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="CADLearn 十组真实 STEP 总装的分件动画与短视频，保留最终位姿和验证边界。">
+  <title>CADLearn | 装配过程可视化</title>
+  <style>__MOTION_CSS__</style>
+</head>
+<body>
+  <a class="skip-link" href="#motion-study">跳到装配演示</a>
+  <header class="masthead shell">
+    <a class="brand" href="cad-atlas.html#assemblies"><span class="brand-mark" aria-hidden="true"></span>CADLearn</a>
+    <div class="masthead-note"><span>装配观察室</span><a href="cad-atlas.html#assemblies">返回十组样本</a></div>
+  </header>
+  <main class="shell" id="motion-study">
+    <section class="motion-heading">
+      <div><p class="eyebrow">ASSEMBLY / MOTION STUDIES</p><h1>看见零件，<span>回到整件。</span></h1></div>
+      <p>从真实 STEP 的最终位姿出发，展开、分步装回，再观察整件。<strong>这是装配示意，不是经过避碰、配合或工具可达验证的工艺。</strong></p>
+    </section>
+    <nav id="case-list" class="case-list" aria-label="选择装配 case"></nav>
+    <noscript><p class="notice warning">交互演示需要 JavaScript。所有视频与场景只从本机仓库读取，不向外部服务发送数据。</p></noscript>
+    <section class="study-section" aria-labelledby="case-title">
+      <header class="case-heading"><div><p id="case-domain" class="eyebrow"></p><h2 id="case-title">正在读取本地装配目录</h2></div><p id="case-summary" class="case-summary"></p></header>
+      <div id="study-status" class="notice" role="status" aria-live="polite">正在准备真实场景</div>
+      <div class="study-grid">
+        <div class="motion-column">
+          <div class="view-switch" role="group" aria-label="演示方式">
+            <button id="mode-interactive" type="button" aria-pressed="true">交互 3D</button>
+            <button id="mode-video" type="button" aria-pressed="false" disabled>18 秒视频</button>
+            <span id="display-kind">真实源几何</span>
+          </div>
+          <div class="stage" id="main-stage">
+            <canvas id="assembly-canvas" tabindex="0" role="img" aria-label="装配三维动画，可拖动旋转、滚轮缩放，方向键旋转，R 重置视角"></canvas>
+            <video id="assembly-video" controls playsinline preload="metadata" hidden aria-label="本 case 的装配示意短视频"></video>
+            <div id="stage-empty" class="stage-empty" hidden></div>
+            <div class="stage-label" id="stage-label"><span id="phase-label">最终整件</span><span id="stage-time">00.00 / 18.00 s</span></div>
+          </div>
+          <div id="interactive-controls" class="transport">
+            <div class="transport-buttons"><button id="play-motion" class="primary-button" type="button" disabled>播放装配</button><button id="previous-step" type="button" disabled>上一步</button><button id="next-step" type="button" disabled>下一步</button><button id="show-exploded" type="button" disabled>全部展开</button><button id="show-final" type="button" disabled>最终整件</button></div>
+            <label for="motion-time" class="timeline-label">过程时间<span id="timeline-time">0.00 / 18.00 s</span></label>
+            <input id="motion-time" type="range" min="0" max="18" step="0.01" value="0" aria-label="装配动画时间，秒" disabled>
+            <div class="phase-track" aria-hidden="true"><span>整件</span><span>展开</span><span>分步装回</span><span>整件</span></div>
+            <div class="view-help"><span>拖动旋转 · 滚轮缩放 · R 重置</span><button id="reset-camera" type="button" disabled>重置视角</button><label for="motion-speed">速度<select id="motion-speed"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option></select></label></div>
+          </div>
+          <p id="current-step" class="current-step" role="status" aria-live="polite"></p>
+          <div class="downloads"><a id="video-download" hidden download>下载 MP4</a><a id="scene-download" hidden download>下载场景与演示步骤</a><a id="source-download" hidden download>原始整件 STEP</a></div>
+        </div>
+        <aside class="study-sidebar">
+          <section class="final-reference"><header><h3>最终整件</h3><span>源 STEP 最终位姿</span></header><img id="final-image" alt="本 case 源 STEP 最终位姿的真实可视化" hidden><p id="final-empty">真实场景加载后显示</p><p id="final-caption"></p></section>
+          <section class="steps-section"><header><h3>演示步骤</h3><span id="step-count"></span></header><p class="step-boundary">名称来自源实例；“分体”与“演示批次”不是已确认的独立零件 BOM。</p><ol id="step-list" class="step-list"></ol></section>
+        </aside>
+      </div>
+      <details id="evidence" class="evidence"><summary>来源、几何覆盖与装配边界</summary><div id="evidence-content"></div><a href="../docs/assembly-motion.md">阅读生成策略与复验说明</a></details>
+    </section>
+  </main>
+  <footer class="shell"><span>CADLearn · 真实几何 / 示意运动 / 本地学习</span><a href="cad-atlas.html">回到资产档案</a></footer>
+  <script id="motion-index" type="application/json">__MOTION_INDEX__</script>
+  <script>__MOTION_JS__</script>
+</body>
+</html>

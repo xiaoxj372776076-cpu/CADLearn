@@ -1,0 +1,44 @@
+name: Offline Public Clone Smoke
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  clone-and-serve:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check offline restoration and committed snapshot
+        run: |
+          python -B tools/prepare_site.py
+          python -B tools/check_repository.py --require-git
+          python -B tools/export_public.py --audit
+      - name: Test standard-library deployment and public scope
+        env:
+          PYTHONPATH: src
+        run: |
+          python -B -m unittest discover -s tests -p test_prepare_site.py
+          python -B -m unittest discover -s tests -p test_repository_paths.py
+          python -B -m unittest discover -s tests -p test_check_repository.py
+          python -B -m unittest discover -s tests -p test_doctor.py
+          python -B -m unittest discover -s tests -p test_verify_clean_clone.py
+          python -B -m unittest discover -s tests -p test_public_export.py
+          python -B -m unittest discover -s tests -p test_safe_artifacts.py
+      - name: Test public viewers
+        run: |
+          make assembly-catalog-ui-check
+          make assembly-sequences-ui-check
+      - name: Verify real local clone and isolated HTTP site
+        run: python -B tools/verify_clean_clone.py

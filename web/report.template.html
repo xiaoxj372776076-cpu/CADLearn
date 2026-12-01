@@ -1,0 +1,1024 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>CADLearn | STEP 几何重建研究笔记</title>
+  <style>
+    :root {
+      --paper: #edf0eb;
+      --card: #f9faf6;
+      --ink: #203039;
+      --muted: #5b6b6d;
+      --line: #c4ceca;
+      --blue: #326d87;
+      --blue-wash: #e1ebee;
+      --orange: #ab542c;
+      --orange-wash: #f4e7dc;
+      --code: #17262e;
+      --code-text: #e2eaeb;
+      --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Songti SC", serif;
+      --sans: Optima, "PingFang SC", "Hiragino Sans GB", sans-serif;
+      --mono: Menlo, Monaco, "Liberation Mono", monospace;
+    }
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    html { scroll-behavior: smooth; scroll-padding-top: 108px; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background-color: var(--paper);
+      background-image: linear-gradient(#879b9012 1px, transparent 1px), linear-gradient(90deg, #879b9012 1px, transparent 1px);
+      background-size: 48px 48px;
+      font: 16px/1.7 var(--sans);
+    }
+    button, input, select, textarea { font: inherit; }
+    button, a, input, select, summary { -webkit-tap-highlight-color: transparent; }
+    button, select { cursor: pointer; }
+    a { color: var(--blue); text-decoration-thickness: 1px; text-underline-offset: 4px; }
+    button { color: inherit; }
+    :focus-visible { outline: 3px solid var(--blue); outline-offset: 4px; }
+    ::selection { background: #d0e2e6; color: #132c37; }
+    .container { width: min(1640px, calc(100% - 96px)); margin-inline: auto; }
+    .masthead { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 24px 0 16px; border-bottom: 1px solid var(--ink); }
+    .brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); font: 600 21px var(--mono); letter-spacing: -.6px; }
+    .brand-mark { width: 26px; height: 26px; border: 1px solid var(--ink); position: relative; transform: rotate(-8deg); }
+    .brand-mark::before { content: ""; position: absolute; inset: 5px; border: 2px solid var(--orange); }
+    .issue { font: 12px/1.5 var(--mono); letter-spacing: 1.5px; color: var(--muted); text-align: right; }
+    .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(260px, 340px); gap: 56px; padding: 54px 0 32px; align-items: end; }
+    .eyebrow { margin: 0 0 18px; font: 12px/1.5 var(--mono); letter-spacing: 2px; text-transform: uppercase; color: var(--orange); }
+    h1 { margin: 0; font: 500 clamp(42px, 4.4vw, 76px)/1.12 var(--serif); letter-spacing: -2px; }
+    h1 .second-line { display: block; margin-top: 8px; color: var(--blue); }
+    .hero-description { max-width: 740px; margin: 26px 0 0; font-size: 17px; line-height: 1.85; color: var(--muted); }
+    .hero-note { border-left: 2px solid var(--orange); padding-left: 24px; }
+    .hero-note .note-index { font: 13px var(--mono); letter-spacing: 2px; color: var(--orange); }
+    .hero-note p { margin: 12px 0; }
+    .hero-note small { display: block; color: var(--muted); font-size: 13px; overflow-wrap: anywhere; }
+    .stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); margin-bottom: 28px; }
+    .stat { padding: 22px 24px; border-right: 1px solid var(--line); }
+    .stat:first-child { padding-left: 0; }
+    .stat:last-child { border-right: 0; }
+    .stat-value { display: block; font: 500 48px/1.1 var(--serif); font-variant-numeric: tabular-nums; }
+    .stat-label { display: block; margin-top: 7px; color: var(--muted); font-size: 14px; }
+    .stat-note { font: 12px var(--mono); color: var(--muted); letter-spacing: .5px; }
+    .evidence-boundary { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 30px; padding: 24px 28px; background: #f7f7efc9; border: 1px solid var(--line); }
+    .evidence-boundary h2 { margin: 0; font: 500 24px/1.4 var(--serif); }
+    .evidence-boundary p { margin: 0; }
+    .evidence-boundary p + p { margin-top: 10px; }
+    .boundary-kicker { display: block; margin-top: 12px; font: 12px/1.6 var(--mono); letter-spacing: 1px; color: var(--muted); }
+    .directory { padding: 34px 0 26px; }
+    .section-label { display: flex; align-items: baseline; gap: 14px; margin: 0 0 16px; font: 500 23px var(--serif); }
+    .section-label span { font: 12px var(--mono); color: var(--muted); letter-spacing: 1px; }
+    .toc { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
+    .toc-link { display: grid; grid-template-columns: 33px minmax(0, 1fr); gap: 10px; padding: 12px 14px; text-decoration: none; color: var(--ink); border: 1px solid var(--line); background: #f9faf6bb; transition: border-color .18s, background .18s; }
+    .toc-link:hover, .toc-link[aria-current="true"] { background: var(--blue-wash); border-color: var(--blue); }
+    .toc-number { font: 500 24px/1.4 var(--serif); color: var(--blue); }
+    .toc-name { display: block; font-size: 14px; line-height: 1.7; }
+    .toc-family { display: block; font: 12px/1.6 var(--mono); color: var(--muted); overflow-wrap: anywhere; }
+    .filter-wrap { position: sticky; top: 0; z-index: 5; padding: 12px 0; background: #edf0ebee; border-block: 1px solid var(--line); backdrop-filter: blur(10px); }
+    .filter-bar { display: grid; grid-template-columns: minmax(220px, 1fr) minmax(180px, 220px) minmax(180px, 260px) auto; gap: 12px; align-items: end; }
+    .control label { display: block; font-size: 14px; margin-bottom: 4px; color: var(--muted); }
+    .control input, .control select { width: 100%; min-width: 0; border: 1px solid #aabbb4; background: var(--card); color: var(--ink); border-radius: 0; padding: 8px 12px; height: 42px; font-size: 14px; }
+    .filter-count { margin: 0; font: 12px/1.5 var(--mono); color: var(--muted); white-space: nowrap; padding-bottom: 11px; }
+    .report-content { padding-top: 38px; }
+    .sample-card { margin-bottom: 58px; scroll-margin-top: 110px; }
+    .sample-header { display: grid; grid-template-columns: 64px minmax(0, 1fr) auto; gap: 22px; align-items: start; margin-bottom: 20px; }
+    .sample-number { font: 500 56px/1.1 var(--serif); color: #869991; border-top: 2px solid var(--line); padding-top: 9px; }
+    .sample-heading h2 { margin: 0; font: 500 34px/1.35 var(--serif); }
+    .family-tag { display: inline-block; margin: 7px 0 0; font: 12px/1.5 var(--mono); letter-spacing: .7px; color: var(--muted); overflow-wrap: anywhere; }
+    .status-pill { border: 1px solid #a0b6ac; background: #e6eeE7; color: #315b47; padding: 5px 12px; margin-top: 8px; font-size: 14px; white-space: nowrap; }
+    .status-pill.surface { border-color: #ae976e; color: #79612f; background: #f1ead8; }
+    .status-pill.different { border-color: #c19478; color: #884626; background: var(--orange-wash); }
+    .status-pill.failure { border-color: #c49b96; color: #8d4038; background: #f2e4df; }
+    .status-pill.unknown { background: #e9edea; color: var(--muted); border-color: var(--line); }
+    .lesson { margin: 0 0 11px; padding-left: 15px; border-left: 2px solid var(--blue); font-size: 16px; line-height: 1.8; }
+    .method { margin: 0 0 21px; color: var(--muted); font-size: 14px; line-height: 1.75; overflow-wrap: anywhere; }
+    .method-label { font: 12px var(--mono); letter-spacing: 1px; color: var(--orange); padding-right: 10px; }
+    .sample-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.18fr) minmax(0, 1fr); border: 1px solid var(--line); background: var(--card); }
+    .panel { min-width: 0; margin: 0; display: flex; flex-direction: column; }
+    .panel + .panel { border-left: 1px solid var(--line); }
+    .panel-header { padding: 13px 16px 11px; min-height: 57px; display: flex; align-items: center; justify-content: space-between; gap: 12px; border-bottom: 1px solid var(--line); }
+    .panel-title { font-size: 15px; font-weight: 500; }
+    .panel-kicker { font: 12px/1.5 var(--mono); letter-spacing: 1px; color: var(--muted); }
+    .original .panel-title, .original .panel-kicker { color: var(--blue); }
+    .generated .panel-title, .generated .panel-kicker { color: var(--orange); }
+    .visual-frame { background: #eef1ef; height: 420px; min-width: 0; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+    .visual-image { display: block; width: 100%; height: 100%; object-fit: contain; }
+    .panel-footer { padding: 12px 15px; border-top: 1px solid var(--line); min-height: 73px; margin-top: auto; }
+    .topology-caption { display: block; font-size: 14px; line-height: 1.6; color: var(--muted); margin-bottom: 7px; overflow-wrap: anywhere; }
+    .panel-actions { display: flex; align-items: center; gap: 13px; flex-wrap: wrap; }
+    .text-button { padding: 0; border: 0; background: transparent; font-size: 14px; text-decoration: underline; text-underline-offset: 4px; color: var(--blue); }
+    .artifact-link { font-size: 14px; }
+    .generated .artifact-link { color: var(--orange); }
+    .code-scroll { height: 420px; overflow: auto; background: var(--code); color: var(--code-text); scrollbar-color: #71858c var(--code); scrollbar-width: thin; }
+    .code-lines { list-style: none; margin: 0; padding: 14px 0; font: 13px/1.7 var(--mono); }
+    .code-line { display: grid; grid-template-columns: 44px minmax(0, 1fr); min-width: max-content; }
+    .line-number { position: sticky; left: 0; text-align: right; padding: 0 11px 0 5px; background: var(--code); color: #91a8b1; user-select: none; border-right: 1px solid #38505c; }
+    .source-line { display: block; white-space: pre; padding: 0 20px 0 13px; font: inherit; }
+    .code-line:hover { background: #243a45; }
+    .code-line:hover .line-number { background: #243a45; }
+    .code-scroll ::selection { color: #fff; background: #40626e; }
+    .code-footer-note { font-size: 12px; color: var(--muted); }
+    .empty-preview { align-self: stretch; padding: 34px 24px; display: flex; flex-direction: column; justify-content: center; border: 1px dashed #b7beb5; margin: 22px; min-width: 0; }
+    .empty-preview .empty-label { font: 12px var(--mono); color: var(--orange); letter-spacing: 1.3px; }
+    .empty-preview h4 { margin: 14px 0 8px; font: 500 25px var(--serif); }
+    .empty-preview p { margin: 0; color: var(--muted); font-size: 14px; overflow-wrap: anywhere; }
+    .sample-measures { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); margin: 0; border: 1px solid var(--line); border-top: 0; background: #f5f7f2; }
+    .measure { padding: 15px 17px; min-width: 0; border-right: 1px solid var(--line); }
+    .measure:last-child { border-right: 0; }
+    .measure dt { font-size: 14px; color: var(--muted); line-height: 1.5; }
+    .measure dd { margin: 6px 0 3px; font: 18px/1.45 var(--mono); overflow-wrap: anywhere; }
+    .measure .measure-note { display: block; font-size: 12px; color: var(--muted); line-height: 1.5; }
+    .measure dd.unavailable { font: 14px/1.7 var(--sans); color: var(--muted); }
+    .evaluation-note { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 13px 0 3px; font-size: 14px; color: var(--muted); }
+    .viewer-button { padding: 8px 14px; border: 1px solid var(--blue); background: transparent; color: var(--blue); font-size: 14px; flex-shrink: 0; }
+    .viewer-button:hover { background: var(--blue-wash); }
+    .evaluation-error { margin: 10px 0; padding: 10px 14px; border-left: 2px solid var(--orange); background: var(--orange-wash); color: #774326; font-size: 14px; overflow-wrap: anywhere; }
+    .recovery-details { border-top: 1px solid var(--line); margin-top: 13px; }
+    .recovery-details summary { cursor: pointer; padding: 13px 0; font-size: 14px; }
+    .recovery-body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 28px; padding-bottom: 20px; }
+    .detail-heading { margin: 0 0 10px; font: 12px var(--mono); color: var(--orange); letter-spacing: 1px; }
+    .parameter-json { max-height: 280px; overflow: auto; margin: 0; padding: 17px; border: 1px solid var(--line); background: #f6f7f1; font: 13px/1.65 var(--mono); white-space: pre-wrap; overflow-wrap: anywhere; }
+    .notes-list { margin: 0; font-size: 14px; }
+    .notes-list dt { font-weight: 600; margin-top: 10px; color: var(--muted); }
+    .notes-list dt:first-child { margin-top: 0; }
+    .notes-list dd { margin: 4px 0 0; overflow-wrap: anywhere; }
+    .audit-table { border-collapse: collapse; width: 100%; margin-top: 20px; font-size: 14px; }
+    .audit-table th, .audit-table td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; overflow-wrap: anywhere; }
+    .audit-table th { font-weight: 500; color: var(--muted); }
+    .audit-table .original-col { color: var(--blue); }
+    .audit-table .generated-col { color: var(--orange); }
+    .program-hash { font: 12px/1.8 var(--mono); color: var(--muted); overflow-wrap: anywhere; grid-column: 1 / -1; }
+    .no-results { padding: 60px 24px; text-align: center; border: 1px solid var(--line); margin-bottom: 40px; }
+    .no-results h2 { font: 500 30px var(--serif); margin: 0 0 12px; }
+    .no-results p { color: var(--muted); }
+    .methodology { border-top: 1px solid var(--ink); padding: 34px 0; display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 34px; }
+    .methodology h2 { font: 500 28px/1.4 var(--serif); margin: 0; }
+    .methodology p { margin: 0 0 12px; }
+    .methodology .definition-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px 28px; margin-top: 20px; }
+    .definition-grid h3 { font: 500 17px var(--serif); margin: 0 0 8px; }
+    .definition-grid p { color: var(--muted); font-size: 14px; }
+    .report-links { display: flex; flex-wrap: wrap; gap: 14px 25px; margin-top: 23px; font-size: 14px; }
+    .footer { border-top: 1px solid var(--line); padding: 21px 0 32px; display: flex; gap: 20px; justify-content: space-between; font: 12px/1.7 var(--mono); color: var(--muted); }
+    .footer span { overflow-wrap: anywhere; }
+    .toast { position: fixed; bottom: 22px; left: 50%; transform: translateX(-50%); z-index: 30; background: var(--ink); color: #f6f8f1; padding: 12px 20px; max-width: calc(100% - 36px); box-shadow: 0 5px 20px #19353b22; font-size: 14px; }
+    .clipboard-fallback { position: fixed; z-index: 25; inset: auto 18px 78px; max-width: 850px; margin: auto; background: var(--card); border: 2px solid var(--blue); padding: 18px; }
+    .clipboard-fallback p { margin: 0 0 10px; font-size: 14px; }
+    .clipboard-fallback textarea { width: 100%; height: 190px; resize: vertical; font: 13px/1.7 var(--mono); border: 1px solid var(--line); }
+    .clipboard-fallback button { margin-top: 12px; }
+    .viewer-dialog { width: min(1240px, calc(100% - 64px)); max-height: calc(100dvh - 48px); margin: auto; padding: 0; border: 1px solid #93a69d; color: var(--ink); background: var(--card); box-shadow: 0 18px 85px #182e3b33; overflow: auto; }
+    .viewer-dialog::backdrop { background: #152a35b3; backdrop-filter: blur(4px); }
+    .viewer-dialog[open] { display: block; }
+    .dialog-header { display: flex; justify-content: space-between; align-items: start; gap: 20px; padding: 22px 26px 15px; border-bottom: 1px solid var(--line); }
+    .dialog-header h2 { font: 500 29px/1.4 var(--serif); margin: 0; }
+    .dialog-header p { margin: 7px 0 0; font-size: 14px; color: var(--muted); }
+    .close-button { border: 1px solid var(--line); padding: 7px 12px; background: transparent; font-size: 14px; white-space: nowrap; }
+    .viewer-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+    .viewport-panel { margin: 0; min-width: 0; }
+    .viewport-panel + .viewport-panel { border-left: 1px solid var(--line); }
+    .viewport-caption { padding: 11px 17px; border-bottom: 1px solid var(--line); font-size: 14px; }
+    .viewport-caption.reference { color: var(--blue); }
+    .viewport-caption.reconstruction { color: var(--orange); }
+    .viewport { height: min(51vh, 510px); min-height: 260px; background: #eef1ef; position: relative; }
+    .viewport canvas, .viewport img { width: 100%; height: 100%; display: block; object-fit: contain; }
+    .viewport canvas { cursor: grab; touch-action: none; outline-offset: -5px; }
+    .viewport canvas.dragging { cursor: grabbing; }
+    .viewport-empty { position: absolute; inset: 0; padding: 28px; display: grid; place-content: center; text-align: center; color: var(--muted); }
+    .dialog-controls { padding: 14px 23px; display: flex; align-items: center; justify-content: space-between; gap: 20px; border-top: 1px solid var(--line); }
+    .dialog-controls p { margin: 0; font-size: 14px; color: var(--muted); }
+    .reset-button { border: 1px solid var(--blue); background: var(--blue-wash); color: var(--blue); padding: 7px 15px; font-size: 14px; white-space: nowrap; }
+    .viewer-status { padding: 0 23px 17px; margin: 0; font-size: 14px; color: var(--muted); overflow-wrap: anywhere; }
+    .fallback-backdrop { display: none; position: fixed; inset: 0; background: #152a35b3; z-index: 19; }
+    .dialog-fallback-open .fallback-backdrop { display: block; }
+    .dialog-fallback-open .viewer-dialog { position: fixed; inset: 24px auto auto 50%; transform: translateX(-50%); z-index: 20; }
+    .reveal { animation: arrive .5s ease-out both; }
+    @keyframes arrive { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    @media (max-width: 1280px) {
+      .container { width: calc(100% - 56px); }
+      .hero { gap: 34px; }
+      .toc { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+      .toc-link { padding: 10px; gap: 4px; }
+      .visual-frame, .code-scroll { height: 360px; }
+      .panel-header { padding-inline: 12px; }
+      .sample-measures { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+      .measure { padding-inline: 12px; }
+      .measure dd { font-size: 16px; }
+    }
+    @media (max-width: 1020px) {
+      .hero { grid-template-columns: minmax(0, 1fr) 260px; gap: 25px; }
+      .hero-note { padding-left: 18px; font-size: 14px; }
+      .toc { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .filter-bar { grid-template-columns: minmax(0, 1fr) 170px 190px; }
+      .filter-count { grid-column: 1 / -1; padding: 0; }
+      .sample-measures { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .measure { border-bottom: 1px solid var(--line); }
+      .measure:nth-child(3) { border-right: 0; }
+      .measure:nth-last-child(-n + 2) { border-bottom: 0; }
+      .sample-header { grid-template-columns: 54px minmax(0, 1fr) auto; gap: 15px; }
+      .sample-number { font-size: 48px; }
+      .sample-heading h2 { font-size: 30px; }
+      .panel-header { align-items: start; flex-direction: column; gap: 2px; min-height: 66px; }
+      .methodology { grid-template-columns: 180px minmax(0, 1fr); }
+    }
+    @media (max-width: 760px) {
+      html { scroll-padding-top: 18px; }
+      .container { width: calc(100% - 36px); }
+      .masthead { padding-top: 19px; }
+      .brand { font-size: 18px; }
+      .issue { font-size: 12px; letter-spacing: .7px; }
+      .hero { display: block; padding-top: 34px; }
+      h1 { font-size: clamp(40px, 10.3vw, 60px); letter-spacing: -1px; }
+      .hero-description { font-size: 16px; margin-top: 21px; }
+      .hero-note { margin-top: 26px; padding-left: 17px; font-size: 15px; }
+      .hero-note .note-index { font-size: 12px; }
+      .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .stat, .stat:first-child { padding: 17px 14px; }
+      .stat:nth-child(2) { border-right: 0; }
+      .stat:nth-child(-n + 2) { border-bottom: 1px solid var(--line); }
+      .stat-value { font-size: 40px; }
+      .stat-label { font-size: 14px; }
+      .evidence-boundary { display: block; padding: 20px; }
+      .evidence-boundary h2 { font-size: 23px; margin-bottom: 14px; }
+      .boundary-kicker { display: none; }
+      .evidence-boundary p { font-size: 15px; }
+      .directory { padding-top: 28px; }
+      .toc { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .toc-link { padding: 10px; }
+      .toc-name { font-size: 14px; }
+      .toc-family { font-size: 12px; }
+      .filter-wrap { position: static; backdrop-filter: none; }
+      .filter-bar { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; }
+      .search-control { grid-column: 1 / -1; }
+      .control input, .control select { font-size: 14px; padding-inline: 9px; }
+      .report-content { padding-top: 29px; }
+      .sample-card { margin-bottom: 44px; scroll-margin-top: 18px; }
+      .sample-header { grid-template-columns: 48px minmax(0, 1fr); gap: 14px; }
+      .sample-number { font-size: 44px; }
+      .sample-heading h2 { font-size: 28px; }
+      .status-pill { grid-column: 2; justify-self: start; margin-top: 0; }
+      .lesson { font-size: 16px; }
+      .sample-grid { grid-template-columns: minmax(0, 1fr); }
+      .panel + .panel { border-left: 0; border-top: 1px solid var(--line); }
+      .panel-header { flex-direction: row; align-items: center; padding: 13px 16px; min-height: 55px; }
+      .visual-frame { height: auto; aspect-ratio: 1.3; min-height: 0; }
+      .code-scroll { height: 395px; }
+      .source-line, .code-lines { font-size: 13px; }
+      .sample-measures { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .measure:nth-child(3) { border-right: 1px solid var(--line); }
+      .measure:nth-child(2n) { border-right: 0; }
+      .measure:nth-child(4) { border-bottom: 1px solid var(--line); }
+      .measure:last-child { grid-column: 1 / -1; }
+      .evaluation-note { flex-direction: column; align-items: start; gap: 11px; }
+      .recovery-body { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+      .audit-table { font-size: 14px; table-layout: fixed; }
+      .audit-table th, .audit-table td { padding: 7px 5px; }
+      .methodology { display: block; padding-block: 27px; }
+      .methodology h2 { margin-bottom: 18px; }
+      .methodology .definition-grid { grid-template-columns: minmax(0, 1fr); gap: 13px; }
+      .footer { flex-direction: column; gap: 7px; }
+      .viewer-dialog { width: calc(100% - 24px); max-height: calc(100dvh - 24px); }
+      .dialog-header { padding: 17px; gap: 12px; }
+      .dialog-header h2 { font-size: 23px; }
+      .dialog-header p { font-size: 14px; }
+      .viewer-grid { grid-template-columns: minmax(0, 1fr); }
+      .viewport-panel + .viewport-panel { border-left: 0; border-top: 1px solid var(--line); }
+      .viewport { height: 30vh; min-height: 210px; }
+      .viewport-caption { padding: 7px 15px; font-size: 14px; }
+      .dialog-controls { padding: 13px 17px; align-items: start; gap: 12px; }
+      .dialog-controls p { font-size: 14px; }
+      .viewer-status { padding-inline: 17px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="container masthead">
+    <a class="brand" href="#top" aria-label="CADLearn，返回页首"><span class="brand-mark" aria-hidden="true"></span>CADLearn</a>
+    <div class="issue">GEOMETRY NOTEBOOK<br>本地实验 / STEP RECOVERY</div>
+  </header>
+
+  <main id="top">
+    <div class="container">
+      <section class="hero reveal" aria-labelledby="report-title">
+        <div>
+          <p class="eyebrow">Study 01 / geometry to editable features</p>
+          <h1 id="report-title">从 STEP<span class="second-line">找回可编辑几何。</span></h1>
+          <p class="hero-description">把边界表示拆解为尺寸、面型与拓扑，再写成独立的 CadQuery 程序。每一件保留原件、真实代码与导出结果，让几何误差和推断边界都可查。</p>
+        </div>
+        <aside class="hero-note">
+          <span class="note-index">READ THE GEOMETRY</span>
+          <p>外形相似不是特征历史相同。<br>实体合法也不是制造许可。</p>
+          <small id="generated-at">正在读取实验记录</small>
+          <small id="experiment-id"></small>
+        </aside>
+      </section>
+
+      <section class="stats" aria-label="实验真实统计">
+        <div class="stat"><span class="stat-value" id="stat-total">-</span><span class="stat-label">逐件对照</span><span class="stat-note">SELECTED STEP SAMPLES</span></div>
+        <div class="stat"><span class="stat-value" id="stat-solid">-</span><span class="stat-label">含材料实体的参考</span><span class="stat-note">SOLID REFERENCES</span></div>
+        <div class="stat"><span class="stat-value" id="stat-surface">-</span><span class="stat-label">仅表面、不闭合壳</span><span class="stat-note">SURFACE ONLY</span></div>
+        <div class="stat"><span class="stat-value" id="stat-lines">-</span><span class="stat-label">冻结重建程序行数</span><span class="stat-note">ACTUAL CODE LINES</span></div>
+      </section>
+
+      <section class="evidence-boundary" aria-labelledby="boundary-title">
+        <div><h2 id="boundary-title">先界定证据，<br>再比较几何。</h2><span class="boundary-kicker">PROTOCOL / RIGHTS / SCOPE</span></div>
+        <div>
+          <p>这些 STEP 来自此前已导出的 BenchCAD 公开合成样本。CC BY 4.0 仅按发布者声明记录，公开可访问不等于权利链已核实；本实验未取得额外制造或训练授权，也不据此推定这些用途已获授权。</p>
+          <p>本轮重建代理未继承原程序上下文，但协调代理此前见过源程序，所以这是隔离上下文的重建演练，<strong>不是严格盲测</strong>。原件与生成件均独立导入 STEP 后渲染，两侧使用同一原生坐标包围盒，没有配准、独立缩放或用源数据集图片替代结果。</p>
+        </div>
+      </section>
+
+      <nav class="directory" aria-label="全部样本目录">
+        <h2 class="section-label">逐件索引 <span>ALL SELECTED PARTS</span></h2>
+        <div id="toc" class="toc"></div>
+      </nav>
+    </div>
+
+    <section class="filter-wrap" aria-label="查找样本">
+      <div class="container filter-bar">
+        <div class="control search-control"><label for="search">搜索名称、类别或重建方法</label><input id="search" type="search" autocomplete="off" placeholder="例如：齿轮、圆角、shell"></div>
+        <div class="control"><label for="filter">筛选几何证据</label><select id="filter"><option value="all">全部样本</option><option value="solid">含材料实体的参考</option><option value="surface">仅表面 / 不闭合壳</option><option value="different">存在几何差异</option><option value="uncertain">失败或未决评估</option></select></div>
+        <div class="control"><label for="jump">选中并跳转</label><select id="jump"><option value="">选择一件</option></select></div>
+        <p class="filter-count" id="filter-count" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <div class="container report-content">
+      <div id="samples"></div>
+      <section class="no-results" id="no-results" hidden><h2>没有匹配的样本</h2><p>换一个名称、类别或方法，或者清除筛选查看全部。</p><button class="viewer-button" id="clear-filter" type="button">查看全部样本</button></section>
+
+      <section class="methodology" aria-labelledby="methodology-title">
+        <h2 id="methodology-title">怎样读这些数值</h2>
+        <div>
+          <p>几何误差、模型有效性与不确定性是不同维度。这里的结论针对当前冻结程序和当前 STEP，不代表产品族的完整设计，也不是原始建模过程的唯一恢复。</p>
+          <div class="definition-grid">
+            <div><h3>实体 IoU</h3><p>基于材料实体的 Boolean 交集与并集，并检查体积守恒。原件或重建件没有实体时明确不适用，不把 Shell 的面积质量当体积。</p></div>
+            <div><h3>包围盒误差</h3><p>比较原生毫米坐标下六个最小、最大坐标的最大绝对差。不进行对齐或尺度重配，位置错误也属于误差。</p></div>
+            <div><h3>表面距离</h3><p>确定性双向采样点到对侧精确 BRep 的距离。显示 max、RMS 与采样数量；它不是完整 Hausdorff 上界，也不是面积加权抽样。</p></div>
+            <div><h3>展示网格与合法性</h3><p>PNG 和交互 3D 来自导入 STEP 的显示网格，不能替代精确曲面评估。合法的 Shell 仍可能不闭合；多个实体也不一定机械连通。</p></div>
+          </div>
+          <div class="report-links" id="report-links"></div>
+          <details class="recovery-details"><summary>数据来源与实验协议的原始记录</summary><pre class="parameter-json" id="protocol-record"></pre></details>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="container footer"><span>CADLearn / 本地 CAD 学习与可复现实验</span><span>OFFLINE ASSETS / NATIVE COORDINATES / EDITABLE PROGRAMS</span></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <section class="clipboard-fallback" id="clipboard-fallback" aria-label="手动复制程序" hidden><p>浏览器阻止了自动复制。下面已选中完整程序，可按 Ctrl+C 或 Command+C 复制；行号不会包含在程序中。</p><textarea id="clipboard-text" readonly aria-label="完整重建程序"></textarea><button class="viewer-button" id="close-clipboard" type="button">关闭复制面板</button></section>
+
+  <div class="fallback-backdrop" id="fallback-backdrop" hidden></div>
+  <dialog class="viewer-dialog" id="viewer-dialog" aria-labelledby="viewer-title" aria-describedby="viewer-description">
+    <div class="dialog-header"><div><h2 id="viewer-title">同步 3D 对照</h2><p id="viewer-description">同一原生坐标包围盒、正交投影、同步视角与缩放。仅用于显示，不参与几何评估。</p></div><button class="close-button" id="close-viewer" type="button" autofocus>关闭 / Esc</button></div>
+    <div class="viewer-grid">
+      <figure class="viewport-panel"><figcaption class="viewport-caption reference" id="viewer-original-label">原始 STEP</figcaption><div class="viewport"><canvas id="original-canvas" tabindex="0" aria-label="原件 3D，拖动旋转，滚轮缩放，方向键旋转"></canvas><img id="original-fallback" alt="原始 STEP 的同尺度静态预览" hidden><div class="viewport-empty" id="original-empty" hidden>原件网格不可用</div></div></figure>
+      <figure class="viewport-panel"><figcaption class="viewport-caption reconstruction" id="viewer-generated-label">生成 STEP</figcaption><div class="viewport"><canvas id="generated-canvas" tabindex="0" aria-label="生成件 3D，拖动旋转，滚轮缩放，方向键旋转"></canvas><img id="generated-fallback" alt="生成 STEP 的同尺度静态预览" hidden><div class="viewport-empty" id="generated-empty" hidden>未生成 STEP，无法进行两侧 3D 对照</div></div></figure>
+    </div>
+    <div class="dialog-controls"><p>拖动任一视窗旋转，滚轮缩放。键盘方向键旋转，+ / - 缩放；没有自动旋转。</p><button class="reset-button" id="reset-view" type="button">重置视角</button></div>
+    <p class="viewer-status" id="viewer-status" role="status" aria-live="polite"></p>
+  </dialog>
+
+  <script type="application/json" id="report-data">__CADLEARN_REPORT_JSON__</script>
+  <script>
+    "use strict";
+    (() => {
+      const byId = id => document.getElementById(id);
+      const node = (tag, className, text) => {
+        const element = document.createElement(tag);
+        if (className) element.className = className;
+        if (text !== undefined && text !== null) element.textContent = String(text);
+        return element;
+      };
+      let data;
+      try {
+        data = JSON.parse(byId("report-data").textContent);
+        if (!Array.isArray(data.samples)) throw new Error("样本数组不存在");
+      } catch (error) {
+        byId("samples").append(node("p", "evaluation-error", "无法读取报告数据：" + error.message));
+        return;
+      }
+      const samples = data.samples;
+      const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      const families = {
+        ball_knob: "球头手柄", bolt: "六角头螺栓", helical_gear: "斜齿轮", hex_nut: "六角孔壳",
+        hinge: "铰链组件", knob: "锥台旋钮", pipe_elbow: "法兰弯管", spacer_ring: "薄壁隔圈",
+        tee_nut: "法兰筒形螺母", washer: "单端圆角垫圈"
+      };
+      const titleOf = sample => families[sample.family] || sample.title || sample.name || sample.family || sample.id;
+      const textValue = value => value === undefined || value === null ? "未提供" : typeof value === "object" ? JSON.stringify(value, null, 2) : String(value);
+      const finite = value => typeof value === "number" && Number.isFinite(value);
+      const formatNumber = value => {
+        if (!finite(value)) return "未提供";
+        if (value === 0) return "0";
+        if (Math.abs(value) < 0.0001 || Math.abs(value) >= 1000000) return value.toExponential(3);
+        return value.toLocaleString("en-US", { maximumFractionDigits: 6, useGrouping: false });
+      };
+      const distanceText = value => finite(value) ? formatNumber(value) + " mm" : "未提供";
+      const safeHref = value => {
+        if (typeof value !== "string" || /[\u0000-\u001f]/.test(value)) return null;
+        try {
+          const url = new URL(value, window.location.href);
+          return ["file:", "http:", "https:"].includes(url.protocol) ? value : null;
+        } catch (_) { return null; }
+      };
+      const imageSource = value => typeof value === "string" && value.startsWith("data:image/png;base64,") ? value : "";
+      const artifactLink = (href, label, filename) => {
+        const link = node("a", "artifact-link", label);
+        const safe = safeHref(href);
+        if (safe) { link.href = safe; if (filename) link.download = filename; }
+        else { link.removeAttribute("href"); link.setAttribute("aria-disabled", "true"); }
+        return link;
+      };
+      const metricsOf = sample => sample.metrics || {};
+      const referenceOf = sample => metricsOf(sample).reference || {};
+      const generatedOf = sample => sample.status === "completed" ? sample.reconstructed : null;
+      const codeLinesOf = sample => Array.isArray(sample.code_lines) ? sample.code_lines : [];
+      const numberOf = index => String(index).padStart(2, "0");
+      const domIdOf = (sample, index) => "sample-" + String(sample.id || index).replace(/[^a-zA-Z0-9_-]/g, "-");
+      const topologyCaption = stats => {
+        if (!stats || typeof stats.solids !== "number") return "拓扑统计未提供";
+        const valid = stats.valid === true ? "几何有效" : stats.valid === false ? "几何无效" : "有效性未提供";
+        const topology = stats.solids === 0 ? (stats.closed === false ? "不闭合壳 / 0 实体" : "仅表面 / 0 实体") : stats.solids + " 实体";
+        return topology + " · " + textValue(stats.faces) + " 面 · " + valid;
+      };
+      const classificationOf = sample => {
+        const metrics = metricsOf(sample);
+        if (sample.status !== "completed" || !sample.reconstructed) return { text: "未生成", className: "failure" };
+        if (metrics.status === "failure") return { text: "评估失败 / 未决", className: "failure" };
+        if (metrics.status === "surface_only") return { text: "仅表面对照", className: "surface" };
+        if (metrics.classification === "within_tolerance") return { text: "数值容差内", className: "" };
+        if (metrics.classification === "outside_tolerance") return { text: "存在几何差异", className: "different" };
+        return { text: "评估未决", className: "unknown" };
+      };
+      byId("stat-total").textContent = String(samples.length);
+      byId("stat-solid").textContent = String(samples.filter(sample => referenceOf(sample).solids > 0).length);
+      byId("stat-surface").textContent = String(samples.filter(sample => referenceOf(sample).solids === 0).length);
+      byId("stat-lines").textContent = String(samples.reduce((total, sample) => total + codeLinesOf(sample).length, 0));
+      const meta = data.meta || {};
+      const date = new Date(meta.generated_at);
+      byId("generated-at").textContent = "生成于 " + (Number.isNaN(date.getTime()) ? textValue(meta.generated_at) : date.toLocaleString("zh-CN", { timeZone: "Asia/Shanghai", hour12: false }));
+      byId("experiment-id").textContent = textValue(meta.experiment_id);
+      byId("protocol-record").textContent = JSON.stringify({ source: meta.source, protocol: meta.protocol, integrity: data.integrity }, null, 2);
+      for (const [key, label] of Object.entries({ knowledge: "学习笔记", strategy: "数据策略与权利边界", skill: "可复用重建技能", summary: "原始评估摘要 JSON" })) {
+        const href = meta.links && meta.links[key];
+        if (safeHref(href)) byId("report-links").append(artifactLink(href, label));
+      }
+
+      let toastTimer;
+      function toast(message) {
+        clearTimeout(toastTimer);
+        byId("toast").textContent = message;
+        byId("toast").hidden = false;
+        toastTimer = setTimeout(() => { byId("toast").hidden = true; }, 4300);
+      }
+      async function copyCode(sample, button) {
+        const code = typeof sample.code === "string" ? sample.code : codeLinesOf(sample).join("\n");
+        if (navigator.clipboard && window.isSecureContext) {
+          try { await navigator.clipboard.writeText(code); toast("已复制完整程序，不含行号。"); return; } catch (_) { /* Local-file fallback below. */ }
+        }
+        const textarea = node("textarea");
+        textarea.value = code;
+        textarea.readOnly = true;
+        textarea.style.cssText = "position:fixed;top:0;left:0;width:2px;height:2px;opacity:0;";
+        document.body.append(textarea);
+        textarea.focus();
+        textarea.select();
+        let copied = false;
+        try { copied = document.execCommand("copy"); } catch (_) { copied = false; }
+        textarea.remove();
+        if (copied) { button.focus({ preventScroll: true }); toast("已复制完整程序，不含行号。"); }
+        else {
+          byId("clipboard-fallback").hidden = false;
+          byId("clipboard-text").value = code;
+          byId("clipboard-text").focus();
+          byId("clipboard-text").select();
+          toast("自动复制不可用，已选中完整程序供手动复制。");
+        }
+      }
+      byId("close-clipboard").addEventListener("click", () => { byId("clipboard-fallback").hidden = true; });
+
+      function makeVisual(sample, kind) {
+        const original = kind === "original";
+        const visual = original ? sample.original : generatedOf(sample);
+        const stats = original ? referenceOf(sample) : metricsOf(sample).reconstructed;
+        const panel = node("figure", "panel " + (original ? "original" : "generated"));
+        const header = node("figcaption", "panel-header");
+        header.append(node("span", "panel-title", original ? "原始 STEP" : "生成 STEP"), node("span", "panel-kicker", original ? "REFERENCE / BLUE" : "RECONSTRUCTED / ORANGE"));
+        const frame = node("div", "visual-frame");
+        if (visual && imageSource(visual.image)) {
+          const image = node("img", "visual-image");
+          image.src = imageSource(visual.image);
+          image.alt = titleOf(sample) + (original ? "：独立导入原始 STEP 的真实预览" : "：独立导入重建导出 STEP 的真实预览") + "，两侧使用同一包围盒与相机";
+          image.loading = "lazy";
+          image.decoding = "async";
+          frame.append(image);
+        } else {
+          const empty = node("div", "empty-preview");
+          empty.append(node("span", "empty-label", "NO EXPORTED STEP"), node("h4", null, original ? "原件预览不可用" : "未生成"), node("p", null, sample.error || "没有可用于显示的导出 STEP。"));
+          frame.append(empty);
+        }
+        const footer = node("div", "panel-footer");
+        footer.append(node("span", "topology-caption", visual ? topologyCaption(stats) : "无生成 STEP，不作几何结论"));
+        if (visual) footer.append(artifactLink(visual.step_href, original ? "下载原始 STEP" : "下载生成 STEP", String(sample.id) + (original ? "-original.step" : "-reconstructed.step")));
+        panel.append(header, frame, footer);
+        return panel;
+      }
+
+      function makeCodePanel(sample) {
+        const lines = codeLinesOf(sample);
+        const panel = node("section", "panel code-panel");
+        const header = node("div", "panel-header");
+        header.append(node("span", "panel-title", "独立重建程序"), node("span", "panel-kicker", "PYTHON / " + lines.length + " LINES"));
+        const scroll = node("div", "code-scroll");
+        scroll.tabIndex = 0;
+        scroll.setAttribute("role", "region");
+        scroll.setAttribute("aria-label", titleOf(sample) + "的完整重建程序，共 " + lines.length + " 行，可滚动查看全文");
+        const list = node("ol", "code-lines");
+        lines.forEach((line, index) => {
+          const item = node("li", "code-line");
+          const number = node("span", "line-number", index + 1);
+          number.setAttribute("aria-hidden", "true");
+          item.append(number, node("code", "source-line", String(line) || " "));
+          list.append(item);
+        });
+        scroll.append(list);
+        const footer = node("div", "panel-footer");
+        const actions = node("div", "panel-actions");
+        const copy = node("button", "text-button", "复制完整程序");
+        copy.type = "button";
+        copy.addEventListener("click", () => copyCode(sample, copy));
+        actions.append(copy, artifactLink(sample.program_href, "下载 .py", String(sample.id) + ".py"));
+        footer.append(node("span", "topology-caption", "真实逐行行号 · 冻结版本 · 全文可滚动"), actions);
+        panel.append(header, scroll, footer);
+        return panel;
+      }
+
+      function addMeasure(list, label, value, note, unavailable) {
+        const measure = node("div", "measure");
+        measure.append(node("dt", null, label), node("dd", unavailable ? "unavailable" : null, value), node("span", "measure-note", note));
+        list.append(measure);
+      }
+
+      function makeMeasures(sample) {
+        const m = metricsOf(sample);
+        const surface = m.surface_distance_mm || {};
+        const hasMaterial = referenceOf(sample).solids > 0 && (m.reconstructed || {}).solids > 0;
+        const surfaceOnly = referenceOf(sample).solids === 0 || (m.reconstructed || {}).solids === 0;
+        const notGenerated = sample.status !== "completed" || !sample.reconstructed;
+        const validIou = hasMaterial && m.boolean_status === "ok" && finite(m.iou);
+        const list = node("dl", "sample-measures");
+        addMeasure(list, "实体 IoU", notGenerated ? "未生成：无法比较" : validIou ? m.iou.toPrecision(9) : surfaceOnly ? "不适用：无材料实体" : "不可用：Boolean 未确认", "材料交集 / 并集", !validIou);
+        addMeasure(list, "包围盒最大坐标误差", distanceText(m.bbox_max_coordinate_error_mm), "原生坐标，不配准", !finite(m.bbox_max_coordinate_error_mm));
+        addMeasure(list, "双向采样表面 max", distanceText(surface.max), finite(surface.count) ? surface.count + " 个采样点，非 Hausdorff" : "采样统计未提供", !finite(surface.max));
+        addMeasure(list, "双向采样表面 RMS", distanceText(surface.rms), "P95 " + distanceText(surface.p95), !finite(surface.rms));
+        const volume = hasMaterial && finite(m.relative_volume_error);
+        addMeasure(list, "材料体积相对误差", notGenerated ? "未生成：无法比较" : volume ? formatNumber(m.relative_volume_error * 100) + "%" : surfaceOnly ? "不适用：仅表面" : "未提供", "有效实体材料，不取壳的质量", !volume);
+        return list;
+      }
+
+      function makeDetails(sample) {
+        const details = node("details", "recovery-details");
+        details.append(node("summary", null, "可编辑参数、重建假设与拓扑记录"));
+        const body = node("div", "recovery-body");
+        const params = node("section");
+        params.append(node("h3", "detail-heading", "PARAMETERS / 可编辑尺寸"), node("pre", "parameter-json", JSON.stringify(sample.parameters || {}, null, 2)));
+        const notes = node("section");
+        notes.append(node("h3", "detail-heading", "RECOVERY NOTES / 证据与限制"));
+        const list = node("dl", "notes-list");
+        const noteLabels = { method: "方法", observations: "几何观察", assumptions: "假设", limitations: "局限", uncertainty: "不确定性" };
+        for (const [key, value] of Object.entries(sample.recovery_notes || {})) list.append(node("dt", null, noteLabels[key] || key), node("dd", null, textValue(value)));
+        notes.append(list);
+        body.append(params, notes);
+        const table = node("table", "audit-table");
+        const head = node("thead");
+        const header = node("tr");
+        header.append(node("th", null, "拓扑 / 材料"), node("th", "original-col", "原件"), node("th", "generated-col", "重建"));
+        head.append(header);
+        const tbody = node("tbody");
+        const pair = [referenceOf(sample), metricsOf(sample).reconstructed || {}];
+        const rows = [
+          ["根拓扑", stats => textValue(stats.root_type)],
+          ["实体数 / 面数", stats => textValue(stats.solids) + " / " + textValue(stats.faces)],
+          ["闭合", stats => stats.closed === true ? "是" : stats.closed === false ? "否" : "未提供"],
+          ["几何有效", stats => stats.valid === true ? "是" : stats.valid === false ? "否" : "未提供"],
+          ["材料体积 mm³", stats => stats.solids === 0 ? "不适用：无实体" : finite(stats.material_volume_mm3) ? formatNumber(stats.material_volume_mm3) : "不可用"]
+        ];
+        for (const [label, format] of rows) {
+          const tr = node("tr");
+          tr.append(node("th", null, label), ...pair.map(stats => node("td", null, format(stats))));
+          tbody.append(tr);
+        }
+        table.append(head, tbody);
+        params.append(table);
+        body.append(node("div", "program-hash", "FROZEN PROGRAM SHA256 / " + textValue(sample.program_sha256)));
+        details.append(body);
+        return details;
+      }
+
+      const records = [];
+      samples.forEach((sample, index) => {
+        const id = domIdOf(sample, index);
+        const section = node("article", "sample-card");
+        section.id = id;
+        section.tabIndex = -1;
+        section.setAttribute("aria-labelledby", id + "-title");
+        const header = node("header", "sample-header");
+        const heading = node("div", "sample-heading");
+        const title = node("h2", null, titleOf(sample));
+        title.id = id + "-title";
+        heading.append(title, node("span", "family-tag", String(sample.id) + " / " + String(sample.family || "")));
+        const classification = classificationOf(sample);
+        header.append(node("span", "sample-number", numberOf(index)), heading, node("span", "status-pill " + classification.className, classification.text));
+        const lesson = node("p", "lesson", sample.lesson || "几何等价不等于唯一原始建模历史。");
+        const method = node("p", "method");
+        method.append(node("span", "method-label", "METHOD"), node("span", null, (sample.recovery_notes || {}).method || "按几何观察恢复独立可编辑特征。"));
+        const grid = node("div", "sample-grid");
+        grid.append(makeVisual(sample, "original"), makeCodePanel(sample), makeVisual(sample, "generated"));
+        const m = metricsOf(sample);
+        const note = node("div", "evaluation-note");
+        const isSurface = referenceOf(sample).solids === 0;
+        let evaluationText = isSurface ? "仅表面参考：体积与 IoU 不适用。" : "实体材料比较：" + textValue(m.boolean_status) + "。";
+        evaluationText += m.classification === "within_tolerance" ? " 当前采样与适用指标在设定容差内。" : m.classification === "outside_tolerance" ? " 至少一个适用指标超出设定容差。" : " 当前证据不足以作容差内结论。";
+        note.append(node("span", null, evaluationText));
+        const open = node("button", "viewer-button", "打开同步 3D 对照");
+        open.type = "button";
+        open.addEventListener("click", () => openViewer(sample, open));
+        note.append(open);
+        section.append(header, lesson, method, grid, makeMeasures(sample), note);
+        const errors = [];
+        if (sample.error) errors.push(textValue(sample.error));
+        if (Array.isArray(m.errors)) errors.push(...m.errors.map(textValue));
+        if (errors.length) section.append(node("p", "evaluation-error", "异常记录：" + errors.join("；")));
+        section.append(makeDetails(sample));
+        byId("samples").append(section);
+
+        const link = node("a", "toc-link");
+        link.href = "#" + id;
+        const linkTitle = node("span");
+        linkTitle.append(node("span", "toc-name", titleOf(sample)), node("span", "toc-family", sample.family));
+        link.append(node("span", "toc-number", numberOf(index)), linkTitle);
+        link.addEventListener("click", event => { event.preventDefault(); jumpTo(id); });
+        byId("toc").append(link);
+        const option = node("option", null, numberOf(index) + " · " + titleOf(sample));
+        option.value = id;
+        byId("jump").append(option);
+        const searchText = [sample.id, sample.family, titleOf(sample), sample.lesson, JSON.stringify(sample.recovery_notes || {})].join(" ").toLocaleLowerCase();
+        records.push({ sample, section, link, searchText, id });
+      });
+
+      function applyFilters() {
+        const query = byId("search").value.trim().toLocaleLowerCase();
+        const filter = byId("filter").value;
+        let visible = 0;
+        for (const record of records) {
+          const m = metricsOf(record.sample);
+          const solidCount = referenceOf(record.sample).solids;
+          const matchType = filter === "all" || filter === "solid" && solidCount > 0 || filter === "surface" && solidCount === 0 || filter === "different" && m.classification === "outside_tolerance" || filter === "uncertain" && (record.sample.status !== "completed" || m.status === "failure" || !m.classification || m.classification === "inconclusive");
+          record.section.hidden = !(matchType && (!query || record.searchText.includes(query)));
+          if (!record.section.hidden) visible++;
+        }
+        byId("filter-count").textContent = visible + " / " + samples.length + " 件显示";
+        byId("no-results").hidden = visible !== 0;
+      }
+      function selectIndex(id) {
+        for (const record of records) {
+          if (record.id === id) record.link.setAttribute("aria-current", "true");
+          else record.link.removeAttribute("aria-current");
+        }
+        byId("jump").value = id;
+      }
+      function jumpTo(id) {
+        const record = records.find(item => item.id === id);
+        if (!record) return;
+        if (record.section.hidden) { byId("search").value = ""; byId("filter").value = "all"; applyFilters(); }
+        selectIndex(id);
+        record.section.scrollIntoView({ behavior: reducedMotion ? "auto" : "smooth", block: "start" });
+        record.section.focus({ preventScroll: true });
+        try { history.replaceState(null, "", "#" + id); } catch (_) { /* Fragment updates are optional on file URLs. */ }
+      }
+      byId("search").addEventListener("input", applyFilters);
+      byId("filter").addEventListener("change", applyFilters);
+      byId("jump").addEventListener("change", event => jumpTo(event.target.value));
+      byId("clear-filter").addEventListener("click", () => { byId("search").value = ""; byId("filter").value = "all"; applyFilters(); });
+      applyFilters();
+      if ("IntersectionObserver" in window) {
+        const observer = new IntersectionObserver(entries => {
+          for (const entry of entries) if (entry.isIntersecting) selectIndex(entry.target.id);
+        }, { rootMargin: "-8% 0px -72% 0px", threshold: 0 });
+        records.forEach(record => observer.observe(record.section));
+      }
+      if (window.location.hash) {
+        const initial = window.location.hash.slice(1);
+        if (records.some(record => record.id === initial)) requestAnimationFrame(() => jumpTo(initial));
+      }
+
+      // Two reusable contexts, one shared native-coordinate camera, no auto-rotation.
+      const dialog = byId("viewer-dialog");
+      const canvases = [byId("original-canvas"), byId("generated-canvas")];
+      const fallbackImages = [byId("original-fallback"), byId("generated-fallback")];
+      const emptyViews = [byId("original-empty"), byId("generated-empty")];
+      const defaultCamera = () => ({ azimuth: -56 * Math.PI / 180, elevation: 23 * Math.PI / 180, zoom: 1 });
+      let camera = defaultCamera();
+      let selectedSample = null;
+      let opener = null;
+      let renderers = [null, null];
+      let rendererAttempted = false;
+      let rendererFailureReason = "WebGL 不可用。";
+      let webglReady = false;
+      let frameRequested = false;
+      let dragging = null;
+
+      const clamp = (value, min, max) => Math.max(min, Math.min(max, value));
+      const dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
+      const cross = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
+      const normalize = value => {
+        const length = Math.hypot(...value) || 1;
+        return value.map(item => item / length);
+      };
+      function multiply(a, b) {
+        const out = new Float32Array(16);
+        for (let column = 0; column < 4; column++) for (let row = 0; row < 4; row++) {
+          for (let k = 0; k < 4; k++) out[column * 4 + row] += a[k * 4 + row] * b[column * 4 + k];
+        }
+        return out;
+      }
+      function viewMatrix() {
+        const direction = [Math.cos(camera.elevation) * Math.cos(camera.azimuth), Math.cos(camera.elevation) * Math.sin(camera.azimuth), Math.sin(camera.elevation)];
+        const eye = direction.map(value => value * 5);
+        const right = normalize(cross([0, 0, 1], direction));
+        const up = cross(direction, right);
+        return new Float32Array([
+          right[0], up[0], direction[0], 0,
+          right[1], up[1], direction[1], 0,
+          right[2], up[2], direction[2], 0,
+          -dot(right, eye), -dot(up, eye), -dot(direction, eye), 1
+        ]);
+      }
+      function orthographic(aspect) {
+        const extent = 1.85 / camera.zoom;
+        const x = aspect >= 1 ? extent * aspect : extent;
+        const y = aspect >= 1 ? extent : extent / aspect;
+        const near = 0.1, far = 12;
+        return new Float32Array([1 / x, 0, 0, 0, 0, 1 / y, 0, 0, 0, 0, -2 / (far - near), 0, 0, 0, -(far + near) / (far - near), 1]);
+      }
+      function createRenderer(canvas, color) {
+        const gl = canvas.getContext("webgl", { alpha: false, antialias: true, depth: true, preserveDrawingBuffer: false });
+        if (!gl) throw new Error("浏览器没有可用的 WebGL 上下文");
+        function shader(type, source) {
+          const object = gl.createShader(type);
+          gl.shaderSource(object, source);
+          gl.compileShader(object);
+          if (!gl.getShaderParameter(object, gl.COMPILE_STATUS)) { const error = gl.getShaderInfoLog(object); gl.deleteShader(object); throw new Error(error); }
+          return object;
+        }
+        const vertex = shader(gl.VERTEX_SHADER, "attribute vec3 a_position; attribute vec3 a_normal; uniform mat4 u_mvp; uniform mat3 u_normal; varying vec3 v_normal; void main(){ v_normal = u_normal * a_normal; gl_Position = u_mvp * vec4(a_position,1.0); }");
+        const fragment = shader(gl.FRAGMENT_SHADER, "precision mediump float; varying vec3 v_normal; uniform vec3 u_color; void main(){ vec3 n = normalize(v_normal); vec3 light = normalize(vec3(-0.3,0.55,1.0)); float diffuse = abs(dot(n,light)); float shade = 0.34 + 0.66 * diffuse; gl_FragColor = vec4(u_color * shade,1.0); }");
+        const program = gl.createProgram();
+        gl.attachShader(program, vertex);
+        gl.attachShader(program, fragment);
+        gl.linkProgram(program);
+        gl.deleteShader(vertex);
+        gl.deleteShader(fragment);
+        if (!gl.getProgramParameter(program, gl.LINK_STATUS)) throw new Error(gl.getProgramInfoLog(program));
+        const positionLocation = gl.getAttribLocation(program, "a_position");
+        const normalLocation = gl.getAttribLocation(program, "a_normal");
+        const mvpLocation = gl.getUniformLocation(program, "u_mvp");
+        const normalMatrixLocation = gl.getUniformLocation(program, "u_normal");
+        const colorLocation = gl.getUniformLocation(program, "u_color");
+        let buffer = null;
+        let count = 0;
+        return {
+          setMesh(mesh, commonBounds) {
+            if (buffer) gl.deleteBuffer(buffer);
+            buffer = null;
+            count = 0;
+            if (!mesh) return;
+            if (!Array.isArray(mesh.vertices) || !Array.isArray(mesh.triangles) || !commonBounds || !Array.isArray(commonBounds.min) || !Array.isArray(commonBounds.max)) throw new Error("显示网格或共同包围盒缺失");
+            const low = commonBounds.min, high = commonBounds.max;
+            if (![...low, ...high].every(finite)) throw new Error("共同包围盒含无效坐标");
+            const center = low.map((value, axis) => (value + high[axis]) / 2);
+            const scale = 2 / Math.max(...high.map((value, axis) => value - low[axis]), 1e-8);
+            const points = mesh.vertices;
+            const values = new Float32Array(mesh.triangles.length * 18);
+            let cursor = 0;
+            for (const triangle of mesh.triangles) {
+              if (!Array.isArray(triangle) || triangle.length !== 3) throw new Error("显示三角形无效");
+              const vertices = triangle.map(index => {
+                const point = points[index];
+                if (!Array.isArray(point) || point.length !== 3 || !point.every(finite)) throw new Error("显示网格顶点无效");
+                return point.map((value, axis) => (value - center[axis]) * scale);
+              });
+              const a = vertices[1].map((value, axis) => value - vertices[0][axis]);
+              const b = vertices[2].map((value, axis) => value - vertices[0][axis]);
+              const normal = cross(a, b);
+              const length = Math.hypot(...normal);
+              if (length < 1e-12) continue;
+              for (const point of vertices) {
+                values.set(point, cursor); cursor += 3;
+                values.set(normal.map(value => value / length), cursor); cursor += 3;
+              }
+            }
+            if (!cursor) throw new Error("显示网格没有非退化三角形");
+            count = cursor / 6;
+            buffer = gl.createBuffer();
+            if (!buffer) throw new Error("GPU 无法分配显示网格缓冲区");
+            gl.bindBuffer(gl.ARRAY_BUFFER, buffer);
+            gl.bufferData(gl.ARRAY_BUFFER, values.subarray(0, cursor), gl.STATIC_DRAW);
+            const uploadError = gl.getError();
+            if (uploadError !== gl.NO_ERROR) throw new Error("GPU 网格上传失败，GL 错误 " + uploadError);
+          },
+          draw() {
+            if (gl.isContextLost()) throw new Error("WebGL 上下文已失效");
+            const rect = canvas.getBoundingClientRect();
+            if (rect.width < 1 || rect.height < 1) return;
+            const ratio = Math.min(window.devicePixelRatio || 1, 2);
+            const width = Math.max(1, Math.round(rect.width * ratio));
+            const height = Math.max(1, Math.round(rect.height * ratio));
+            if (canvas.width !== width || canvas.height !== height) { canvas.width = width; canvas.height = height; }
+            gl.viewport(0, 0, width, height);
+            gl.clearColor(0.9333, 0.9451, 0.9373, 1);
+            gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
+            if (!buffer || !count) return;
+            gl.enable(gl.DEPTH_TEST);
+            gl.depthFunc(gl.LEQUAL);
+            gl.disable(gl.CULL_FACE);
+            gl.useProgram(program);
+            gl.bindBuffer(gl.ARRAY_BUFFER, buffer);
+            gl.enableVertexAttribArray(positionLocation);
+            gl.vertexAttribPointer(positionLocation, 3, gl.FLOAT, false, 24, 0);
+            gl.enableVertexAttribArray(normalLocation);
+            gl.vertexAttribPointer(normalLocation, 3, gl.FLOAT, false, 24, 12);
+            const view = viewMatrix();
+            gl.uniformMatrix4fv(mvpLocation, false, multiply(orthographic(width / height), view));
+            gl.uniformMatrix3fv(normalMatrixLocation, false, new Float32Array([view[0], view[1], view[2], view[4], view[5], view[6], view[8], view[9], view[10]]));
+            gl.uniform3fv(colorLocation, color);
+            gl.drawArrays(gl.TRIANGLES, 0, count);
+            const drawError = gl.getError();
+            if (drawError !== gl.NO_ERROR) throw new Error("GPU 绘制失败，GL 错误 " + drawError);
+          },
+          dispose() { if (buffer) gl.deleteBuffer(buffer); gl.deleteProgram(program); }
+        };
+      }
+      function isDialogOpen() { return dialog.hasAttribute("open"); }
+      function setFallback(message) {
+        webglReady = false;
+        rendererFailureReason = message;
+        const visuals = selectedSample ? [selectedSample.original, generatedOf(selectedSample)] : [null, null];
+        visuals.forEach((visual, index) => {
+          canvases[index].hidden = true;
+          const src = visual && imageSource(visual.image);
+          fallbackImages[index].hidden = !src;
+          emptyViews[index].hidden = Boolean(src);
+          if (src) fallbackImages[index].src = src;
+        });
+        byId("viewer-status").textContent = message + " 已退回同尺度 STEP 静态 PNG；拖动与缩放当前不可用。";
+      }
+      function ensureRenderers() {
+        if (!rendererAttempted) {
+          rendererAttempted = true;
+          try {
+            renderers = [createRenderer(canvases[0], new Float32Array([0.224, 0.443, 0.541])), createRenderer(canvases[1], new Float32Array([0.741, 0.412, 0.263]))];
+          } catch (error) {
+            rendererFailureReason = "WebGL 不可用：" + error.message + "。";
+            setFallback(rendererFailureReason);
+            return false;
+          }
+        }
+        const ready = renderers.every(Boolean);
+        if (!ready) setFallback(rendererFailureReason);
+        return ready;
+      }
+      function activateMeshes() {
+        if (!selectedSample || !ensureRenderers()) return;
+        const visuals = [selectedSample.original, generatedOf(selectedSample)];
+        try {
+          visuals.forEach((visual, index) => {
+            renderers[index].setMesh(visual && visual.mesh, selectedSample.common_bounds_mm);
+            const available = Boolean(visual && visual.mesh);
+            canvases[index].hidden = !available;
+            fallbackImages[index].hidden = true;
+            emptyViews[index].hidden = available;
+          });
+          webglReady = true;
+          byId("viewer-status").textContent = "两个复用视窗，共同包围盒归一化；深度测试与双面光照开启。" + (generatedOf(selectedSample) ? " 网格仅用于显示，数值指标来自精确 STEP/BRep。" : " 此样本未生成，仅显示原件。 ");
+          requestDraw();
+        } catch (error) { setFallback("3D 显示失败：" + error.message + "。"); }
+      }
+      function requestDraw() {
+        if (frameRequested || !isDialogOpen() || !webglReady) return;
+        frameRequested = true;
+        requestAnimationFrame(() => {
+          frameRequested = false;
+          if (!isDialogOpen() || !webglReady) return;
+          try { renderers.forEach(renderer => renderer.draw()); }
+          catch (error) { setFallback("WebGL 渲染不可用：" + error.message + "。"); }
+        });
+      }
+      function openViewer(sample, button) {
+        selectedSample = sample;
+        opener = button;
+        camera = defaultCamera();
+        byId("viewer-title").textContent = titleOf(sample) + " / 同步 3D 对照";
+        byId("viewer-original-label").textContent = "原始 STEP · " + topologyCaption(referenceOf(sample));
+        byId("viewer-generated-label").textContent = generatedOf(sample) ? "生成 STEP · " + topologyCaption(metricsOf(sample).reconstructed) : "生成 STEP · 未生成";
+        if (typeof dialog.showModal === "function") dialog.showModal();
+        else { dialog.setAttribute("open", ""); document.body.classList.add("dialog-fallback-open"); byId("fallback-backdrop").hidden = false; }
+        document.body.style.overflow = "hidden";
+        byId("close-viewer").focus({ preventScroll: true });
+        activateMeshes();
+      }
+      function finishClose() {
+        document.body.classList.remove("dialog-fallback-open");
+        byId("fallback-backdrop").hidden = true;
+        document.body.style.overflow = "";
+        dragging = null;
+        canvases.forEach(canvas => canvas.classList.remove("dragging"));
+        if (opener) opener.focus({ preventScroll: true });
+      }
+      function closeViewer() {
+        if (!isDialogOpen()) return;
+        if (typeof dialog.close === "function") dialog.close();
+        else { dialog.removeAttribute("open"); finishClose(); }
+      }
+      byId("close-viewer").addEventListener("click", closeViewer);
+      byId("fallback-backdrop").addEventListener("click", closeViewer);
+      dialog.addEventListener("close", finishClose);
+      dialog.addEventListener("cancel", event => { event.preventDefault(); closeViewer(); });
+      dialog.addEventListener("click", event => {
+        if (event.target !== dialog) return;
+        const rect = dialog.getBoundingClientRect();
+        if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) closeViewer();
+      });
+      dialog.addEventListener("keydown", event => {
+        if (event.key === "Escape") { event.preventDefault(); closeViewer(); }
+        if (event.key === "Tab" && document.body.classList.contains("dialog-fallback-open")) {
+          const focusable = [...dialog.querySelectorAll("button, canvas[tabindex]")].filter(element => !element.hidden);
+          const first = focusable[0], last = focusable[focusable.length - 1];
+          if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
+          else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
+        }
+      });
+      byId("reset-view").addEventListener("click", () => { camera = defaultCamera(); requestDraw(); });
+      canvases.forEach((canvas, canvasIndex) => {
+        canvas.addEventListener("pointerdown", event => {
+          if (!webglReady || event.button !== 0) return;
+          dragging = { id: event.pointerId, x: event.clientX, y: event.clientY, canvas };
+          canvas.setPointerCapture(event.pointerId);
+          canvas.classList.add("dragging");
+          canvas.focus({ preventScroll: true });
+          event.preventDefault();
+        });
+        canvas.addEventListener("pointermove", event => {
+          if (!dragging || dragging.id !== event.pointerId || dragging.canvas !== canvas) return;
+          camera.azimuth -= (event.clientX - dragging.x) * 0.009;
+          camera.elevation = clamp(camera.elevation + (event.clientY - dragging.y) * 0.009, -1.54, 1.54);
+          dragging.x = event.clientX; dragging.y = event.clientY;
+          requestDraw();
+        });
+        const endDrag = event => {
+          if (dragging && dragging.id === event.pointerId) dragging = null;
+          canvas.classList.remove("dragging");
+        };
+        canvas.addEventListener("pointerup", endDrag);
+        canvas.addEventListener("pointercancel", endDrag);
+        canvas.addEventListener("lostpointercapture", endDrag);
+        canvas.addEventListener("wheel", event => {
+          if (!webglReady || !isDialogOpen()) return;
+          event.preventDefault();
+          camera.zoom = clamp(camera.zoom * Math.exp(-event.deltaY * 0.0015), 0.35, 5);
+          requestDraw();
+        }, { passive: false });
+        canvas.addEventListener("keydown", event => {
+          if (!webglReady) return;
+          if (event.key === "ArrowLeft") camera.azimuth -= 0.09;
+          else if (event.key === "ArrowRight") camera.azimuth += 0.09;
+          else if (event.key === "ArrowUp") camera.elevation = clamp(camera.elevation + 0.09, -1.54, 1.54);
+          else if (event.key === "ArrowDown") camera.elevation = clamp(camera.elevation - 0.09, -1.54, 1.54);
+          else if (event.key === "+" || event.key === "=") camera.zoom = clamp(camera.zoom * 1.12, 0.35, 5);
+          else if (event.key === "-" || event.key === "_") camera.zoom = clamp(camera.zoom / 1.12, 0.35, 5);
+          else if (event.key.toLowerCase() === "r") camera = defaultCamera();
+          else return;
+          event.preventDefault(); requestDraw();
+        });
+        canvas.addEventListener("webglcontextlost", event => {
+          event.preventDefault();
+          renderers[canvasIndex] = null;
+          setFallback("WebGL 上下文失效。");
+        });
+        canvas.addEventListener("webglcontextrestored", () => {
+          renderers.forEach(renderer => { if (renderer) try { renderer.dispose(); } catch (_) { /* Lost resources may already be gone. */ } });
+          renderers = [null, null]; rendererAttempted = false;
+          if (isDialogOpen()) activateMeshes();
+        });
+      });
+      window.addEventListener("resize", requestDraw);
+      if ("ResizeObserver" in window) { const resize = new ResizeObserver(requestDraw); canvases.forEach(canvas => resize.observe(canvas.parentElement)); }
+    })();
+  </script>
+</body>
+</html>

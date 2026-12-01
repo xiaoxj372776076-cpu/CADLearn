@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "experiment_id": "step-recovery-10",
+  "created_at": "2026-11-30T10:45:10.930421+08:00",
+  "dataset": {
+    "name": "BenchCAD/BenchCAD",
+    "url": "https://huggingface.co/datasets/BenchCAD/BenchCAD",
+    "revision": "5919f578ab09ec283603a082fab07c7639ab56eb",
+    "config": "code_gen",
+    "split": "code_gen",
+    "declared_license": "CC-BY-4.0",
+    "license_evidence": "inputs/provenance/BenchCAD_dataset_card.md",
+    "license_evidence_sha256": "e07cef1a59984530c8f3864a887db9faacd0d01972abefc56539f32795d0d65d",
+    "provenance_scope": "Previously selected synthetic public dataset programs were exported to STEP in the parent workspace. This import copies those existing STEP controls, not manufacturer downloads. Dataset row indices and revision are preserved from the earlier selection/cache; historical export execution was not independently audited. The current reconstruction does not read the source programs. The dataset-card license is a publisher declaration, not legal approval.",
+    "training_approved": false,
+    "manufacturer_provenance_verified": false
+  },
+  "protocol": {
+    "mode": "context_isolated_geometry_only_reconstruction",
+    "allowed_inputs": [
+      "selected STEP geometry",
+      "geometry-only measurements"
+    ],
+    "original_programs_available_to_reconstructors": false,
+    "coordinator_had_prior_source_context": true,
+    "security_scope": "Simulated unknown-code experiment, not an OS-enforced or cryptographic blind study.",
+    "evaluation_pose": "native STEP coordinates; no scaling or registration fit"
+  },
+  "samples": [
+    {
+      "id": "00_ball_knob",
+      "family": "ball_knob",
+      "title": "球头手柄",
+      "source_row_index": 16567,
+      "source_kind": "synthetic_cadquery_exported_to_step",
+      "input_step": "inputs/original/00_ball_knob.step",
+      "input_sha256": "4e9feda81ffbc2d553fa07ddabc628704cacc3ebf55094822f4e3b3b3bfa0bac",
+      "input_bytes": 9386,
+      "program_path": "models/00_ball_knob.py"
+    },
+    {
+      "id": "01_bolt",
+      "family": "bolt",
+      "title": "六角头螺栓",
+      "source_row_index": 2250,
+      "source_kind": "synthetic_cadquery_exported_to_step",
+      "input_step": "inputs/original/01_bolt.step",
+      "input_sha256": "bdf3584ff744123829321cf5deb2adc7b0e3d498e96f7ecebd624c5b72017a7f",
+      "input_bytes": 43347,
+      "program_path": "models/01_bolt.py"
+    },
+    {
+      "id": "02_helical_gear",
+      "family": "helical_gear",
+      "title": "斜齿轮轮廓",
+      "source_row_index": 1000,
+      "source_kind": "synthetic_cadquery_exported_to_step",
+      "input_step": "inputs/original/02_helical_gear.step",
+      "input_sha256": "6ed00cfb3bfb3286c2ebf35108ac90dcae2fd21882a2a5eacfec2d20d096b47a",
+      "input_bytes": 1548738,
+      "program_path": "models/02_helical_gear.py"
+    },
+    {
+      "id": "03_hex_nut",
+      "family": "hex_nut",
+      "title": "六角螺母壳",
+      "source_row_index": 6493,
+      "source_kind": "synthetic_cadquery_exported_to_step",
+      "input_step": "inputs/original/03_hex_nut.step",
+      "input_sha256": "34b38a7862b7b663e3ecd6a284fd5ce1c75b707026f405b24a981444041aff75",
+      "input_bytes": 58768,
+      "program_path": "models/03_hex_nut.py"
+    },
+    {
+      "id": "04_hinge",
+      "family": "hinge",
+      "title": "铰链简化几何",
+      "source_row_index": 8530,
+      "source_kind": "synthetic_cadquery_exported_to_step",
+      "input_step": "inputs/original/04_hinge.step",
+      "input_sha256": "cfc692935165aea88bd72707778bb34d0f13cee68129a440facc1e528ca2216e",
+      "input_bytes": 57749,
+      "program_path": "models/04_hinge.py"
+    },
+    {
+      "id": "05_knob",
+      "family": "knob",
+      "title": "锥台旋钮",
+      "source_row_index": 15285,
+      "source_kind": "synthetic_cadquery_exported_to_step",
+      "input_step": "inputs/original/05_knob.step",
+      "input_sha256": "47f62cb993a67d168f2891147f2ca92f441283b65efe00901cc3168932fb3242",
+      "input_bytes": 7388,
+      "program_path": "models/05_knob.py"
+    },
+    {
+      "id": "06_pipe_elbow",
+      "family": "pipe_elbow",
+      "title": "带法兰弯管",
+      "source_row_index": 4948,
+      "source_kind": "synthetic_cadquery_exported_to_step",
+      "input_step": "inputs/original/06_pipe_elbow.step",
+      "input_sha256": "13855229a7aa6dd9d99886225b16faa9c68172c08ff61052ab5c7d4546c87849",
+      "input_bytes": 36153,
+      "program_path": "models/06_pipe_elbow.py"
+    },
+    {
+      "id": "07_spacer_ring",
+      "family": "spacer_ring",
+      "title": "薄隔圈",
+      "source_row_index": 1584,
+      "source_kind": "synthetic_cadquery_exported_to_step",
+      "input_step": "inputs/original/07_spacer_ring.step",
+      "input_sha256": "1b7929ab99d9f957d5b948cbc97af5a68876496c305dd6dc988e9dcba9cad058",
+      "input_bytes": 10143,
+      "program_path": "models/07_spacer_ring.py"
+    },
+    {
+      "id": "08_tee_nut",
+      "family": "tee_nut",
+      "title": "法兰筒形螺母",
+      "source_row_index": 16521,
+      "source_kind": "synthetic_cadquery_exported_to_step",
+      "input_step": "inputs/original/08_tee_nut.step",
+      "input_sha256": "258996c2e315a1d1b8072e2becf35ca38c9e173d3c2a59484c5b4588fac69a76",
+      "input_bytes": 13416,
+      "program_path": "models/08_tee_nut.py"
+    },
+    {
+      "id": "09_washer",
+      "family": "washer",
+      "title": "圆角垫圈",
+      "source_row_index": 14606,
+      "source_kind": "synthetic_cadquery_exported_to_step",
+      "input_step": "inputs/original/09_washer.step",
+      "input_sha256": "849b252a760faa9e6abefc29f48de38eb641f9c1538689568eeb51cee0e3ca73",
+      "input_bytes": 15617,
+      "program_path": "models/09_washer.py"
+    }
+  ]
+}

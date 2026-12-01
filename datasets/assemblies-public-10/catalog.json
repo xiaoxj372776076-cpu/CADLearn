@@ -1,0 +1,1983 @@
+{
+  "schema_version": 1,
+  "title": "Public assembly and publisher part STEP collection",
+  "retrieved_date": "2026-11-30",
+  "scope": "Public reference CAD for local learning; no assembly planning or fabrication approval",
+  "cases": [
+    {
+      "id": "01_adjustabike",
+      "repo": "JamieTaylor23/Adjustabike",
+      "commit": "c7afd314d078b1848dce9b7ddc48dd6d3ab553fd",
+      "prefix": "",
+      "license_path": "README.md",
+      "title": "Adjustabike 模块化自行车",
+      "domain": "交通 / 自行车",
+      "license": "CC-BY-4.0",
+      "assembly_path": "Bike Assembly.stp",
+      "assembly_source": "Bike Assembly.stp.zip",
+      "coverage": "publisher_custom_parts_and_variants",
+      "notes": "仅选基础自行车配置；不含货箱附件，保留发布者部件与长度变体。整车购买件覆盖及配准尚未核验。",
+      "source_url": "https://github.com/JamieTaylor23/Adjustabike/tree/c7afd314d078b1848dce9b7ddc48dd6d3ab553fd",
+      "public_download_reviewed": true,
+      "pairing": "publisher_assembly_and_publisher_individual_steps",
+      "geometric_correspondence": "not_yet_checked",
+      "assembly_sequence": "not_attempted",
+      "training_permission": "unverified",
+      "files": [
+        {
+          "path": "Bike Assembly.stp.zip",
+          "role": "archive",
+          "bytes": 7080870,
+          "git_blob_sha1": "454df858bea1213aa3fe43f4ae8a4648e63f7b5a",
+          "download_url": "https://raw.githubusercontent.com/JamieTaylor23/Adjustabike/c7afd314d078b1848dce9b7ddc48dd6d3ab553fd/Bike%20Assembly.stp.zip"
+        },
+        {
+          "path": "Down Tube Assembly/Down Tube Assembly/Adjustable outer connector.stp",
+          "role": "part",
+          "bytes": 84558,
+          "git_blob_sha1": "1dd8cfe74d12e90d2d2ef430b3d80ba5b96ec921",
+          "download_url": "https://raw.githubusercontent.com/JamieTaylor23/Adjustabike/c7afd314d078b1848dce9b7ddc48dd6d3ab553fd/Down%20Tube%20Assembly/Down%20Tube%20Assembly/Adjustable%20outer%20connector.stp"
+        },
+        {
+          "path": "Down Tube Assembly/Down Tube Assembly/Head Tube Mount.stp",
+          "role": "part",
+          "bytes": 404055,
+          "git_blob_sha1": "344f23b4434d945cb223065b9d157cbadb5ed20d",
+          "download_url": "https://raw.githubusercontent.com/JamieTaylor23/Adjustabike/c7afd314d078b1848dce9b7ddc48dd6d3ab553fd/Down%20Tube%20Assembly/Down%20Tube%20Assembly/Head%20Tube%20Mount.stp"
+        },
+        {
+          "path": "Down Tube Assembly/Down Tube Assembly/Head Tube Plug.stp",
+          "role": "part",
+          "bytes": 15672,
+          "git_blob_sha1": "e8046ef27ea2912c0a83c1e4007c5f74f7146f07",
+          "download_url": "https://raw.githubusercontent.com/JamieTaylor23/Adjustabike/c7afd314d078b1848dce9b7ddc48dd6d3ab553fd/Down%20Tube%20Assembly/Down%20Tube%20Assembly/Head%20Tube%20Plug.stp"
+        },
+        {
+          "path": "Down Tube Assembly/Down Tube Assembly/Head Tube.stp",
+          "role": "part",
+          "bytes": 234207,
+          "git_blob_sha1": "92f03d6f4afedbb5ef0dfedf81e9520599cbe96e",
+          "download_url": "https://raw.githubusercontent.com/JamieTaylor23/Adjustabike/c7afd314d078b1848dce9b7ddc48dd6d3ab553fd/Down%20Tube%20Assembly/Down%20Tube%20Assembly/Head%20Tube.stp"
+        },
+        {
+          "path": "Down Tube Assembly/Down Tube Assembly/adjustable bar joint.stp",
+          "role": "part",
+          "bytes": 113133,
+          "git_blob_sha1": "1587736ac222572b4e3c1ec46481ca568d989ad1",
+          "download_url": "https://raw.githubusercontent.com/JamieTaylor23/Adjustabike/c7afd314d078b1848dce9b7ddc48dd6d3ab553fd/Down%20Tube%20Assembly/Down%20Tube%20Assembly/adjustable%20bar%20joint.stp"
+        },
+        {
+          "path": "Down Tube Assembly/Down Tube Assembly/adjustable top bar long.stp",
+          "role": "part",
+          "bytes": 14961,
+          "git_blob_sha1": "81a3fcf02378b189e32e226b842644cabb3a869b",
+          "download_url": "https://raw.githubusercontent.com/JamieTaylor23/Adjustabike/c7afd314d078b1848dce9b7ddc48dd6d3ab553fd/Down%20Tube%20Assembly/Down%20Tube%20Assembly/adjustable%20top%20bar%20long.stp"
+        },
+        {
+          "path": "Down Tube Assembly/Down Tube Assembly/adjustable top bar.stp",
+          "role": "part",
+          "bytes": 14923,
+          "git_blob_sha1": "f5f2920b7bd52a0f809f77df99e2d2e291b0b1a4",
+          "download_url": "https://raw.githubusercontent.com/JamieTaylor23/Adjustabike/c7afd314d078b1848dce9b7ddc48dd6d3ab553fd/Down%20Tube%20Assembly/Down%20Tube%20Assembly/adjustable%20top%20bar.stp"
+        },
+        {
+          "path": "Down Tube Assembly/Down Tube Assembly/middle adjustable connector.stp",
+          "role": "part",
+          "bytes": 290608,
+          "git_blob_sha1": "6311a42e9a0caf1edd6f8873527360e8ad97e8ad",
+          "download_url": "https://raw.githubusercontent.com/JamieTaylor23/Adjustabike/c7afd314d078b1848dce9b7ddc48dd6d3ab553fd/Down%20Tube%20Assembly/Down%20Tube%20Assembly/middle%20adjustable%20connector.stp"
+        },
+        {
+          "path": "Front Fork/Front Fork/Fork Crown clamp 1.stp",
+          "role": "part",
+          "bytes": 54846,
+          "git_blob_sha1": "5590b3c5f9ef9b0e9a7dfc60bb9a06d7462e8b6d",
+          "download_url": "https://raw.githubusercontent.com/JamieTaylor23/Adjustabike/c7afd314d078b1848dce9b7ddc48dd6d3ab553fd/Front%20Fork/Front%20Fork/Fork%20Crown%20clamp%201.stp"
+        },
+        {
+          "path": "Front Fork/Front Fork/Fork Crown clamp 2.stp",
+          "role": "part",
+          "bytes": 52804,
+          "git_blob_sha1": "00b6c82630adc797e00c95ec72b1c87930fd7d4f",
+          "download_url": "https://raw.githubusercontent.com/JamieTaylor23/Adjustabike/c7afd314d078b1848dce9b7ddc48dd6d3ab553fd/Front%20Fork/Front%20Fork/Fork%20Crown%20clamp%202.stp"
+        },
+        {
+          "path": "Front Fork/Front Fork/Fork Crown clamp 3.stp",
+          "role": "part",
+          "bytes": 279646,
+          "git_blob_sha1": "fe82058189123dcdcb2553930901151f8be8a1d5",
+          "download_url": "https://raw.githubusercontent.com/JamieTaylor23/Adjustabike/c7afd314d078b1848dce9b7ddc48dd6d3ab553fd/Front%20Fork/Front%20Fork/Fork%20Crown%20clamp%203.stp"
+        },
+        {
+          "path": "Front Fork/Front Fork/Fork Crown main.stp",
+          "role": "part",
+          "bytes": 119074,
+          "git_blob_sha1": "f82b9f81d767ede3750d064ccfb1ddc8dbabc3c2",
+          "download_url": "https://raw.githubusercontent.com/JamieTaylor23/Adjustabike/c7afd314d078b1848dce9b7ddc48dd6d3ab553fd/Front%20Fork/Front%20Fork/Fork%20Crown%20main.stp"
+        },
+        {
+          "path": "Front Fork/Front Fork/brake boss clamp.stp",
+          "role": "part",
+          "bytes": 50945,
+          "git_blob_sha1": "ab8e45b4d09b0cb84f51d34fc9a92bc9bb8569d3",
+          "download_url": "https://raw.githubusercontent.com/JamieTaylor23/Adjustabike/c7afd314d078b1848dce9b7ddc48dd6d3ab553fd/Front%20Fork/Front%20Fork/brake%20boss%20clamp.stp"
+        },
+        {
+          "path": "Front Fork/Front Fork/brake boss top.stp",
+          "role": "part",
+          "bytes": 107876,
+          "git_blob_sha1": "314009f827aca003a6aca16c9b6d3ba0e40cff1f",
+          "download_url": "https://raw.githubusercontent.com/JamieTaylor23/Adjustabike/c7afd314d078b1848dce9b7ddc48dd6d3ab553fd/Front%20Fork/Front%20Fork/brake%20boss%20top.stp"
+        },
+        {
+          "path": "Front Fork/Front Fork/brake boss.stp",
+          "role": "part",
+          "bytes": 144955,
+          "git_blob_sha1": "5ff1f9484c217a2d02239b6035e3aeb551602518",
+          "download_url": "https://raw.githubusercontent.com/JamieTaylor23/Adjustabike/c7afd314d078b1848dce9b7ddc48dd6d3ab553fd/Front%20Fork/Front%20Fork/brake%20boss.stp"
+        },
+        {
+          "path": "Front Fork/Front Fork/fork end clamp.stp",
+          "role": "part",
+          "bytes": 31226,
+          "git_blob_sha1": "0a7c41e54f43d92798900784b93c65f1cf1a100c",
+          "download_url": "https://raw.githubusercontent.com/JamieTaylor23/Adjustabike/c7afd314d078b1848dce9b7ddc48dd6d3ab553fd/Front%20Fork/Front%20Fork/fork%20end%20clamp.stp"
+        },
+        {
+          "path": "Front Fork/Front Fork/fork end left.stp",
+          "role": "part",
+          "bytes": 76871,
+          "git_blob_sha1": "d513c7aaba7949e91f8df86a52fcbd39ad5eaf75",
+          "download_url": "https://raw.githubusercontent.com/JamieTaylor23/Adjustabike/c7afd314d078b1848dce9b7ddc48dd6d3ab553fd/Front%20Fork/Front%20Fork/fork%20end%20left.stp"
+        },
+        {
+          "path": "Front Fork/Front Fork/fork end right.stp",
+          "role": "part",
+          "bytes": 76571,
+          "git_blob_sha1": "469b6936d93fd33b96feeb633ddb0e8027a9b47b",
+          "download_url": "https://raw.githubusercontent.com/JamieTaylor23/Adjustabike/c7afd314d078b1848dce9b7ddc48dd6d3ab553fd/Front%20Fork/Front%20Fork/fork%20end%20right.stp"
+        },
+        {
+          "path": "Front Fork/Front Fork/steering column.stp",
+          "role": "part",
+          "bytes": 24981,
+          "git_blob_sha1": "cad715576e69288ad72b1280af6ab433b8bee7f5",
+          "download_url": "https://raw.githubusercontent.com/JamieTaylor23/Adjustabike/c7afd314d078b1848dce9b7ddc48dd6d3ab553fd/Front%20Fork/Front%20Fork/steering%20column.stp"
+        },
+        {
+          "path": "Profiles/Profiles/450mm tube.stp",
+          "role": "part",
+          "bytes": 159612,
+          "git_blob_sha1": "e836eb15aa103d57dfcd5119d8b7321c6b4529e5",
+          "download_url": "https://raw.githubusercontent.com/JamieTaylor23/Adjustabike/c7afd314d078b1848dce9b7ddc48dd6d3ab553fd/Profiles/Profiles/450mm%20tube.stp"
+        },
+        {
+          "path": "Profiles/Profiles/Down tube.stp",
+          "role": "part",
+          "bytes": 136757,
+          "git_blob_sha1": "077209f3eaf550aafd11a10c66f8572942500e77",
+          "download_url": "https://raw.githubusercontent.com/JamieTaylor23/Adjustabike/c7afd314d078b1848dce9b7ddc48dd6d3ab553fd/Profiles/Profiles/Down%20tube.stp"
+        },
+        {
+          "path": "Profiles/Profiles/Large Tube End.stp",
+          "role": "part",
+          "bytes": 349382,
+          "git_blob_sha1": "257a2f5dcefb968d7c4a6c4fa1f87b603a8b2618",
+          "download_url": "https://raw.githubusercontent.com/JamieTaylor23/Adjustabike/c7afd314d078b1848dce9b7ddc48dd6d3ab553fd/Profiles/Profiles/Large%20Tube%20End.stp"
+        },
+        {
+          "path": "Profiles/Profiles/Small Tube End.stp",
+          "role": "part",
+          "bytes": 405498,
+          "git_blob_sha1": "5ad1444e653f2d877643ba5339326de45c4a1636",
+          "download_url": "https://raw.githubusercontent.com/JamieTaylor23/Adjustabike/c7afd314d078b1848dce9b7ddc48dd6d3ab553fd/Profiles/Profiles/Small%20Tube%20End.stp"
+        },
+        {
+          "path": "Rear Triangle/Rear Triangle/Rear Dropouts left.stp",
+          "role": "part",
+          "bytes": 549376,
+          "git_blob_sha1": "5280dd7ff15c5058d8019f5625cd92ab89795c83",
+          "download_url": "https://raw.githubusercontent.com/JamieTaylor23/Adjustabike/c7afd314d078b1848dce9b7ddc48dd6d3ab553fd/Rear%20Triangle/Rear%20Triangle/Rear%20Dropouts%20left.stp"
+        },
+        {
+          "path": "Rear Triangle/Rear Triangle/Rear Dropouts right clamp.stp",
+          "role": "part",
+          "bytes": 38511,
+          "git_blob_sha1": "60cb60d025b91edccab2d0c8d1031c5b5a1878f6",
+          "download_url": "https://raw.githubusercontent.com/JamieTaylor23/Adjustabike/c7afd314d078b1848dce9b7ddc48dd6d3ab553fd/Rear%20Triangle/Rear%20Triangle/Rear%20Dropouts%20right%20clamp.stp"
+        },
+        {
+          "path": "Rear Triangle/Rear Triangle/Rear Dropouts right.stp",
+          "role": "part",
+          "bytes": 186386,
+          "git_blob_sha1": "c3c5295c1ab0eecf492f426746596c37d3700135",
+          "download_url": "https://raw.githubusercontent.com/JamieTaylor23/Adjustabike/c7afd314d078b1848dce9b7ddc48dd6d3ab553fd/Rear%20Triangle/Rear%20Triangle/Rear%20Dropouts%20right.stp"
+        },
+        {
+          "path": "Rear Triangle/Rear Triangle/Rear stay joint clamp.stp",
+          "role": "part",
+          "bytes": 90299,
+          "git_blob_sha1": "4748a455f4d166a46c734569ea1e608e51ecff1e",
+          "download_url": "https://raw.githubusercontent.com/JamieTaylor23/Adjustabike/c7afd314d078b1848dce9b7ddc48dd6d3ab553fd/Rear%20Triangle/Rear%20Triangle/Rear%20stay%20joint%20clamp.stp"
+        },
+        {
+          "path": "Rear Triangle/Rear Triangle/Rear stay joint.stp",
+          "role": "part",
+          "bytes": 108463,
+          "git_blob_sha1": "ebe3c50820466d78c7274e8106e557ea45776b04",
+          "download_url": "https://raw.githubusercontent.com/JamieTaylor23/Adjustabike/c7afd314d078b1848dce9b7ddc48dd6d3ab553fd/Rear%20Triangle/Rear%20Triangle/Rear%20stay%20joint.stp"
+        },
+        {
+          "path": "Seat Tube Assembly/Seat Tube Assembly/Seat Post Clamp.stp",
+          "role": "part",
+          "bytes": 156913,
+          "git_blob_sha1": "be726ba5571e4ec217dc81de31739e0163922641",
+          "download_url": "https://raw.githubusercontent.com/JamieTaylor23/Adjustabike/c7afd314d078b1848dce9b7ddc48dd6d3ab553fd/Seat%20Tube%20Assembly/Seat%20Tube%20Assembly/Seat%20Post%20Clamp.stp"
+        },
+        {
+          "path": "Seat Tube Assembly/Seat Tube Assembly/Seat tube.stp",
+          "role": "part",
+          "bytes": 185202,
+          "git_blob_sha1": "b2912927f5588b9ab88990cc77355e9d7db5a0d0",
+          "download_url": "https://raw.githubusercontent.com/JamieTaylor23/Adjustabike/c7afd314d078b1848dce9b7ddc48dd6d3ab553fd/Seat%20Tube%20Assembly/Seat%20Tube%20Assembly/Seat%20tube.stp"
+        },
+        {
+          "path": "Seat Tube Assembly/Seat Tube Assembly/bottom bracket to head tube left.stp",
+          "role": "part",
+          "bytes": 595333,
+          "git_blob_sha1": "8968d8d0c0f07f6443cf31099525233268e92c3c",
+          "download_url": "https://raw.githubusercontent.com/JamieTaylor23/Adjustabike/c7afd314d078b1848dce9b7ddc48dd6d3ab553fd/Seat%20Tube%20Assembly/Seat%20Tube%20Assembly/bottom%20bracket%20to%20head%20tube%20left.stp"
+        },
+        {
+          "path": "Seat Tube Assembly/Seat Tube Assembly/bottom bracket to head tube right.stp",
+          "role": "part",
+          "bytes": 591678,
+          "git_blob_sha1": "931aea86e175f3aa8f44eeb5bd9b53f2f0717650",
+          "download_url": "https://raw.githubusercontent.com/JamieTaylor23/Adjustabike/c7afd314d078b1848dce9b7ddc48dd6d3ab553fd/Seat%20Tube%20Assembly/Seat%20Tube%20Assembly/bottom%20bracket%20to%20head%20tube%20right.stp"
+        },
+        {
+          "path": "Seat Tube Assembly/Seat Tube Assembly/bottom bracket.stp",
+          "role": "part",
+          "bytes": 412524,
+          "git_blob_sha1": "90ccd99ae0acdd2ea8a94df5a06aeb6f98bd8dbc",
+          "download_url": "https://raw.githubusercontent.com/JamieTaylor23/Adjustabike/c7afd314d078b1848dce9b7ddc48dd6d3ab553fd/Seat%20Tube%20Assembly/Seat%20Tube%20Assembly/bottom%20bracket.stp"
+        },
+        {
+          "path": "Seat Tube Assembly/Seat Tube Assembly/seat stay attachment 2.stp",
+          "role": "part",
+          "bytes": 70850,
+          "git_blob_sha1": "bd92dcb0476dbbeeba0dce3379e53a2a46e7fa14",
+          "download_url": "https://raw.githubusercontent.com/JamieTaylor23/Adjustabike/c7afd314d078b1848dce9b7ddc48dd6d3ab553fd/Seat%20Tube%20Assembly/Seat%20Tube%20Assembly/seat%20stay%20attachment%202.stp"
+        },
+        {
+          "path": "Seat Tube Assembly/Seat Tube Assembly/seat stay attachment.stp",
+          "role": "part",
+          "bytes": 78464,
+          "git_blob_sha1": "8ccc6ca672d2c415bba46ae68f7ad64acd33fae3",
+          "download_url": "https://raw.githubusercontent.com/JamieTaylor23/Adjustabike/c7afd314d078b1848dce9b7ddc48dd6d3ab553fd/Seat%20Tube%20Assembly/Seat%20Tube%20Assembly/seat%20stay%20attachment.stp"
+        },
+        {
+          "path": "Seat Tube Assembly/Seat Tube Assembly/seat tube insert.stp",
+          "role": "part",
+          "bytes": 101323,
+          "git_blob_sha1": "2d741181c216e62af38e6f3e041e7d1c4ee9e408",
+          "download_url": "https://raw.githubusercontent.com/JamieTaylor23/Adjustabike/c7afd314d078b1848dce9b7ddc48dd6d3ab553fd/Seat%20Tube%20Assembly/Seat%20Tube%20Assembly/seat%20tube%20insert.stp"
+        },
+        {
+          "path": "Seat Tube Assembly/standard joint.stp",
+          "role": "part",
+          "bytes": 710780,
+          "git_blob_sha1": "eda771475aefe3bdc20c27481a308fabf5c27313",
+          "download_url": "https://raw.githubusercontent.com/JamieTaylor23/Adjustabike/c7afd314d078b1848dce9b7ddc48dd6d3ab553fd/Seat%20Tube%20Assembly/standard%20joint.stp"
+        }
+      ]
+    },
+    {
+      "id": "02_scimitar",
+      "repo": "Oscilous/Adapted-Modular-Scimitar",
+      "commit": "24a5d5986ae11a63882004382576460844760700",
+      "prefix": "CAD",
+      "license_path": "readme.md",
+      "title": "Adapted Modular Scimitar 无人机",
+      "domain": "航空 / 环境监测无人机",
+      "license": "CC-BY-4.0",
+      "assembly_path": "CAD/001_Scimitar_V2.STEP",
+      "coverage": "publisher_parts_with_known_empty_file",
+      "notes": "同目录发布总装和35个部件STEP，其中019_Canopy_handle.STEP很小，须以读取结果确认空几何；厂商器件模型权利单独保留。",
+      "source_url": "https://github.com/Oscilous/Adapted-Modular-Scimitar/tree/24a5d5986ae11a63882004382576460844760700",
+      "public_download_reviewed": true,
+      "pairing": "publisher_assembly_and_publisher_individual_steps",
+      "geometric_correspondence": "not_yet_checked",
+      "assembly_sequence": "not_attempted",
+      "training_permission": "unverified",
+      "files": [
+        {
+          "path": "CAD/001_Fuselage_1.STEP",
+          "role": "part",
+          "bytes": 850466,
+          "git_blob_sha1": "606b2ebe55db4b350f225e60eea53400e2c0e535",
+          "download_url": "https://raw.githubusercontent.com/Oscilous/Adapted-Modular-Scimitar/24a5d5986ae11a63882004382576460844760700/CAD/001_Fuselage_1.STEP"
+        },
+        {
+          "path": "CAD/001_Scimitar_V2.STEP",
+          "role": "assembly",
+          "bytes": 11829547,
+          "git_blob_sha1": "9b9f98dd078a41708f4a6bb404acef72ea85e619",
+          "download_url": "https://raw.githubusercontent.com/Oscilous/Adapted-Modular-Scimitar/24a5d5986ae11a63882004382576460844760700/CAD/001_Scimitar_V2.STEP"
+        },
+        {
+          "path": "CAD/002_Fuselage_2.STEP",
+          "role": "part",
+          "bytes": 303671,
+          "git_blob_sha1": "c1a826f2ec2383f852ca5879130720a49600bb67",
+          "download_url": "https://raw.githubusercontent.com/Oscilous/Adapted-Modular-Scimitar/24a5d5986ae11a63882004382576460844760700/CAD/002_Fuselage_2.STEP"
+        },
+        {
+          "path": "CAD/003_Fuselage_3.STEP",
+          "role": "part",
+          "bytes": 2448378,
+          "git_blob_sha1": "64197fdf0011ac7016bc9defcff2d8f1dae5dc64",
+          "download_url": "https://raw.githubusercontent.com/Oscilous/Adapted-Modular-Scimitar/24a5d5986ae11a63882004382576460844760700/CAD/003_Fuselage_3.STEP"
+        },
+        {
+          "path": "CAD/004_Fuselage_4.STEP",
+          "role": "part",
+          "bytes": 1315888,
+          "git_blob_sha1": "915496c7e52155ca2ca6a504318e965731ba43d1",
+          "download_url": "https://raw.githubusercontent.com/Oscilous/Adapted-Modular-Scimitar/24a5d5986ae11a63882004382576460844760700/CAD/004_Fuselage_4.STEP"
+        },
+        {
+          "path": "CAD/005_Fuselage_5.STEP",
+          "role": "part",
+          "bytes": 277839,
+          "git_blob_sha1": "837cf5da3381feea37b6356ad21867c816c6f94e",
+          "download_url": "https://raw.githubusercontent.com/Oscilous/Adapted-Modular-Scimitar/24a5d5986ae11a63882004382576460844760700/CAD/005_Fuselage_5.STEP"
+        },
+        {
+          "path": "CAD/006_Fuselage_6.STEP",
+          "role": "part",
+          "bytes": 248344,
+          "git_blob_sha1": "acfe63bb82f936a92feedee99d8f2aebb352da4e",
+          "download_url": "https://raw.githubusercontent.com/Oscilous/Adapted-Modular-Scimitar/24a5d5986ae11a63882004382576460844760700/CAD/006_Fuselage_6.STEP"
+        },
+        {
+          "path": "CAD/007_Fuselage_4_lid.STEP",
+          "role": "part",
+          "bytes": 613022,
+          "git_blob_sha1": "26f4d5f3610965db4e8a49ccf7c1712cdb4c65fa",
+          "download_url": "https://raw.githubusercontent.com/Oscilous/Adapted-Modular-Scimitar/24a5d5986ae11a63882004382576460844760700/CAD/007_Fuselage_4_lid.STEP"
+        },
+        {
+          "path": "CAD/008_Wing_1_Left.STEP",
+          "role": "part",
+          "bytes": 765507,
+          "git_blob_sha1": "d03887d5bfbc9ffe99a6abb809df293c15a7220e",
+          "download_url": "https://raw.githubusercontent.com/Oscilous/Adapted-Modular-Scimitar/24a5d5986ae11a63882004382576460844760700/CAD/008_Wing_1_Left.STEP"
+        },
+        {
+          "path": "CAD/009_Wing_1_Right.STEP",
+          "role": "part",
+          "bytes": 678544,
+          "git_blob_sha1": "ba9939c0ef8040f7830f9e1c163631be1f606d6a",
+          "download_url": "https://raw.githubusercontent.com/Oscilous/Adapted-Modular-Scimitar/24a5d5986ae11a63882004382576460844760700/CAD/009_Wing_1_Right.STEP"
+        },
+        {
+          "path": "CAD/010_Wing_2_Left.STEP",
+          "role": "part",
+          "bytes": 594678,
+          "git_blob_sha1": "39bac60b66ddd69c725f47c9c863e27c59d1f443",
+          "download_url": "https://raw.githubusercontent.com/Oscilous/Adapted-Modular-Scimitar/24a5d5986ae11a63882004382576460844760700/CAD/010_Wing_2_Left.STEP"
+        },
+        {
+          "path": "CAD/011_Wing_2_Right.STEP",
+          "role": "part",
+          "bytes": 699781,
+          "git_blob_sha1": "5efb75837c1e880a4597e1a15f085a28674cd542",
+          "download_url": "https://raw.githubusercontent.com/Oscilous/Adapted-Modular-Scimitar/24a5d5986ae11a63882004382576460844760700/CAD/011_Wing_2_Right.STEP"
+        },
+        {
+          "path": "CAD/012_Wing_3_Left.STEP",
+          "role": "part",
+          "bytes": 298246,
+          "git_blob_sha1": "688d499b3b687ba7302327f54dbdd419bc414932",
+          "download_url": "https://raw.githubusercontent.com/Oscilous/Adapted-Modular-Scimitar/24a5d5986ae11a63882004382576460844760700/CAD/012_Wing_3_Left.STEP"
+        },
+        {
+          "path": "CAD/013_Wing_3_Right.STEP",
+          "role": "part",
+          "bytes": 281114,
+          "git_blob_sha1": "8ccdd383312fd37e4c61abae5b53aeaaa7514957",
+          "download_url": "https://raw.githubusercontent.com/Oscilous/Adapted-Modular-Scimitar/24a5d5986ae11a63882004382576460844760700/CAD/013_Wing_3_Right.STEP"
+        },
+        {
+          "path": "CAD/014_Aileron_Left.STEP",
+          "role": "part",
+          "bytes": 95956,
+          "git_blob_sha1": "8b0d943613c7557bcf33067ec6ebbfb8da4500a5",
+          "download_url": "https://raw.githubusercontent.com/Oscilous/Adapted-Modular-Scimitar/24a5d5986ae11a63882004382576460844760700/CAD/014_Aileron_Left.STEP"
+        },
+        {
+          "path": "CAD/015_Hinges.STEP",
+          "role": "part",
+          "bytes": 91276,
+          "git_blob_sha1": "5a17e1a13cbcf51410360c9b2970fd5a1162e73e",
+          "download_url": "https://raw.githubusercontent.com/Oscilous/Adapted-Modular-Scimitar/24a5d5986ae11a63882004382576460844760700/CAD/015_Hinges.STEP"
+        },
+        {
+          "path": "CAD/016_Aileron_Right.STEP",
+          "role": "part",
+          "bytes": 98880,
+          "git_blob_sha1": "5851f3e964bd634e0965bf6a165ae3b5dfba5aa5",
+          "download_url": "https://raw.githubusercontent.com/Oscilous/Adapted-Modular-Scimitar/24a5d5986ae11a63882004382576460844760700/CAD/016_Aileron_Right.STEP"
+        },
+        {
+          "path": "CAD/017_Canopy.STEP",
+          "role": "part",
+          "bytes": 323115,
+          "git_blob_sha1": "045c5b25dfd200a99d3cb7b351e48d4bc5ba1424",
+          "download_url": "https://raw.githubusercontent.com/Oscilous/Adapted-Modular-Scimitar/24a5d5986ae11a63882004382576460844760700/CAD/017_Canopy.STEP"
+        },
+        {
+          "path": "CAD/018_Sensor_Grid.STEP",
+          "role": "part",
+          "bytes": 1182871,
+          "git_blob_sha1": "24a29ab61ed0d34a749bd5eff64814c1d128539a",
+          "download_url": "https://raw.githubusercontent.com/Oscilous/Adapted-Modular-Scimitar/24a5d5986ae11a63882004382576460844760700/CAD/018_Sensor_Grid.STEP"
+        },
+        {
+          "path": "CAD/019_Canopy_handle.STEP",
+          "role": "part",
+          "bytes": 1059,
+          "git_blob_sha1": "457329ae4df48b4fd02052d35d6d961db8126317",
+          "download_url": "https://raw.githubusercontent.com/Oscilous/Adapted-Modular-Scimitar/24a5d5986ae11a63882004382576460844760700/CAD/019_Canopy_handle.STEP"
+        },
+        {
+          "path": "CAD/020_Holybro_PT60.STEP",
+          "role": "part",
+          "bytes": 192418,
+          "git_blob_sha1": "5d1e18bba3c0ee2c3b21ac79a1414993a012b319",
+          "download_url": "https://raw.githubusercontent.com/Oscilous/Adapted-Modular-Scimitar/24a5d5986ae11a63882004382576460844760700/CAD/020_Holybro_PT60.STEP"
+        },
+        {
+          "path": "CAD/021_Battery_Tattu.STEP",
+          "role": "part",
+          "bytes": 1516914,
+          "git_blob_sha1": "a4b5396d1ea5c2ff9ea391903de55cc3af39d4b4",
+          "download_url": "https://raw.githubusercontent.com/Oscilous/Adapted-Modular-Scimitar/24a5d5986ae11a63882004382576460844760700/CAD/021_Battery_Tattu.STEP"
+        },
+        {
+          "path": "CAD/022_Telemetry_Holybro.STEP",
+          "role": "part",
+          "bytes": 3060444,
+          "git_blob_sha1": "9f89838cd622941b46982d82010e976d6dbedf3c",
+          "download_url": "https://raw.githubusercontent.com/Oscilous/Adapted-Modular-Scimitar/24a5d5986ae11a63882004382576460844760700/CAD/022_Telemetry_Holybro.STEP"
+        },
+        {
+          "path": "CAD/023_M5Stack.STEP",
+          "role": "part",
+          "bytes": 557239,
+          "git_blob_sha1": "f5271609479b6e96c546ceddbb4f22c6e78b2be4",
+          "download_url": "https://raw.githubusercontent.com/Oscilous/Adapted-Modular-Scimitar/24a5d5986ae11a63882004382576460844760700/CAD/023_M5Stack.STEP"
+        },
+        {
+          "path": "CAD/024_PWM_extention_module.STEP",
+          "role": "part",
+          "bytes": 918161,
+          "git_blob_sha1": "470741f343c2d7bff3485524cd38a9d28918e8dc",
+          "download_url": "https://raw.githubusercontent.com/Oscilous/Adapted-Modular-Scimitar/24a5d5986ae11a63882004382576460844760700/CAD/024_PWM_extention_module.STEP"
+        },
+        {
+          "path": "CAD/025_ubec.STEP",
+          "role": "part",
+          "bytes": 3549133,
+          "git_blob_sha1": "f8baf5701d2a75660330e5bae004c1e3f3dd3c7c",
+          "download_url": "https://raw.githubusercontent.com/Oscilous/Adapted-Modular-Scimitar/24a5d5986ae11a63882004382576460844760700/CAD/025_ubec.STEP"
+        },
+        {
+          "path": "CAD/026_GPS.STEP",
+          "role": "part",
+          "bytes": 1650172,
+          "git_blob_sha1": "2afb7c12555a70d0401a56c7c7721522f81b122f",
+          "download_url": "https://raw.githubusercontent.com/Oscilous/Adapted-Modular-Scimitar/24a5d5986ae11a63882004382576460844760700/CAD/026_GPS.STEP"
+        },
+        {
+          "path": "CAD/027_frsky_x8r_reciver.STEP",
+          "role": "part",
+          "bytes": 523307,
+          "git_blob_sha1": "625637b1d6d23f65304ee0ec3167244eaa0bc43f",
+          "download_url": "https://raw.githubusercontent.com/Oscilous/Adapted-Modular-Scimitar/24a5d5986ae11a63882004382576460844760700/CAD/027_frsky_x8r_reciver.STEP"
+        },
+        {
+          "path": "CAD/028_Pixhawk_4.STEP",
+          "role": "part",
+          "bytes": 4300870,
+          "git_blob_sha1": "26adaf1fbfbbaa663a25c5eb7e88702f6a75525f",
+          "download_url": "https://raw.githubusercontent.com/Oscilous/Adapted-Modular-Scimitar/24a5d5986ae11a63882004382576460844760700/CAD/028_Pixhawk_4.STEP"
+        },
+        {
+          "path": "CAD/029_Center_Servo_MG90S.STEP",
+          "role": "part",
+          "bytes": 722816,
+          "git_blob_sha1": "87057ac0c753b2cfbeea8fbdd54324e35aa89d0e",
+          "download_url": "https://raw.githubusercontent.com/Oscilous/Adapted-Modular-Scimitar/24a5d5986ae11a63882004382576460844760700/CAD/029_Center_Servo_MG90S.STEP"
+        },
+        {
+          "path": "CAD/030_Right_wing_Servo_MG90S.STEP",
+          "role": "part",
+          "bytes": 1140071,
+          "git_blob_sha1": "073cc046aae427808d53edc9c6921ebc677938e9",
+          "download_url": "https://raw.githubusercontent.com/Oscilous/Adapted-Modular-Scimitar/24a5d5986ae11a63882004382576460844760700/CAD/030_Right_wing_Servo_MG90S.STEP"
+        },
+        {
+          "path": "CAD/031_Left_wing_Servo_MG90S.STEP",
+          "role": "part",
+          "bytes": 1139911,
+          "git_blob_sha1": "f279be9f46f66158c81065d708e235be5898b56b",
+          "download_url": "https://raw.githubusercontent.com/Oscilous/Adapted-Modular-Scimitar/24a5d5986ae11a63882004382576460844760700/CAD/031_Left_wing_Servo_MG90S.STEP"
+        },
+        {
+          "path": "CAD/032_F60Pro_Racing_Motor.STEP",
+          "role": "part",
+          "bytes": 255072,
+          "git_blob_sha1": "1dbcae75cf983ed03ada29802620760499e90592",
+          "download_url": "https://raw.githubusercontent.com/Oscilous/Adapted-Modular-Scimitar/24a5d5986ae11a63882004382576460844760700/CAD/032_F60Pro_Racing_Motor.STEP"
+        },
+        {
+          "path": "CAD/033_6042_propeller.STEP",
+          "role": "part",
+          "bytes": 477164,
+          "git_blob_sha1": "4e4262eb07a087e7ed0b5d3884b6faa7d29f99c8",
+          "download_url": "https://raw.githubusercontent.com/Oscilous/Adapted-Modular-Scimitar/24a5d5986ae11a63882004382576460844760700/CAD/033_6042_propeller.STEP"
+        },
+        {
+          "path": "CAD/034_ENV_II_Unit.STEP",
+          "role": "part",
+          "bytes": 890892,
+          "git_blob_sha1": "68b5c7587fa9c807fd04f2f498067b72eb386036",
+          "download_url": "https://raw.githubusercontent.com/Oscilous/Adapted-Modular-Scimitar/24a5d5986ae11a63882004382576460844760700/CAD/034_ENV_II_Unit.STEP"
+        },
+        {
+          "path": "CAD/035_Antenna_with_VTX.STEP",
+          "role": "part",
+          "bytes": 910370,
+          "git_blob_sha1": "3f19404458c3ee08a5d0e1032b44dc661b83912e",
+          "download_url": "https://raw.githubusercontent.com/Oscilous/Adapted-Modular-Scimitar/24a5d5986ae11a63882004382576460844760700/CAD/035_Antenna_with_VTX.STEP"
+        }
+      ]
+    },
+    {
+      "id": "03_makair_filter",
+      "repo": "makers-for-life/makair-parts",
+      "commit": "3542e9418ad26c2e812cfd71a0963c9d51283951",
+      "prefix": "src/patient-filter-box/printing/step/Archives/Patient Filter Box V2",
+      "license_path": "LICENSE.md",
+      "title": "MakAir Patient Filter Box V2",
+      "domain": "医疗设备 / 过滤盒机械子总成",
+      "license": "Unlicense",
+      "assembly_path": "src/patient-filter-box/printing/step/Archives/Patient Filter Box V2/box filter25032020.STEP",
+      "coverage": "publisher_same_revision_part_set",
+      "notes": "历史过滤盒机械子总成；同版总装与10个独立零件。不是完整呼吸机，不代表临床安全。",
+      "source_url": "https://github.com/makers-for-life/makair-parts/tree/3542e9418ad26c2e812cfd71a0963c9d51283951",
+      "public_download_reviewed": true,
+      "pairing": "publisher_assembly_and_publisher_individual_steps",
+      "geometric_correspondence": "not_yet_checked",
+      "assembly_sequence": "not_attempted",
+      "training_permission": "unverified",
+      "files": [
+        {
+          "path": "src/patient-filter-box/printing/step/Archives/Patient Filter Box V2/box filter25032020.STEP",
+          "role": "assembly",
+          "bytes": 2040747,
+          "git_blob_sha1": "31e80473fc6ddc8b48ada7259a9aa60748db9eb2",
+          "download_url": "https://raw.githubusercontent.com/makers-for-life/makair-parts/3542e9418ad26c2e812cfd71a0963c9d51283951/src/patient-filter-box/printing/step/Archives/Patient%20Filter%20Box%20V2/box%20filter25032020.STEP"
+        },
+        {
+          "path": "src/patient-filter-box/printing/step/Archives/Patient Filter Box V2/parts/SCREW_M3_25_box filter25032020.STEP",
+          "role": "part",
+          "bytes": 2997594,
+          "git_blob_sha1": "960bab54a022bb530fd870160437420f20b6ae8c",
+          "download_url": "https://raw.githubusercontent.com/makers-for-life/makair-parts/3542e9418ad26c2e812cfd71a0963c9d51283951/src/patient-filter-box/printing/step/Archives/Patient%20Filter%20Box%20V2/parts/SCREW_M3_25_box%20filter25032020.STEP"
+        },
+        {
+          "path": "src/patient-filter-box/printing/step/Archives/Patient Filter Box V2/parts/SCREW_M3_30 _box filter25032020.STEP",
+          "role": "part",
+          "bytes": 71904,
+          "git_blob_sha1": "e14740e336ac9331aaec63ad33fd6eae470e543f",
+          "download_url": "https://raw.githubusercontent.com/makers-for-life/makair-parts/3542e9418ad26c2e812cfd71a0963c9d51283951/src/patient-filter-box/printing/step/Archives/Patient%20Filter%20Box%20V2/parts/SCREW_M3_30%20_box%20filter25032020.STEP"
+        },
+        {
+          "path": "src/patient-filter-box/printing/step/Archives/Patient Filter Box V2/parts/brake nut_box filter25032020.STEP",
+          "role": "part",
+          "bytes": 88462,
+          "git_blob_sha1": "c5cefd5b2ff234e097f58f2653b2e136efabe545",
+          "download_url": "https://raw.githubusercontent.com/makers-for-life/makair-parts/3542e9418ad26c2e812cfd71a0963c9d51283951/src/patient-filter-box/printing/step/Archives/Patient%20Filter%20Box%20V2/parts/brake%20nut_box%20filter25032020.STEP"
+        },
+        {
+          "path": "src/patient-filter-box/printing/step/Archives/Patient Filter Box V2/parts/buttom_box filter25032020.STEP",
+          "role": "part",
+          "bytes": 753850,
+          "git_blob_sha1": "1758e91efb788de4c1804e0a20aa81174b5d0cb8",
+          "download_url": "https://raw.githubusercontent.com/makers-for-life/makair-parts/3542e9418ad26c2e812cfd71a0963c9d51283951/src/patient-filter-box/printing/step/Archives/Patient%20Filter%20Box%20V2/parts/buttom_box%20filter25032020.STEP"
+        },
+        {
+          "path": "src/patient-filter-box/printing/step/Archives/Patient Filter Box V2/parts/latch_arm_box filter25032020.STEP",
+          "role": "part",
+          "bytes": 342133,
+          "git_blob_sha1": "319fae61bd1fb625ca59196133668abdff1333a7",
+          "download_url": "https://raw.githubusercontent.com/makers-for-life/makair-parts/3542e9418ad26c2e812cfd71a0963c9d51283951/src/patient-filter-box/printing/step/Archives/Patient%20Filter%20Box%20V2/parts/latch_arm_box%20filter25032020.STEP"
+        },
+        {
+          "path": "src/patient-filter-box/printing/step/Archives/Patient Filter Box V2/parts/latch_clip_box filter25032020.STEP",
+          "role": "part",
+          "bytes": 114637,
+          "git_blob_sha1": "fc9b9691d87cb914407128614320b5288eec392e",
+          "download_url": "https://raw.githubusercontent.com/makers-for-life/makair-parts/3542e9418ad26c2e812cfd71a0963c9d51283951/src/patient-filter-box/printing/step/Archives/Patient%20Filter%20Box%20V2/parts/latch_clip_box%20filter25032020.STEP"
+        },
+        {
+          "path": "src/patient-filter-box/printing/step/Archives/Patient Filter Box V2/parts/latch_looser_box filter25032020.STEP",
+          "role": "part",
+          "bytes": 422336,
+          "git_blob_sha1": "119a032862df64974ba550dddb0bedd193c814dd",
+          "download_url": "https://raw.githubusercontent.com/makers-for-life/makair-parts/3542e9418ad26c2e812cfd71a0963c9d51283951/src/patient-filter-box/printing/step/Archives/Patient%20Filter%20Box%20V2/parts/latch_looser_box%20filter25032020.STEP"
+        },
+        {
+          "path": "src/patient-filter-box/printing/step/Archives/Patient Filter Box V2/parts/ring_box filter25032020.STEP",
+          "role": "part",
+          "bytes": 63465,
+          "git_blob_sha1": "a076a51ccf45a970ce4016f36e987b7cf3f05905",
+          "download_url": "https://raw.githubusercontent.com/makers-for-life/makair-parts/3542e9418ad26c2e812cfd71a0963c9d51283951/src/patient-filter-box/printing/step/Archives/Patient%20Filter%20Box%20V2/parts/ring_box%20filter25032020.STEP"
+        },
+        {
+          "path": "src/patient-filter-box/printing/step/Archives/Patient Filter Box V2/parts/top_box filter25032020.STEP",
+          "role": "part",
+          "bytes": 794781,
+          "git_blob_sha1": "6b4649419cc3eabc431687610c4d00b87fc24a85",
+          "download_url": "https://raw.githubusercontent.com/makers-for-life/makair-parts/3542e9418ad26c2e812cfd71a0963c9d51283951/src/patient-filter-box/printing/step/Archives/Patient%20Filter%20Box%20V2/parts/top_box%20filter25032020.STEP"
+        },
+        {
+          "path": "src/patient-filter-box/printing/step/Archives/Patient Filter Box V2/parts/washer M3_box filter25032020.STEP",
+          "role": "part",
+          "bytes": 25152,
+          "git_blob_sha1": "2c4376c1c4dba414fc2b290f2306c56112227a86",
+          "download_url": "https://raw.githubusercontent.com/makers-for-life/makair-parts/3542e9418ad26c2e812cfd71a0963c9d51283951/src/patient-filter-box/printing/step/Archives/Patient%20Filter%20Box%20V2/parts/washer%20M3_box%20filter25032020.STEP"
+        }
+      ]
+    },
+    {
+      "id": "04_oct_spectrometer",
+      "repo": "openoct/OCT-Spectrometer-800nm",
+      "commit": "96fb9da04ce1f83af45841bdff575d180935f0c6",
+      "prefix": "Mechanics/OCT_Spectrometer_v1",
+      "license_path": "LICENSE",
+      "title": "OCT Spectrometer 800 nm",
+      "domain": "光学 / 成像光谱仪",
+      "license": "CERN-OHL-S-2.0",
+      "assembly_path": "Mechanics/OCT_Spectrometer_v1/OCT Spectrometer Assembly.stp",
+      "coverage": "publisher_custom_parts_only",
+      "notes": "发布总装与5个独立机械/打印件；商业光学器件和紧固件不是全部独立发布。",
+      "source_url": "https://github.com/openoct/OCT-Spectrometer-800nm/tree/96fb9da04ce1f83af45841bdff575d180935f0c6",
+      "public_download_reviewed": true,
+      "pairing": "publisher_assembly_and_publisher_individual_steps",
+      "geometric_correspondence": "not_yet_checked",
+      "assembly_sequence": "not_attempted",
+      "training_permission": "unverified",
+      "files": [
+        {
+          "path": "Mechanics/OCT_Spectrometer_v1/CCD Camera Casing.stp",
+          "role": "part",
+          "bytes": 57873,
+          "git_blob_sha1": "4ad256660a5413821a40474d76415369430b1c4d",
+          "download_url": "https://raw.githubusercontent.com/openoct/OCT-Spectrometer-800nm/96fb9da04ce1f83af45841bdff575d180935f0c6/Mechanics/OCT_Spectrometer_v1/CCD%20Camera%20Casing.stp"
+        },
+        {
+          "path": "Mechanics/OCT_Spectrometer_v1/Grating Casing 1.stp",
+          "role": "part",
+          "bytes": 39593,
+          "git_blob_sha1": "d22896f625b1ed6ebb72430b2c60c814882d6ed3",
+          "download_url": "https://raw.githubusercontent.com/openoct/OCT-Spectrometer-800nm/96fb9da04ce1f83af45841bdff575d180935f0c6/Mechanics/OCT_Spectrometer_v1/Grating%20Casing%201.stp"
+        },
+        {
+          "path": "Mechanics/OCT_Spectrometer_v1/Grating Casing 2.stp",
+          "role": "part",
+          "bytes": 17536,
+          "git_blob_sha1": "b02c8efdedf3b1cb342e284bad48222ff215f99a",
+          "download_url": "https://raw.githubusercontent.com/openoct/OCT-Spectrometer-800nm/96fb9da04ce1f83af45841bdff575d180935f0c6/Mechanics/OCT_Spectrometer_v1/Grating%20Casing%202.stp"
+        },
+        {
+          "path": "Mechanics/OCT_Spectrometer_v1/Grating Clamp.stp",
+          "role": "part",
+          "bytes": 16573,
+          "git_blob_sha1": "dbfc84739bbdb7d0e0725ee06f07c13de93cafa4",
+          "download_url": "https://raw.githubusercontent.com/openoct/OCT-Spectrometer-800nm/96fb9da04ce1f83af45841bdff575d180935f0c6/Mechanics/OCT_Spectrometer_v1/Grating%20Clamp.stp"
+        },
+        {
+          "path": "Mechanics/OCT_Spectrometer_v1/OCT Spectrometer Assembly.stp",
+          "role": "assembly",
+          "bytes": 4616592,
+          "git_blob_sha1": "75b1efd3b9bd009d46db5ad5e1d843b7a0654dff",
+          "download_url": "https://raw.githubusercontent.com/openoct/OCT-Spectrometer-800nm/96fb9da04ce1f83af45841bdff575d180935f0c6/Mechanics/OCT_Spectrometer_v1/OCT%20Spectrometer%20Assembly.stp"
+        },
+        {
+          "path": "Mechanics/OCT_Spectrometer_v1/Spectrometer Base.stp",
+          "role": "part",
+          "bytes": 324783,
+          "git_blob_sha1": "cbfb8b669cdc2fe6031fc5720ce27820dab4fe27",
+          "download_url": "https://raw.githubusercontent.com/openoct/OCT-Spectrometer-800nm/96fb9da04ce1f83af45841bdff575d180935f0c6/Mechanics/OCT_Spectrometer_v1/Spectrometer%20Base.stp"
+        }
+      ]
+    },
+    {
+      "id": "05_omi",
+      "repo": "BasedHardware/omi",
+      "commit": "05ad6e83c216aa58f01d9b967a2c31b09e59850c",
+      "prefix": "omi/hardware/consumer/mechanical",
+      "license_path": "omi/hardware/consumer/LICENSE",
+      "title": "Omi Consumer 设备与充电座",
+      "domain": "消费电子 / 可穿戴设备",
+      "license": "MIT",
+      "assembly_path": "omi/hardware/consumer/mechanical/assemblies/omi-device-charger-assembly.step",
+      "coverage": "publisher_custom_parts_and_revision_variants",
+      "notes": "发布总装与15个机械零件STEP，含touchpin v2及SLA试制变体；不能假定每个变体同时属于该总装。电子BOM与机械STEP覆盖不同。",
+      "source_url": "https://github.com/BasedHardware/omi/tree/05ad6e83c216aa58f01d9b967a2c31b09e59850c",
+      "public_download_reviewed": true,
+      "pairing": "publisher_assembly_and_publisher_individual_steps",
+      "geometric_correspondence": "not_yet_checked",
+      "assembly_sequence": "not_attempted",
+      "training_permission": "unverified",
+      "files": [
+        {
+          "path": "omi/hardware/consumer/mechanical/assemblies/omi-device-charger-assembly.step",
+          "role": "assembly",
+          "bytes": 12503292,
+          "git_blob_sha1": "5e13bd14296074007c92115ce536a2be217b90a5",
+          "download_url": "https://raw.githubusercontent.com/BasedHardware/omi/05ad6e83c216aa58f01d9b967a2c31b09e59850c/omi/hardware/consumer/mechanical/assemblies/omi-device-charger-assembly.step"
+        },
+        {
+          "path": "omi/hardware/consumer/mechanical/parts/cnc/case-a.step",
+          "role": "part",
+          "bytes": 146185,
+          "git_blob_sha1": "5cf32c7f89fcb20df8f1095c4f0fc411c2bce75f",
+          "download_url": "https://raw.githubusercontent.com/BasedHardware/omi/05ad6e83c216aa58f01d9b967a2c31b09e59850c/omi/hardware/consumer/mechanical/parts/cnc/case-a.step"
+        },
+        {
+          "path": "omi/hardware/consumer/mechanical/parts/cnc/case-b.step",
+          "role": "part",
+          "bytes": 205835,
+          "git_blob_sha1": "ca1b5e9b651fe702a57cc9bef7fe1430b8461eea",
+          "download_url": "https://raw.githubusercontent.com/BasedHardware/omi/05ad6e83c216aa58f01d9b967a2c31b09e59850c/omi/hardware/consumer/mechanical/parts/cnc/case-b.step"
+        },
+        {
+          "path": "omi/hardware/consumer/mechanical/parts/cnc/touchpin-1-v2.step",
+          "role": "part",
+          "bytes": 4311,
+          "git_blob_sha1": "e5ed6fcab5281a0bc7c856b75d13fb604ecc67e7",
+          "download_url": "https://raw.githubusercontent.com/BasedHardware/omi/05ad6e83c216aa58f01d9b967a2c31b09e59850c/omi/hardware/consumer/mechanical/parts/cnc/touchpin-1-v2.step"
+        },
+        {
+          "path": "omi/hardware/consumer/mechanical/parts/cnc/touchpin-1.step",
+          "role": "part",
+          "bytes": 5919,
+          "git_blob_sha1": "037d6838392d41985879c95e45eb1a717cf062f2",
+          "download_url": "https://raw.githubusercontent.com/BasedHardware/omi/05ad6e83c216aa58f01d9b967a2c31b09e59850c/omi/hardware/consumer/mechanical/parts/cnc/touchpin-1.step"
+        },
+        {
+          "path": "omi/hardware/consumer/mechanical/parts/cnc/touchpin-2-v2.step",
+          "role": "part",
+          "bytes": 49814,
+          "git_blob_sha1": "a95792add364ffdea346da3173b528ad4e8c4387",
+          "download_url": "https://raw.githubusercontent.com/BasedHardware/omi/05ad6e83c216aa58f01d9b967a2c31b09e59850c/omi/hardware/consumer/mechanical/parts/cnc/touchpin-2-v2.step"
+        },
+        {
+          "path": "omi/hardware/consumer/mechanical/parts/cnc/touchpin-2.step",
+          "role": "part",
+          "bytes": 18386,
+          "git_blob_sha1": "833852a6861d2e5ddfefff11ea991894326bba47",
+          "download_url": "https://raw.githubusercontent.com/BasedHardware/omi/05ad6e83c216aa58f01d9b967a2c31b09e59850c/omi/hardware/consumer/mechanical/parts/cnc/touchpin-2.step"
+        },
+        {
+          "path": "omi/hardware/consumer/mechanical/parts/injection-molding/wrapper.step",
+          "role": "part",
+          "bytes": 312918,
+          "git_blob_sha1": "22efec1edb2a2929ae6ab993d62218b2d01c8f14",
+          "download_url": "https://raw.githubusercontent.com/BasedHardware/omi/05ad6e83c216aa58f01d9b967a2c31b09e59850c/omi/hardware/consumer/mechanical/parts/injection-molding/wrapper.step"
+        },
+        {
+          "path": "omi/hardware/consumer/mechanical/parts/silicone/pad.step",
+          "role": "part",
+          "bytes": 5119,
+          "git_blob_sha1": "46b0f63dec94fd48564641b5cd19236eaaebc3c5",
+          "download_url": "https://raw.githubusercontent.com/BasedHardware/omi/05ad6e83c216aa58f01d9b967a2c31b09e59850c/omi/hardware/consumer/mechanical/parts/silicone/pad.step"
+        },
+        {
+          "path": "omi/hardware/consumer/mechanical/parts/sla/charger-case-a-ceramic.step",
+          "role": "part",
+          "bytes": 540709,
+          "git_blob_sha1": "c185aaba0ab60feac0612a19b901c8dd5f9158cf",
+          "download_url": "https://raw.githubusercontent.com/BasedHardware/omi/05ad6e83c216aa58f01d9b967a2c31b09e59850c/omi/hardware/consumer/mechanical/parts/sla/charger-case-a-ceramic.step"
+        },
+        {
+          "path": "omi/hardware/consumer/mechanical/parts/sla/charger-case-b-ceramic.step",
+          "role": "part",
+          "bytes": 37347,
+          "git_blob_sha1": "4054fcde9b0fb2911264ae9214a5314397f843a2",
+          "download_url": "https://raw.githubusercontent.com/BasedHardware/omi/05ad6e83c216aa58f01d9b967a2c31b09e59850c/omi/hardware/consumer/mechanical/parts/sla/charger-case-b-ceramic.step"
+        },
+        {
+          "path": "omi/hardware/consumer/mechanical/parts/sla/enhance-plate-black.step",
+          "role": "part",
+          "bytes": 23913,
+          "git_blob_sha1": "6a5a8b427667a72a18347afbf8ec4fe1ad81137e",
+          "download_url": "https://raw.githubusercontent.com/BasedHardware/omi/05ad6e83c216aa58f01d9b967a2c31b09e59850c/omi/hardware/consumer/mechanical/parts/sla/enhance-plate-black.step"
+        },
+        {
+          "path": "omi/hardware/consumer/mechanical/parts/sla/frame-white-translucent.step",
+          "role": "part",
+          "bytes": 478807,
+          "git_blob_sha1": "d4261234ed0f9949744d0831603664c5920f4bd7",
+          "download_url": "https://raw.githubusercontent.com/BasedHardware/omi/05ad6e83c216aa58f01d9b967a2c31b09e59850c/omi/hardware/consumer/mechanical/parts/sla/frame-white-translucent.step"
+        },
+        {
+          "path": "omi/hardware/consumer/mechanical/parts/sla/led-guide-white-translucent.step",
+          "role": "part",
+          "bytes": 24717,
+          "git_blob_sha1": "10e555d886a5051fcfc8cc3209c96d4396f9b0b4",
+          "download_url": "https://raw.githubusercontent.com/BasedHardware/omi/05ad6e83c216aa58f01d9b967a2c31b09e59850c/omi/hardware/consumer/mechanical/parts/sla/led-guide-white-translucent.step"
+        },
+        {
+          "path": "omi/hardware/consumer/mechanical/parts/sla/pad-ppt-grey.step",
+          "role": "part",
+          "bytes": 28060,
+          "git_blob_sha1": "eb6b8322378040407daae95a3a4b47aab299e508",
+          "download_url": "https://raw.githubusercontent.com/BasedHardware/omi/05ad6e83c216aa58f01d9b967a2c31b09e59850c/omi/hardware/consumer/mechanical/parts/sla/pad-ppt-grey.step"
+        },
+        {
+          "path": "omi/hardware/consumer/mechanical/parts/sla/touchpin-2-sla-test.step",
+          "role": "part",
+          "bytes": 18386,
+          "git_blob_sha1": "833852a6861d2e5ddfefff11ea991894326bba47",
+          "download_url": "https://raw.githubusercontent.com/BasedHardware/omi/05ad6e83c216aa58f01d9b967a2c31b09e59850c/omi/hardware/consumer/mechanical/parts/sla/touchpin-2-sla-test.step"
+        }
+      ]
+    },
+    {
+      "id": "06_sprout",
+      "repo": "SPROUT-MITLL/sprout",
+      "commit": "d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0",
+      "prefix": "SPROUT_Design/CAD/STEP",
+      "license_path": "LICENSE",
+      "title": "SPROUT 搜救藤蔓机器人",
+      "domain": "搜救 / 软体机器人",
+      "license": "MIT",
+      "assembly_path": "SPROUT_Design/CAD/STEP/SPROUT_assembly.STEP",
+      "coverage": "publisher_multifile_external_reference_assembly",
+      "notes": "86个STEP含总/子总成和独立部件。总装采用AP214外部引用，保留完整目录；Assem1^outlet_subassembly.STEP空分支须标记。商业器件不自动继承根许可。",
+      "source_url": "https://github.com/SPROUT-MITLL/sprout/tree/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0",
+      "public_download_reviewed": true,
+      "pairing": "publisher_assembly_and_publisher_individual_steps",
+      "geometric_correspondence": "not_yet_checked",
+      "assembly_sequence": "not_attempted",
+      "training_permission": "unverified",
+      "files": [
+        {
+          "path": "SPROUT_Design/CAD/STEP/1314-0016-0250 assembly.STEP.STEP",
+        "role": "component",
+          "bytes": 8911,
+          "git_blob_sha1": "bb559de1ee6207dbf6ea701c9dadf3634a97ab5b",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/1314-0016-0250%20assembly.STEP.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/1314-0016-0250.STEP.STEP",
+        "role": "component",
+          "bytes": 3725913,
+          "git_blob_sha1": "a897964a6f190ec3048ce46ef5c547f459880ffe",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/1314-0016-0250.STEP.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/1568A64_Threaded-Hole Round Pull Handle_1568A64.STEP",
+        "role": "component",
+          "bytes": 576771,
+          "git_blob_sha1": "54002d27a802b3efef40849f0ea9eb3f0e50d298",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/1568A64_Threaded-Hole%20Round%20Pull%20Handle_1568A64.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/1860N13_Wet-Location HDMI Connector_1860N13.STEP",
+        "role": "component",
+          "bytes": 5947545,
+          "git_blob_sha1": "b8a6e853ae97fe33d9d8769972ce4ea0a0c11662",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/1860N13_Wet-Location%20HDMI%20Connector_1860N13.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/1886K1_Rotary Shaft_1886K1.STEP",
+        "role": "component",
+          "bytes": 19021,
+          "git_blob_sha1": "7bacc06c714445cce234f798a93a8c835cc16719",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/1886K1_Rotary%20Shaft_1886K1.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/1_8 NPT - 1_4 Inch Push to Connect Elbow Fitting.STEP",
+        "role": "component",
+          "bytes": 5748,
+          "git_blob_sha1": "5a50f1a26f9314b1afce2f85e5194f6dd19a93da",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/1_8%20NPT%20-%201_4%20Inch%20Push%20to%20Connect%20Elbow%20Fitting.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/1_8 NPT - 1_4 Inch Push to Connect Elbow Fitting.step.STEP",
+        "role": "component",
+          "bytes": 15674,
+          "git_blob_sha1": "d45cd86b7a9765d066298e6c111a7291ec03efbf",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/1_8%20NPT%20-%201_4%20Inch%20Push%20to%20Connect%20Elbow%20Fitting.step.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/2806-0005-0004_91390A117.STEP.STEP",
+        "role": "component",
+          "bytes": 264708,
+          "git_blob_sha1": "b8cd64711aad5b7e91a65e28f8ebf308df16b6b1",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/2806-0005-0004_91390A117.STEP.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/3V210-08NC SOLENOID VALVE.STEP",
+        "role": "component",
+          "bytes": 6709150,
+          "git_blob_sha1": "72d421ddb7b1d106310fefdfd3d2cbbd837f3e60",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/3V210-08NC%20SOLENOID%20VALVE.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/4511K115_Low-Pressure Connector for Drain, Waste and Vent_4511K115.STEP",
+        "role": "component",
+          "bytes": 1342730,
+          "git_blob_sha1": "12c161aaeea3589a88c96c1d1fba4edd4b024c58",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/4511K115_Low-Pressure%20Connector%20for%20Drain%2C%20Waste%20and%20Vent_4511K115.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/4830K133_Standard-Wall 304-304L Stainless Steel Pipe Nipple_4830K133.STEP",
+        "role": "component",
+          "bytes": 3258253,
+          "git_blob_sha1": "7d82ffa5430c376b609691cfd8a631f2c15f2478",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/4830K133_Standard-Wall%20304-304L%20Stainless%20Steel%20Pipe%20Nipple_4830K133.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/50785K142_High-Pressure Brass Pipe Fitting_50785K142.STEP",
+        "role": "component",
+          "bytes": 278897,
+          "git_blob_sha1": "5fd7c45c32f1784a92c452319a3b4c0228e1b40c",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/50785K142_High-Pressure%20Brass%20Pipe%20Fitting_50785K142.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/5602K14_Industrial Quick-Disconnect Hose Coupling Set for Air_5602K14.STEP",
+        "role": "component",
+          "bytes": 22850630,
+          "git_blob_sha1": "56949d81ead4d708c924f9aecc473168c15a85c2",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/5602K14_Industrial%20Quick-Disconnect%20Hose%20Coupling%20Set%20for%20Air_5602K14.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/5697T29_Wet-Location Data Connector_5697T29.STEP",
+        "role": "component",
+          "bytes": 7508420,
+          "git_blob_sha1": "d2ec0f15124b96579420cb9779394547ec9f9cfc",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/5697T29_Wet-Location%20Data%20Connector_5697T29.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/57155K336_Stainless Steel Ball Bearing_57155K336.STEP",
+        "role": "component",
+          "bytes": 281220,
+          "git_blob_sha1": "10327ba162bb4444362c9eba17e0f8ecb625e339",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/57155K336_Stainless%20Steel%20Ball%20Bearing_57155K336.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/5779K109_Push-to-Connect Tube Fitting for Air_5779K109.STEP",
+        "role": "component",
+          "bytes": 1929094,
+          "git_blob_sha1": "590e243f060337df532a18a123b1162784305aa2",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/5779K109_Push-to-Connect%20Tube%20Fitting%20for%20Air_5779K109.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/5779K119_Push-to-Connect Tube Fitting for Air_5779K119.STEP",
+        "role": "component",
+          "bytes": 2054342,
+          "git_blob_sha1": "57b5333af39b77e7f39062ebc9831fa264142e54",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/5779K119_Push-to-Connect%20Tube%20Fitting%20for%20Air_5779K119.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/5779K131_Push-to-Connect Tube Fitting for Air_5779K131.STEP",
+        "role": "component",
+          "bytes": 685139,
+          "git_blob_sha1": "79a6cc308b32433b51cddead32b788a2a0a88d74",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/5779K131_Push-to-Connect%20Tube%20Fitting%20for%20Air_5779K131.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/5779K445_Push-to-Connect Tube Fitting for Air_5779K445.STEP",
+        "role": "component",
+          "bytes": 649351,
+          "git_blob_sha1": "6f2e677f3bad2e174ad8cf0c1c7135ce9e5a5c4a",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/5779K445_Push-to-Connect%20Tube%20Fitting%20for%20Air_5779K445.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/60355K151_Ball Bearing_60355K151.STEP",
+        "role": "component",
+          "bytes": 2406532,
+          "git_blob_sha1": "34f04df33a5a298fb78b4bbde95d6f869653249b",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/60355K151_Ball%20Bearing_60355K151.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/6408K111_Flexible Shaft Coupling Iron Hub_6408K111.STEP",
+        "role": "component",
+          "bytes": 512595,
+          "git_blob_sha1": "edf1699794b60ccf56f4925e835993fdd6ca0fb7",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/6408K111_Flexible%20Shaft%20Coupling%20Iron%20Hub_6408K111.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/6408K84_18000 rpm Buna-N Rubber Spider for 1-5-64 OD Flexible Shaft Coupling Iron Hub_6408K84.STEP",
+        "role": "component",
+          "bytes": 302620,
+          "git_blob_sha1": "d3d04546c45768fb44552fafe1ea34f1a5db41ff",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/6408K84_18000%20rpm%20Buna-N%20Rubber%20Spider%20for%201-5-64%20OD%20Flexible%20Shaft%20Coupling%20Iron%20Hub_6408K84.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/6409K27_Compact Square-Face DC Gearmotor_6409K27.STEP",
+        "role": "component",
+          "bytes": 1957939,
+          "git_blob_sha1": "ce814060027762e67bd384f83b2cdd6d92936265",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/6409K27_Compact%20Square-Face%20DC%20Gearmotor_6409K27.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/6432K12_Set Screw Shaft Collar_6432K12.STEP",
+        "role": "component",
+          "bytes": 138576,
+          "git_blob_sha1": "99e83136d0ef79e4a6e808664af40a80c0c4e565",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/6432K12_Set%20Screw%20Shaft%20Collar_6432K12.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/69915K54_Plastic Submersible Cord Grip (1)_69915K54.STEP",
+        "role": "component",
+          "bytes": 2048493,
+          "git_blob_sha1": "0529230ef2f8edf42f178535df13119b3b308f1a",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/69915K54_Plastic%20Submersible%20Cord%20Grip%20(1)_69915K54.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/69915K54_Plastic Submersible Cord Grip_69915K54.STEP",
+        "role": "component",
+          "bytes": 1786194,
+          "git_blob_sha1": "d1c67ced9aa73239efeaad9219b68abb8bef36e6",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/69915K54_Plastic%20Submersible%20Cord%20Grip_69915K54.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/7699N53_Universal-Thread Push-to-Connect Tube Fittings_7699N53.STEP",
+        "role": "component",
+          "bytes": 652127,
+          "git_blob_sha1": "f1a7f175a7508b380221a2cda11b5c4605ac789b",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/7699N53_Universal-Thread%20Push-to-Connect%20Tube%20Fittings_7699N53.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/84865K315_Clear Scratch- and UV-Resistant Cast Acrylic Tube_84865K315.STEP",
+        "role": "component",
+          "bytes": 120494,
+          "git_blob_sha1": "7e930f4152385f4be5bd6290256493ea3e33d426",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/84865K315_Clear%20Scratch-%20and%20UV-Resistant%20Cast%20Acrylic%20Tube_84865K315.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/8585K391_Impact-Resistant Polycarbonate Round Tube_8585K391.STEP",
+        "role": "component",
+          "bytes": 82996,
+          "git_blob_sha1": "e453c9d597cf8d97449db1a20e7741f72d02315a",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/8585K391_Impact-Resistant%20Polycarbonate%20Round%20Tube_8585K391.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/8632T139_D-Profile Rotary Shaft_8632T139.STEP",
+        "role": "component",
+          "bytes": 30225,
+          "git_blob_sha1": "fb092433c3bf05dbf2aff34b44a9d0fdc74ac292",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/8632T139_D-Profile%20Rotary%20Shaft_8632T139.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/8903T45_Mil. Spec. Signal-Power Connector_8903T45.STEP",
+        "role": "component",
+          "bytes": 652610,
+          "git_blob_sha1": "f2ed0f81a0ca427106d5c502ae3846638bd8c3e5",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/8903T45_Mil.%20Spec.%20Signal-Power%20Connector_8903T45.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/90480A195_Low-Strength Steel Hex Nut_90480A195.STEP",
+        "role": "component",
+          "bytes": 234303,
+          "git_blob_sha1": "5c386f7565898ec86b957d34d388ced66558677e",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/90480A195_Low-Strength%20Steel%20Hex%20Nut_90480A195.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/90630A110_High-Strength Steel Nylon-Insert Locknut_90630A110.STEP",
+        "role": "component",
+          "bytes": 319115,
+          "git_blob_sha1": "169732fa25fe45800ce7c1896e1928f771303ca5",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/90630A110_High-Strength%20Steel%20Nylon-Insert%20Locknut_90630A110.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/91290A121_Alloy Steel Socket Head Screw_91290A121.STEP",
+        "role": "component",
+          "bytes": 924284,
+          "git_blob_sha1": "972b6de766b9e77734fc13398cc77e44b7fd1c7c",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/91290A121_Alloy%20Steel%20Socket%20Head%20Screw_91290A121.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/92000A318_Passivated 18-8 Stainless Steel Pan Head Phillips Screws_92000A318.STEP",
+        "role": "component",
+          "bytes": 567849,
+          "git_blob_sha1": "ab800471a22779f6398a7ba52b6200082b7307c3",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/92000A318_Passivated%2018-8%20Stainless%20Steel%20Pan%20Head%20Phillips%20Screws_92000A318.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/94180A331_Tapered Heat-Set Inserts for Plastic_94180A331.STEP",
+        "role": "component",
+          "bytes": 2437049,
+          "git_blob_sha1": "f68edc261e2a0fcd46b8e260693f6c10ebab0223",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/94180A331_Tapered%20Heat-Set%20Inserts%20for%20Plastic_94180A331.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/95462A029_Medium-Strength Steel Hex Nut_95462A029.STEP",
+        "role": "component",
+          "bytes": 280205,
+          "git_blob_sha1": "b36dda46fda193ff75d1f17399b4456004ac01fb",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/95462A029_Medium-Strength%20Steel%20Hex%20Nut_95462A029.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/96006A709_Black Oxide 18-8 Stainless Steel Socket Head Screw_96006A709.STEP",
+        "role": "component",
+          "bytes": 1628346,
+          "git_blob_sha1": "ca550f6655a2af12e3da471931e8dfcfd6de3ff1",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/96006A709_Black%20Oxide%2018-8%20Stainless%20Steel%20Socket%20Head%20Screw_96006A709.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/96016A237_Plastic-Head Thumb Screws_96016A237.STEP",
+        "role": "component",
+          "bytes": 1544558,
+          "git_blob_sha1": "88cd98d35e849d753773f204f87fa66e4c979b8a",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/96016A237_Plastic-Head%20Thumb%20Screws_96016A237.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/98957A801_Grade B7 Medium-Strength Steel Threaded Rod_98957A801.STEP",
+        "role": "component",
+          "bytes": 10072530,
+          "git_blob_sha1": "a59110b6a063e17f49a03b739eec8093c4b3048c",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/98957A801_Grade%20B7%20Medium-Strength%20Steel%20Threaded%20Rod_98957A801.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/Antenna_assembly v4.STEP",
+        "role": "component",
+          "bytes": 2301273,
+          "git_blob_sha1": "50fde952e1aca52d1a127a7f16ba8396c7e5111b",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/Antenna_assembly%20v4.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/Assem1^outlet_subassembly.STEP",
+        "role": "component",
+          "bytes": 313,
+          "git_blob_sha1": "a0e48f027de963395607c79546fc4c245729958e",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/Assem1%5Eoutlet_subassembly.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/Base_assembly.STEP",
+        "role": "component",
+          "bytes": 108912,
+          "git_blob_sha1": "2646447f016b173dec2029beb65580e36d6aa856",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/Base_assembly.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/BearingHolder.STEP",
+        "role": "component",
+          "bytes": 25830,
+          "git_blob_sha1": "e739301f109cacd7fa3e5984db1fc0da4d892932",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/BearingHolder.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/BearingPlateLarge.STEP",
+        "role": "component",
+          "bytes": 92614,
+          "git_blob_sha1": "6b14edd409e7df7eec876fabf1390a99eaadd0be",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/BearingPlateLarge.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/Body003.step.STEP",
+        "role": "component",
+          "bytes": 97521,
+          "git_blob_sha1": "fd700122a77a8c07b1304cfc4768e7bbb6ddf3f0",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/Body003.step.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/Body022.step.STEP",
+        "role": "component",
+          "bytes": 22167,
+          "git_blob_sha1": "cf7f72d0162538c190a3773c161be96427e97b6c",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/Body022.step.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/Body023.step.STEP",
+        "role": "component",
+          "bytes": 45866,
+          "git_blob_sha1": "134f19a7473f539f60055a25be374dff3fff2c38",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/Body023.step.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/CASE_930_R1_Btm_INNER_SURFACE.STEP",
+        "role": "component",
+          "bytes": 8181595,
+          "git_blob_sha1": "ba623ec108bf52399fe450e8596d029d59f31ffe",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/CASE_930_R1_Btm_INNER_SURFACE.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/CASE_930_R1_Top_INNER_SURFACE.STEP",
+        "role": "component",
+          "bytes": 8202435,
+          "git_blob_sha1": "d3a8c92bb30ad9449f538805a856a25ddc5535a7",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/CASE_930_R1_Top_INNER_SURFACE.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/CNLINKO YU-USB.STEP",
+        "role": "component",
+          "bytes": 3301908,
+          "git_blob_sha1": "e6ad5f9a585ddf9737603645be4509cda69876a3",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/CNLINKO%20YU-USB.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/Cut.step.STEP",
+        "role": "component",
+          "bytes": 537545,
+          "git_blob_sha1": "47ee05b4b4780e6461211a1d3d16f960a1397645",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/Cut.step.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/HexHolder.STEP",
+        "role": "component",
+          "bytes": 40423,
+          "git_blob_sha1": "e17d33bb9900f9bc0fa474c96df556c1e31a3be8",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/HexHolder.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/Holder Plate Large.STEP",
+        "role": "component",
+          "bytes": 38287,
+          "git_blob_sha1": "4db0336cb5ed9125c1104102042157e60578b88b",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/Holder%20Plate%20Large.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/M18 Battery 8Ah.STEP",
+        "role": "component",
+          "bytes": 3210381,
+          "git_blob_sha1": "77842ac02c42a5514296af99173145cc730624ae",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/M18%20Battery%208Ah.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/M18 battery mount.STEP",
+        "role": "component",
+          "bytes": 2718527,
+          "git_blob_sha1": "4a18b2fc5e3065049932ab4fa1acc5c7a4e3934d",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/M18%20battery%20mount.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/MDDS10.STEP",
+        "role": "component",
+          "bytes": 28777434,
+          "git_blob_sha1": "1bb242c8853bc0f4a67fc04cb0bb34dbedaa5232",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/MDDS10.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/MotorPlateLarge.STEP",
+        "role": "component",
+          "bytes": 126610,
+          "git_blob_sha1": "ac1cacfdabb2688695a9d30ad1843e0e37aff6f9",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/MotorPlateLarge.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/Push button 12mm.STEP",
+        "role": "component",
+          "bytes": 173902,
+          "git_blob_sha1": "a46364334f4dec26a379f58930969df74c731ce5",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/Push%20button%2012mm.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/QB3-3D.STEP",
+        "role": "component",
+          "bytes": 4039482,
+          "git_blob_sha1": "448e9ebb25952c8e8e2cc3045f1a7d9423447da5",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/QB3-3D.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/SPROUT_assembly.STEP",
+          "role": "assembly",
+          "bytes": 9796,
+          "git_blob_sha1": "1077e938b1f044250e96888d4c8c8afde1bcd663",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/SPROUT_assembly.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/SpoolBig.STEP",
+        "role": "component",
+          "bytes": 229031,
+          "git_blob_sha1": "2c41d83b6aa1c3a44d9ce693dacf382410ccb693",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/SpoolBig.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/SpoolGuideLarge.STEP",
+        "role": "component",
+          "bytes": 59034,
+          "git_blob_sha1": "cd7d8892cc3539a18b9a862fcd9e1810c53a76c7",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/SpoolGuideLarge.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/acrylic_top.STEP",
+        "role": "component",
+          "bytes": 118818,
+          "git_blob_sha1": "4c999700b41c0e317eddb62962cf3e69ccd17fc3",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/acrylic_top.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/arduino uno.STEP",
+        "role": "component",
+          "bytes": 37171274,
+          "git_blob_sha1": "92cd5947dd951d96df595f9a3c29fb28412be29a",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/arduino%20uno.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/base_bottom_insert_simplified.STEP",
+        "role": "component",
+          "bytes": 105336,
+          "git_blob_sha1": "058d0d054902475b0638d11648c1bb78d05855f1",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/base_bottom_insert_simplified.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/bottom_panel_7335K41.STEP",
+        "role": "component",
+          "bytes": 65853,
+          "git_blob_sha1": "7bac8621d1c091a03f07f0bbb832e547f71b70c8",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/bottom_panel_7335K41.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/case.STEP",
+        "role": "component",
+          "bytes": 48582,
+          "git_blob_sha1": "7f774ac5b6e8ae293dff0e7e12bfcc4c466cee85",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/case.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/compute_box.STEP",
+        "role": "component",
+          "bytes": 145264,
+          "git_blob_sha1": "09d904697009e6025ba908c47374957758798238",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/compute_box.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/feet_assembly.STEP",
+        "role": "component",
+          "bytes": 8700,
+          "git_blob_sha1": "eccba94457c403681ae4b9377441ff6822647868",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/feet_assembly.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/feet_part_1.STEP",
+        "role": "component",
+          "bytes": 128270,
+          "git_blob_sha1": "1eb90bf9e72012d3420434c26c745a2d7b09bbcb",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/feet_part_1.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/feet_part_2.STEP",
+        "role": "component",
+          "bytes": 120329,
+          "git_blob_sha1": "a408fa2ab1d821d1f676f2f413e049a60074f78c",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/feet_part_2.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/feet_rail_simplified.STEP",
+        "role": "component",
+          "bytes": 77754,
+          "git_blob_sha1": "ae52190626c5643b800900fed5065d278e93c75b",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/feet_rail_simplified.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/jetson_base.STEP",
+        "role": "component",
+          "bytes": 50919,
+          "git_blob_sha1": "6212dc5885fe6edddaf0a3d868b399ee82215168",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/jetson_base.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/jetson_computer.STEP",
+        "role": "component",
+          "bytes": 21497376,
+          "git_blob_sha1": "f842e0e0dff3257b637cd8086d437bd4b5a18bea",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/jetson_computer.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/jetson_subassembly.STEP",
+        "role": "component",
+          "bytes": 8743,
+          "git_blob_sha1": "0de8c9a0706d54f30a76f29617f21620d85ef078",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/jetson_subassembly.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/mounting_plate_subassembly.STEP",
+        "role": "component",
+          "bytes": 21791,
+          "git_blob_sha1": "b20b85bb12f972879c7681520082aead4d52e894",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/mounting_plate_subassembly.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/outlet_subassembly.STEP",
+        "role": "component",
+          "bytes": 22779,
+          "git_blob_sha1": "c8e36404e8740d5ebc25ce47ed58a5b7c727df40",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/outlet_subassembly.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/plate_corner_holder.STEP",
+        "role": "component",
+          "bytes": 121225,
+          "git_blob_sha1": "5d8709b9980b53f541dc8eab82c2e4005ccfea83",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/plate_corner_holder.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/plate_interface.STEP",
+        "role": "component",
+          "bytes": 42226,
+          "git_blob_sha1": "dde01fcb7c7a17de91ba5b5176d4dcb827dea332",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/plate_interface.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/safety_plate.STEP",
+        "role": "component",
+          "bytes": 46045,
+          "git_blob_sha1": "52004ccaccd671bdfc8e2274ed73270bd1dfc497",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/safety_plate.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/screen.STEP",
+        "role": "component",
+          "bytes": 104526,
+          "git_blob_sha1": "d2cf3c83c2eb44fe6519962eea039a61b320a40c",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/screen.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/small_emergency_button.STEP",
+        "role": "component",
+          "bytes": 36963,
+          "git_blob_sha1": "7f6bff87f037b7d3f4a59df18ca347e2b245d8df",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/small_emergency_button.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/spool_subassembly.STEP",
+        "role": "component",
+          "bytes": 59499,
+          "git_blob_sha1": "dcb42a43345b21ee887755630f4753e8b6022328",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/spool_subassembly.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/vine_robot_arduino_shield.STEP",
+        "role": "component",
+          "bytes": 8779323,
+          "git_blob_sha1": "2be21492db47d15b0738023beb3e56a09643528f",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/vine_robot_arduino_shield.STEP"
+        },
+        {
+          "path": "SPROUT_Design/CAD/STEP/xl6009_DCDC_BoostBuck.STEP",
+        "role": "component",
+          "bytes": 14647821,
+          "git_blob_sha1": "10b7123280514e0e8e8f6338c705d6c05d0b32ac",
+          "download_url": "https://raw.githubusercontent.com/SPROUT-MITLL/sprout/d9400fdcc08cf8ea81f35502ba69d7c70e9cf2d0/SPROUT_Design/CAD/STEP/xl6009_DCDC_BoostBuck.STEP"
+        }
+      ]
+    },
+    {
+      "id": "07_lambda_cnc",
+      "repo": "I-M-Robotics-Lab/Lambda_CNC_Router_V2",
+      "commit": "c0540bc3970e6a5f96caa2f524b3766eb48d5ad1",
+      "prefix": "",
+      "license_path": "LICENSE",
+      "title": "Lambda CNC Router V2",
+      "domain": "制造 / 桌面数控机床",
+      "license": "CC-BY-NC-SA-4.0",
+      "assembly_path": "Assembly.step",
+      "coverage": "publisher_printed_parts_only",
+      "notes": "总装及10个独立打印结构件STEP；型材、电机、轴承与其它购买件不是全部独立发布；仅按非商业学习用途收集。",
+      "source_url": "https://github.com/I-M-Robotics-Lab/Lambda_CNC_Router_V2/tree/c0540bc3970e6a5f96caa2f524b3766eb48d5ad1",
+      "public_download_reviewed": true,
+      "pairing": "publisher_assembly_and_publisher_individual_steps",
+      "geometric_correspondence": "not_yet_checked",
+      "assembly_sequence": "not_attempted",
+      "training_permission": "unverified",
+      "files": [
+        {
+          "path": "Assembly.step",
+          "role": "assembly",
+          "bytes": 15523142,
+          "git_blob_sha1": "3ee09ace218ad79f2b4e3df61a7fa4247379fb3d",
+          "download_url": "https://raw.githubusercontent.com/I-M-Robotics-Lab/Lambda_CNC_Router_V2/c0540bc3970e6a5f96caa2f524b3766eb48d5ad1/Assembly.step"
+        },
+        {
+          "path": "Printed Parts/X_Backleft.step",
+          "role": "part",
+          "bytes": 94931,
+          "git_blob_sha1": "ab63a8089d41c87855912fb0443a97e90befad34",
+          "download_url": "https://raw.githubusercontent.com/I-M-Robotics-Lab/Lambda_CNC_Router_V2/c0540bc3970e6a5f96caa2f524b3766eb48d5ad1/Printed%20Parts/X_Backleft.step"
+        },
+        {
+          "path": "Printed Parts/X_Backright.step",
+          "role": "part",
+          "bytes": 91344,
+          "git_blob_sha1": "a9d30b6f09191ecc9cb03b700b44b00e65ec215c",
+          "download_url": "https://raw.githubusercontent.com/I-M-Robotics-Lab/Lambda_CNC_Router_V2/c0540bc3970e6a5f96caa2f524b3766eb48d5ad1/Printed%20Parts/X_Backright.step"
+        },
+        {
+          "path": "Printed Parts/X_Frontleft.step",
+          "role": "part",
+          "bytes": 85620,
+          "git_blob_sha1": "b33636e9a6bcc93e1ad9ed003a61a91a6c2ffb89",
+          "download_url": "https://raw.githubusercontent.com/I-M-Robotics-Lab/Lambda_CNC_Router_V2/c0540bc3970e6a5f96caa2f524b3766eb48d5ad1/Printed%20Parts/X_Frontleft.step"
+        },
+        {
+          "path": "Printed Parts/X_Frontright.step",
+          "role": "part",
+          "bytes": 85232,
+          "git_blob_sha1": "ff066e5307069e850ad3f65efc3fd15feacf8900",
+          "download_url": "https://raw.githubusercontent.com/I-M-Robotics-Lab/Lambda_CNC_Router_V2/c0540bc3970e6a5f96caa2f524b3766eb48d5ad1/Printed%20Parts/X_Frontright.step"
+        },
+        {
+          "path": "Printed Parts/Y_LeftGantry.step",
+          "role": "part",
+          "bytes": 69185,
+          "git_blob_sha1": "d2b3a8c668004232e17f44a0047072b7dabc24eb",
+          "download_url": "https://raw.githubusercontent.com/I-M-Robotics-Lab/Lambda_CNC_Router_V2/c0540bc3970e6a5f96caa2f524b3766eb48d5ad1/Printed%20Parts/Y_LeftGantry.step"
+        },
+        {
+          "path": "Printed Parts/Y_RightGantry.step",
+          "role": "part",
+          "bytes": 52663,
+          "git_blob_sha1": "dc1607c97bd1872e5abe87558d830654da252a96",
+          "download_url": "https://raw.githubusercontent.com/I-M-Robotics-Lab/Lambda_CNC_Router_V2/c0540bc3970e6a5f96caa2f524b3766eb48d5ad1/Printed%20Parts/Y_RightGantry.step"
+        },
+        {
+          "path": "Printed Parts/Z_Backplate.step",
+          "role": "part",
+          "bytes": 67334,
+          "git_blob_sha1": "cd93783e3e9bfc9dcc0c17962affe60f434a6bf8",
+          "download_url": "https://raw.githubusercontent.com/I-M-Robotics-Lab/Lambda_CNC_Router_V2/c0540bc3970e6a5f96caa2f524b3766eb48d5ad1/Printed%20Parts/Z_Backplate.step"
+        },
+        {
+          "path": "Printed Parts/Z_Mountingblock.step",
+          "role": "part",
+          "bytes": 73009,
+          "git_blob_sha1": "494a5465754fd98ae5c7aadbd4814a40fd71d641",
+          "download_url": "https://raw.githubusercontent.com/I-M-Robotics-Lab/Lambda_CNC_Router_V2/c0540bc3970e6a5f96caa2f524b3766eb48d5ad1/Printed%20Parts/Z_Mountingblock.step"
+        },
+        {
+          "path": "Printed Parts/Z_Top.step",
+          "role": "part",
+          "bytes": 34325,
+          "git_blob_sha1": "cb1edb04fb6941d2f6fcd7728b61c68f7a48672e",
+          "download_url": "https://raw.githubusercontent.com/I-M-Robotics-Lab/Lambda_CNC_Router_V2/c0540bc3970e6a5f96caa2f524b3766eb48d5ad1/Printed%20Parts/Z_Top.step"
+        },
+        {
+          "path": "Printed Parts/Z_bottom.step",
+          "role": "part",
+          "bytes": 18244,
+          "git_blob_sha1": "833b8bdba4ff4d009c148b6a3e0947901f76ca41",
+          "download_url": "https://raw.githubusercontent.com/I-M-Robotics-Lab/Lambda_CNC_Router_V2/c0540bc3970e6a5f96caa2f524b3766eb48d5ad1/Printed%20Parts/Z_bottom.step"
+        }
+      ]
+    },
+    {
+      "id": "08_so101",
+      "repo": "TheRobotStudio/SO-ARM100",
+      "commit": "141aea7bcac2744d92998e30268c413202a56f96",
+      "prefix": "STEP/SO101",
+      "license_path": "LICENSE",
+      "title": "SO101 机械臂",
+      "domain": "机器人 / 模仿学习机械臂",
+      "license": "Apache-2.0",
+      "assembly_path": "STEP/SO101/SO101 Assembly.step",
+      "coverage": "publisher_custom_parts_and_leader_follower_variants",
+      "notes": "总装及15个独立定制件STEP，含leader/follower及控制板安装变体。舵机等厂商件的独立权利不由根许可代替。",
+      "source_url": "https://github.com/TheRobotStudio/SO-ARM100/tree/141aea7bcac2744d92998e30268c413202a56f96",
+      "public_download_reviewed": true,
+      "pairing": "publisher_assembly_and_publisher_individual_steps",
+      "geometric_correspondence": "not_yet_checked",
+      "assembly_sequence": "not_attempted",
+      "training_permission": "unverified",
+      "files": [
+        {
+          "path": "STEP/SO101/Base_SO101.step",
+          "role": "part",
+          "bytes": 1092553,
+          "git_blob_sha1": "79b2373d6bd0c50ffbd3f11cdbe7f1d813b54a02",
+          "download_url": "https://raw.githubusercontent.com/TheRobotStudio/SO-ARM100/141aea7bcac2744d92998e30268c413202a56f96/STEP/SO101/Base_SO101.step"
+        },
+        {
+          "path": "STEP/SO101/Base_motor_holder_SO101.step",
+          "role": "part",
+          "bytes": 300211,
+          "git_blob_sha1": "6c4c3e31e2a88caa33cb8c80ceac406dacc23adf",
+          "download_url": "https://raw.githubusercontent.com/TheRobotStudio/SO-ARM100/141aea7bcac2744d92998e30268c413202a56f96/STEP/SO101/Base_motor_holder_SO101.step"
+        },
+        {
+          "path": "STEP/SO101/Follower_Specific/Moving_Jaw_SO101.step",
+          "role": "part",
+          "bytes": 620823,
+          "git_blob_sha1": "41dc6a4ce0ae72103e1df6effd7d4170b6ba10b1",
+          "download_url": "https://raw.githubusercontent.com/TheRobotStudio/SO-ARM100/141aea7bcac2744d92998e30268c413202a56f96/STEP/SO101/Follower_Specific/Moving_Jaw_SO101.step"
+        },
+        {
+          "path": "STEP/SO101/Follower_Specific/Wrist_Roll_Follower_SO101.step",
+          "role": "part",
+          "bytes": 870092,
+          "git_blob_sha1": "b79822532ff50b1afd07748eb556239b650ad2c4",
+          "download_url": "https://raw.githubusercontent.com/TheRobotStudio/SO-ARM100/141aea7bcac2744d92998e30268c413202a56f96/STEP/SO101/Follower_Specific/Wrist_Roll_Follower_SO101.step"
+        },
+        {
+          "path": "STEP/SO101/Leader_Specific/Handle_SO101.step",
+          "role": "part",
+          "bytes": 373582,
+          "git_blob_sha1": "75c6ab22585af93792cb1a2421d59d33c09fe616",
+          "download_url": "https://raw.githubusercontent.com/TheRobotStudio/SO-ARM100/141aea7bcac2744d92998e30268c413202a56f96/STEP/SO101/Leader_Specific/Handle_SO101.step"
+        },
+        {
+          "path": "STEP/SO101/Leader_Specific/Trigger_SO101.step",
+          "role": "part",
+          "bytes": 254925,
+          "git_blob_sha1": "4f204f36ce8cd159ce096487225afbb5b5187476",
+          "download_url": "https://raw.githubusercontent.com/TheRobotStudio/SO-ARM100/141aea7bcac2744d92998e30268c413202a56f96/STEP/SO101/Leader_Specific/Trigger_SO101.step"
+        },
+        {
+          "path": "STEP/SO101/Leader_Specific/Wrist_Roll_SO101.step",
+          "role": "part",
+          "bytes": 375158,
+          "git_blob_sha1": "48ddc59015598f42ecab53ad3bd72458e9c26b56",
+          "download_url": "https://raw.githubusercontent.com/TheRobotStudio/SO-ARM100/141aea7bcac2744d92998e30268c413202a56f96/STEP/SO101/Leader_Specific/Wrist_Roll_SO101.step"
+        },
+        {
+          "path": "STEP/SO101/Motor_holder_SO101_Base.step",
+          "role": "part",
+          "bytes": 352248,
+          "git_blob_sha1": "f3c11b2d7f6597791dd7590ac95a64c8b9ea149e",
+          "download_url": "https://raw.githubusercontent.com/TheRobotStudio/SO-ARM100/141aea7bcac2744d92998e30268c413202a56f96/STEP/SO101/Motor_holder_SO101_Base.step"
+        },
+        {
+          "path": "STEP/SO101/Motor_holder_SO101_Wrist.step",
+          "role": "part",
+          "bytes": 346197,
+          "git_blob_sha1": "c459016582769656e6bf899db888a372efdf438e",
+          "download_url": "https://raw.githubusercontent.com/TheRobotStudio/SO-ARM100/141aea7bcac2744d92998e30268c413202a56f96/STEP/SO101/Motor_holder_SO101_Wrist.step"
+        },
+        {
+          "path": "STEP/SO101/Rotation_Pitch_SO101.step",
+          "role": "part",
+          "bytes": 370844,
+          "git_blob_sha1": "dd8988728ca473792cb2e18ace779f994fb62c61",
+          "download_url": "https://raw.githubusercontent.com/TheRobotStudio/SO-ARM100/141aea7bcac2744d92998e30268c413202a56f96/STEP/SO101/Rotation_Pitch_SO101.step"
+        },
+        {
+          "path": "STEP/SO101/SO101 Assembly.step",
+          "role": "assembly",
+          "bytes": 20496014,
+          "git_blob_sha1": "541ad0e11398e6701d006c40a032ffd67bac5369",
+          "download_url": "https://raw.githubusercontent.com/TheRobotStudio/SO-ARM100/141aea7bcac2744d92998e30268c413202a56f96/STEP/SO101/SO101%20Assembly.step"
+        },
+        {
+          "path": "STEP/SO101/Seeedstudio_Mounting_Plate_SO101.step",
+          "role": "part",
+          "bytes": 45162,
+          "git_blob_sha1": "7f465d18722a9d99ea37145bff9fbd1aea9800c4",
+          "download_url": "https://raw.githubusercontent.com/TheRobotStudio/SO-ARM100/141aea7bcac2744d92998e30268c413202a56f96/STEP/SO101/Seeedstudio_Mounting_Plate_SO101.step"
+        },
+        {
+          "path": "STEP/SO101/Under_arm_SO101.step",
+          "role": "part",
+          "bytes": 626245,
+          "git_blob_sha1": "3c93d5f6ee600b80cf77899f859ca9d6a4b530da",
+          "download_url": "https://raw.githubusercontent.com/TheRobotStudio/SO-ARM100/141aea7bcac2744d92998e30268c413202a56f96/STEP/SO101/Under_arm_SO101.step"
+        },
+        {
+          "path": "STEP/SO101/Upper_arm_SO101.step",
+          "role": "part",
+          "bytes": 551437,
+          "git_blob_sha1": "a990affa99078baab6d83cc94b3f5e57e13db49c",
+          "download_url": "https://raw.githubusercontent.com/TheRobotStudio/SO-ARM100/141aea7bcac2744d92998e30268c413202a56f96/STEP/SO101/Upper_arm_SO101.step"
+        },
+        {
+          "path": "STEP/SO101/WaveShare_Mounting_Plate_SO101.step",
+          "role": "part",
+          "bytes": 49079,
+          "git_blob_sha1": "7da6f2f418531aa1b36c8bc15e882edc984e7689",
+          "download_url": "https://raw.githubusercontent.com/TheRobotStudio/SO-ARM100/141aea7bcac2744d92998e30268c413202a56f96/STEP/SO101/WaveShare_Mounting_Plate_SO101.step"
+        },
+        {
+          "path": "STEP/SO101/Wrist_Roll_Pitch_SO101.step",
+          "role": "part",
+          "bytes": 1203030,
+          "git_blob_sha1": "cb05d3649843fdc040cb86f773ba50b77e0209bd",
+          "download_url": "https://raw.githubusercontent.com/TheRobotStudio/SO-ARM100/141aea7bcac2744d92998e30268c413202a56f96/STEP/SO101/Wrist_Roll_Pitch_SO101.step"
+        }
+      ]
+    },
+    {
+      "id": "09_hemy",
+      "repo": "polvinc/HEMY",
+      "commit": "7aa44d69e59a39bdee2a2c7ec68d987540c3de13",
+      "prefix": "hardware/step/v1.0",
+      "license_path": "LICENSE",
+      "title": "HEMY v1.0 赤道仪与底座",
+      "domain": "天文 / 望远镜赤道仪",
+      "license": "GPL-3.0",
+      "assembly_path": "hardware/step/v1.0/HEMY ASM/ASM_HEMY_Mount_on_Base.step",
+      "coverage": "publisher_same_revision_custom_parts",
+      "notes": "仅选v1.0总装和同目录19个独立结构件，避免与v1.1/v2混用。电机、谐波减速器、轴承及紧固件不是全部单独STEP。",
+      "source_url": "https://github.com/polvinc/HEMY/tree/7aa44d69e59a39bdee2a2c7ec68d987540c3de13",
+      "public_download_reviewed": true,
+      "pairing": "publisher_assembly_and_publisher_individual_steps",
+      "geometric_correspondence": "not_yet_checked",
+      "assembly_sequence": "not_attempted",
+      "training_permission": "unverified",
+      "files": [
+        {
+          "path": "hardware/step/v1.0/HEMY ASM/ASM_HEMY_Mount.step",
+          "role": "reference",
+          "bytes": 4238160,
+          "git_blob_sha1": "892a009cb4bbe95b0eef7654d3da9b7b36dc68ff",
+          "download_url": "https://raw.githubusercontent.com/polvinc/HEMY/7aa44d69e59a39bdee2a2c7ec68d987540c3de13/hardware/step/v1.0/HEMY%20ASM/ASM_HEMY_Mount.step"
+        },
+        {
+          "path": "hardware/step/v1.0/HEMY ASM/ASM_HEMY_Mount_on_Base.step",
+          "role": "assembly",
+          "bytes": 8223927,
+          "git_blob_sha1": "30241f761bb69eedbbe98008586c9fe8e6d2efc6",
+          "download_url": "https://raw.githubusercontent.com/polvinc/HEMY/7aa44d69e59a39bdee2a2c7ec68d987540c3de13/hardware/step/v1.0/HEMY%20ASM/ASM_HEMY_Mount_on_Base.step"
+        },
+        {
+          "path": "hardware/step/v1.0/HEMY Base/1 - Base tripod - Base tripod.step",
+          "role": "part",
+          "bytes": 33580,
+          "git_blob_sha1": "ec09e7d80042ee7633e9d4f466a7d6058d25d4c3",
+          "download_url": "https://raw.githubusercontent.com/polvinc/HEMY/7aa44d69e59a39bdee2a2c7ec68d987540c3de13/hardware/step/v1.0/HEMY%20Base/1%20-%20Base%20tripod%20-%20Base%20tripod.step"
+        },
+        {
+          "path": "hardware/step/v1.0/HEMY Base/2-3-4 - Base Az - Base Az.step",
+          "role": "part",
+          "bytes": 48343,
+          "git_blob_sha1": "dce0e731df3747637732da73e64eb85678ef4950",
+          "download_url": "https://raw.githubusercontent.com/polvinc/HEMY/7aa44d69e59a39bdee2a2c7ec68d987540c3de13/hardware/step/v1.0/HEMY%20Base/2-3-4%20-%20Base%20Az%20-%20Base%20Az.step"
+        },
+        {
+          "path": "hardware/step/v1.0/HEMY Base/2-3-4 - Base Az - Lateral L.step",
+          "role": "part",
+          "bytes": 27685,
+          "git_blob_sha1": "cdd04d4972c5c3817c5f190bb3bf2e61196dd6c2",
+          "download_url": "https://raw.githubusercontent.com/polvinc/HEMY/7aa44d69e59a39bdee2a2c7ec68d987540c3de13/hardware/step/v1.0/HEMY%20Base/2-3-4%20-%20Base%20Az%20-%20Lateral%20L.step"
+        },
+        {
+          "path": "hardware/step/v1.0/HEMY Base/2-3-4 - Base Az - Lateral R.step",
+          "role": "part",
+          "bytes": 27893,
+          "git_blob_sha1": "53ba95515c774c2ba961781f1401261cc91fe063",
+          "download_url": "https://raw.githubusercontent.com/polvinc/HEMY/7aa44d69e59a39bdee2a2c7ec68d987540c3de13/hardware/step/v1.0/HEMY%20Base/2-3-4%20-%20Base%20Az%20-%20Lateral%20R.step"
+        },
+        {
+          "path": "hardware/step/v1.0/HEMY Base/5 - Rotation Alt - Rotation Alt.step",
+          "role": "part",
+          "bytes": 74722,
+          "git_blob_sha1": "5329da8523d622686bf224cdaa5b8e51af346016",
+          "download_url": "https://raw.githubusercontent.com/polvinc/HEMY/7aa44d69e59a39bdee2a2c7ec68d987540c3de13/hardware/step/v1.0/HEMY%20Base/5%20-%20Rotation%20Alt%20-%20Rotation%20Alt.step"
+        },
+        {
+          "path": "hardware/step/v1.0/HEMY Base/6 - Base Az Hold - Az Hold.step",
+          "role": "part",
+          "bytes": 12474,
+          "git_blob_sha1": "0080a126112fdff0604e15d4b778c005ad5c6a39",
+          "download_url": "https://raw.githubusercontent.com/polvinc/HEMY/7aa44d69e59a39bdee2a2c7ec68d987540c3de13/hardware/step/v1.0/HEMY%20Base/6%20-%20Base%20Az%20Hold%20-%20Az%20Hold.step"
+        },
+        {
+          "path": "hardware/step/v1.0/HEMY Base/7 - Setting Alt - Setting Alt.step",
+          "role": "part",
+          "bytes": 18466,
+          "git_blob_sha1": "68e78949cdffe8d95cfb749a41ab3d195e89c172",
+          "download_url": "https://raw.githubusercontent.com/polvinc/HEMY/7aa44d69e59a39bdee2a2c7ec68d987540c3de13/hardware/step/v1.0/HEMY%20Base/7%20-%20Setting%20Alt%20-%20Setting%20Alt.step"
+        },
+        {
+          "path": "hardware/step/v1.0/HEMY Base/8 - Barrel 60mm - Barell 60mm.step",
+          "role": "part",
+          "bytes": 17323,
+          "git_blob_sha1": "65364a757bdf6693062661a4bbc9741d6b518794",
+          "download_url": "https://raw.githubusercontent.com/polvinc/HEMY/7aa44d69e59a39bdee2a2c7ec68d987540c3de13/hardware/step/v1.0/HEMY%20Base/8%20-%20Barrel%2060mm%20-%20Barell%2060mm.step"
+        },
+        {
+          "path": "hardware/step/v1.0/HEMY Mount/01 - Main plate - Main plate.step",
+          "role": "part",
+          "bytes": 55143,
+          "git_blob_sha1": "4b8046bb03ef14d4ac9dd896037785df16ca3b5e",
+          "download_url": "https://raw.githubusercontent.com/polvinc/HEMY/7aa44d69e59a39bdee2a2c7ec68d987540c3de13/hardware/step/v1.0/HEMY%20Mount/01%20-%20Main%20plate%20-%20Main%20plate.step"
+        },
+        {
+          "path": "hardware/step/v1.0/HEMY Mount/02 - R plate - R plate.step",
+          "role": "part",
+          "bytes": 30267,
+          "git_blob_sha1": "be96ccc1aee96da525fd6aec1e6060abd6466e27",
+          "download_url": "https://raw.githubusercontent.com/polvinc/HEMY/7aa44d69e59a39bdee2a2c7ec68d987540c3de13/hardware/step/v1.0/HEMY%20Mount/02%20-%20R%20plate%20-%20R%20plate.step"
+        },
+        {
+          "path": "hardware/step/v1.0/HEMY Mount/03 - L plate - L plate.step",
+          "role": "part",
+          "bytes": 17934,
+          "git_blob_sha1": "0aba4aaa36673fcc0e0f0d74c785a85092b5be3b",
+          "download_url": "https://raw.githubusercontent.com/polvinc/HEMY/7aa44d69e59a39bdee2a2c7ec68d987540c3de13/hardware/step/v1.0/HEMY%20Mount/03%20-%20L%20plate%20-%20L%20plate.step"
+        },
+        {
+          "path": "hardware/step/v1.0/HEMY Mount/04 - B plate - B plate.step",
+          "role": "part",
+          "bytes": 17131,
+          "git_blob_sha1": "7851fd46a7e15dc79606bd89ef58f7059615bb9b",
+          "download_url": "https://raw.githubusercontent.com/polvinc/HEMY/7aa44d69e59a39bdee2a2c7ec68d987540c3de13/hardware/step/v1.0/HEMY%20Mount/04%20-%20B%20plate%20-%20B%20plate.step"
+        },
+        {
+          "path": "hardware/step/v1.0/HEMY Mount/05 - T plate - T plate.step",
+          "role": "part",
+          "bytes": 32489,
+          "git_blob_sha1": "72283d6bfaa0fe918637ec05a02ba1b7d7a22997",
+          "download_url": "https://raw.githubusercontent.com/polvinc/HEMY/7aa44d69e59a39bdee2a2c7ec68d987540c3de13/hardware/step/v1.0/HEMY%20Mount/05%20-%20T%20plate%20-%20T%20plate.step"
+        },
+        {
+          "path": "hardware/step/v1.0/HEMY Mount/08 - Bearing housing - Bearing housing.step",
+          "role": "part",
+          "bytes": 31775,
+          "git_blob_sha1": "2bd5541b7806dca16b3c236861d85f42f6816a36",
+          "download_url": "https://raw.githubusercontent.com/polvinc/HEMY/7aa44d69e59a39bdee2a2c7ec68d987540c3de13/hardware/step/v1.0/HEMY%20Mount/08%20-%20Bearing%20housing%20-%20Bearing%20housing.step"
+        },
+        {
+          "path": "hardware/step/v1.0/HEMY Mount/09 - Pulley spacer - Pulley spacer.step",
+          "role": "part",
+          "bytes": 7020,
+          "git_blob_sha1": "abebe64362f1bfda652e707192f1af8fe9527f79",
+          "download_url": "https://raw.githubusercontent.com/polvinc/HEMY/7aa44d69e59a39bdee2a2c7ec68d987540c3de13/hardware/step/v1.0/HEMY%20Mount/09%20-%20Pulley%20spacer%20-%20Pulley%20spacer.step"
+        },
+        {
+          "path": "hardware/step/v1.0/HEMY Mount/20 - Motor support - Motor support.step",
+          "role": "part",
+          "bytes": 76418,
+          "git_blob_sha1": "1880b39aea8cf667182f9022e0b740b567dbcd57",
+          "download_url": "https://raw.githubusercontent.com/polvinc/HEMY/7aa44d69e59a39bdee2a2c7ec68d987540c3de13/hardware/step/v1.0/HEMY%20Mount/20%20-%20Motor%20support%20-%20Motor%20support.step"
+        },
+        {
+          "path": "hardware/step/v1.0/HEMY Mount/22 - Spacer pivot motor - Spacer pivot motor.step",
+          "role": "part",
+          "bytes": 11799,
+          "git_blob_sha1": "da9cc84f3c583c3bd0e1540f4097b63166b2cd37",
+          "download_url": "https://raw.githubusercontent.com/polvinc/HEMY/7aa44d69e59a39bdee2a2c7ec68d987540c3de13/hardware/step/v1.0/HEMY%20Mount/22%20-%20Spacer%20pivot%20motor%20-%20Spacer%20pivot%20motor.step"
+        },
+        {
+          "path": "hardware/step/v1.0/HEMY Mount/23 - CW carrier - CW carrier.step",
+          "role": "part",
+          "bytes": 25337,
+          "git_blob_sha1": "e84d22508e54f4a52aeaba5ecb32afeb88ac3abc",
+          "download_url": "https://raw.githubusercontent.com/polvinc/HEMY/7aa44d69e59a39bdee2a2c7ec68d987540c3de13/hardware/step/v1.0/HEMY%20Mount/23%20-%20CW%20carrier%20-%20CW%20carrier.step"
+        },
+        {
+          "path": "hardware/step/v1.0/HEMY Mount/26 - Harmonic Vixen plug - Harmonic Vixen plug.step",
+          "role": "part",
+          "bytes": 41302,
+          "git_blob_sha1": "e836187bca663b788f88e515a26b7e444126f886",
+          "download_url": "https://raw.githubusercontent.com/polvinc/HEMY/7aa44d69e59a39bdee2a2c7ec68d987540c3de13/hardware/step/v1.0/HEMY%20Mount/26%20-%20Harmonic%20Vixen%20plug%20-%20Harmonic%20Vixen%20plug.step"
+        }
+      ]
+    },
+    {
+      "id": "10_axial_flux_motor",
+      "repo": "stijnsprojects/Axial-Flux-motor-V1",
+      "commit": "0e34bcc6356d8f11a2a52e87a64ea16a5d8ba6f4",
+      "prefix": "CAD/step",
+      "license_path": "LICENSE",
+      "title": "Axial Flux Motor V1",
+      "domain": "能源 / 轴向磁通电机",
+      "license": "MIT",
+      "assembly_path": "CAD/step/assembly.stp",
+      "coverage": "publisher_custom_parts_and_subassemblies",
+      "notes": "总装、转子/定子子总成与8个独立主要结构件；标准DIN626轴承及M3螺钉未单独发布。绕线、磁铁固定等工艺不能仅靠刚体碰撞验证。",
+      "source_url": "https://github.com/stijnsprojects/Axial-Flux-motor-V1/tree/0e34bcc6356d8f11a2a52e87a64ea16a5d8ba6f4",
+      "public_download_reviewed": true,
+      "pairing": "publisher_assembly_and_publisher_individual_steps",
+      "geometric_correspondence": "not_yet_checked",
+      "assembly_sequence": "not_attempted",
+      "training_permission": "unverified",
+      "files": [
+        {
+          "path": "CAD/step/assembly.stp",
+          "role": "assembly",
+          "bytes": 479110,
+          "git_blob_sha1": "dccf8185c0b4c279f6d8c39ff5fea791e83a1e89",
+          "download_url": "https://raw.githubusercontent.com/stijnsprojects/Axial-Flux-motor-V1/0e34bcc6356d8f11a2a52e87a64ea16a5d8ba6f4/CAD/step/assembly.stp"
+        },
+        {
+          "path": "CAD/step/coil.stp",
+          "role": "part",
+          "bytes": 235245,
+          "git_blob_sha1": "0a1f6c5eb88a9f7a0d68304ab5a4e9bee2a5e802",
+          "download_url": "https://raw.githubusercontent.com/stijnsprojects/Axial-Flux-motor-V1/0e34bcc6356d8f11a2a52e87a64ea16a5d8ba6f4/CAD/step/coil.stp"
+        },
+        {
+          "path": "CAD/step/core.stp",
+          "role": "part",
+          "bytes": 9423,
+          "git_blob_sha1": "eb3faf3c022836173b9d7bf17fe18a9ca09adea8",
+          "download_url": "https://raw.githubusercontent.com/stijnsprojects/Axial-Flux-motor-V1/0e34bcc6356d8f11a2a52e87a64ea16a5d8ba6f4/CAD/step/core.stp"
+        },
+        {
+          "path": "CAD/step/locating.stp",
+          "role": "part",
+          "bytes": 18960,
+          "git_blob_sha1": "6804166110103982d267a1266f10b14f6764347b",
+          "download_url": "https://raw.githubusercontent.com/stijnsprojects/Axial-Flux-motor-V1/0e34bcc6356d8f11a2a52e87a64ea16a5d8ba6f4/CAD/step/locating.stp"
+        },
+        {
+          "path": "CAD/step/magnet.stp",
+          "role": "part",
+          "bytes": 8818,
+          "git_blob_sha1": "4a10707a86cfb714f1396605879071341c2dc16b",
+          "download_url": "https://raw.githubusercontent.com/stijnsprojects/Axial-Flux-motor-V1/0e34bcc6356d8f11a2a52e87a64ea16a5d8ba6f4/CAD/step/magnet.stp"
+        },
+        {
+          "path": "CAD/step/motor15.stp",
+          "role": "part",
+          "bytes": 78440,
+          "git_blob_sha1": "14622735022375cd4874b2ceaa4a549e75f219dd",
+          "download_url": "https://raw.githubusercontent.com/stijnsprojects/Axial-Flux-motor-V1/0e34bcc6356d8f11a2a52e87a64ea16a5d8ba6f4/CAD/step/motor15.stp"
+        },
+        {
+          "path": "CAD/step/plate.stp",
+          "role": "part",
+          "bytes": 14093,
+          "git_blob_sha1": "ecae7324c01275ae26df8e9ab8334c00d592381a",
+          "download_url": "https://raw.githubusercontent.com/stijnsprojects/Axial-Flux-motor-V1/0e34bcc6356d8f11a2a52e87a64ea16a5d8ba6f4/CAD/step/plate.stp"
+        },
+        {
+          "path": "CAD/step/rotor.stp",
+          "role": "reference",
+          "bytes": 92131,
+          "git_blob_sha1": "8664e99e9934f183a12967252f94169f04d89cf4",
+          "download_url": "https://raw.githubusercontent.com/stijnsprojects/Axial-Flux-motor-V1/0e34bcc6356d8f11a2a52e87a64ea16a5d8ba6f4/CAD/step/rotor.stp"
+        },
+        {
+          "path": "CAD/step/shaft.stp",
+          "role": "part",
+          "bytes": 6074,
+          "git_blob_sha1": "37175629d2eea59f7bf2f3c9d98e57177b34cd75",
+          "download_url": "https://raw.githubusercontent.com/stijnsprojects/Axial-Flux-motor-V1/0e34bcc6356d8f11a2a52e87a64ea16a5d8ba6f4/CAD/step/shaft.stp"
+        },
+        {
+          "path": "CAD/step/shaftmount.stp",
+          "role": "part",
+          "bytes": 16153,
+          "git_blob_sha1": "80408e28ebd7aa8f6c2c05d26a872711dc68375b",
+          "download_url": "https://raw.githubusercontent.com/stijnsprojects/Axial-Flux-motor-V1/0e34bcc6356d8f11a2a52e87a64ea16a5d8ba6f4/CAD/step/shaftmount.stp"
+        },
+        {
+          "path": "CAD/step/stator.stp",
+          "role": "reference",
+          "bytes": 388538,
+          "git_blob_sha1": "26d68bc47e251b8e6e766b8f9aec94576597ae9d",
+          "download_url": "https://raw.githubusercontent.com/stijnsprojects/Axial-Flux-motor-V1/0e34bcc6356d8f11a2a52e87a64ea16a5d8ba6f4/CAD/step/stator.stp"
+        }
+      ]
+    }
+  ]
+}

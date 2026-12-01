@@ -1,0 +1,99 @@
+{
+  "updated_at": "2026-11-28T15:56:30.887839+00:00",
+  "collection_status": "public_cad_and_drawings_partial_corpus",
+  "website_mirror_complete": false,
+  "requested_sites_audited": 8,
+  "audited_source_entries": 16,
+  "unique_downloaded_files": 149,
+  "unique_downloaded_bytes": 270064302,
+  "unique_assets_including_extracted": 498,
+  "unique_asset_bytes_including_extracted": 541051192,
+  "extracted_member_files": 349,
+  "downloaded_cad_or_model_files": 93,
+  "downloaded_step_files": 54,
+  "available_step_files_including_extracted": 261,
+  "available_pdf_documents": 50,
+  "available_dxf_files": 155,
+  "available_dwg_files": 14,
+  "catalog_excerpt_documents": 3,
+  "inspected_pdf_pages": 366,
+  "formats_including_extracted": {
+    "pdf": 50,
+    "dxf": 155,
+    "dwg": 14,
+    "step": 255,
+    "zip": 6,
+    "stp": 6,
+    "stl": 12
+  },
+  "files_hash_verified": 498,
+  "step_kernel_readable_files": 260,
+  "dxf_semantically_readable_files": 155,
+  "dwg_header_verified_files": 14,
+  "published_associations_with_local_step_and_drawing": 160,
+  "exact_manufacturer_product_pairs": 11,
+  "cutting_profile_part_revision_pairs": 132,
+  "provider_catalog_component_pairs": 14,
+  "product_family_associations": 3,
+  "geometrically_validated_drawing_step_pairs": 0,
+  "training_approved_files": 0,
+  "failed_or_skipped_download_events": 42,
+  "unresolved_reviewed_download_urls": [],
+  "unacquired_reviewed_download_urls": [
+    "https://www.pololu.com/file/0J1794/3pi-plus-chassis-kit.zip",
+    "https://www.pololu.com/file/0J2042/Pololu%20Micro%20Metal%20Gearmotor%203D%20%28STEP%29%20Models.zip"
+  ],
+  "download_event_scope": "Manifest events only; historical sandbox/network/redirect failures are retained even after a successful retry. Audit restrictions are recorded separately.",
+  "source_audit_files": [
+    "sources/catalogs/audit.json",
+    "sources/engineering_datasets/audit.json",
+    "sources/fa/site_audit.json",
+    "sources/open_hardware/audit.json",
+    "sources/portals/site_audit.json",
+    "sources/web_manufacturers/site_audit.json",
+    "sources/yhdfa/site_audit.json"
+  ],
+  "by_source": {
+    "sources/engineering_datasets": {
+      "unique_assets_including_extracted": 56,
+      "formats": {
+        "pdf": 14,
+        "dxf": 14,
+        "dwg": 14,
+        "step": 14
+      }
+    },
+    "sources/open_hardware": {
+      "unique_assets_including_extracted": 381,
+      "formats": {
+        "step": 207,
+        "zip": 3,
+        "dxf": 141,
+        "pdf": 12,
+        "stp": 6,
+        "stl": 12
+      }
+    },
+    "sources/web_manufacturers": {
+      "unique_assets_including_extracted": 53,
+      "formats": {
+        "pdf": 16,
+        "step": 34,
+        "zip": 3
+      }
+    },
+    "sources/yhdfa": {
+      "unique_assets_including_extracted": 8,
+      "formats": {
+        "pdf": 8
+      }
+    }
+  },
+  "scope_note": "Counts exclude pre-existing BenchCAD samples. Network downloads and safely extracted members are counted separately. Published drawing/STEP associations are not independently verified geometric matches. Cutting DXF profiles are not dimensioned PDF engineering sheets.",
+  "missing_workflow_stages": [
+    "verified drawing-to-STEP geometry alignment",
+    "CadQuery reconstruction programs",
+    "structured assembly graph and process labels",
+    "validated whole-product assemblies"
+  ]
+}

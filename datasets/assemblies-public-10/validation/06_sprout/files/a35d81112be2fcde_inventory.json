@@ -1,0 +1,335 @@
+{
+  "sha256": "b72a321ae1ae985d03ae6eaa6cb928bfdf4fe4b38008db77d37a1ef5530dbf61",
+  "size_bytes": 5748,
+  "status": "ok",
+  "read_status": "IFSelect_RetDone",
+  "transfer_status": true,
+  "input_units": {
+    "length": [
+      "millimetre"
+    ],
+    "angle": [
+      "radian"
+    ],
+    "solid_angle": [
+      "steradian"
+    ]
+  },
+  "input_units_scope": "root_file",
+  "output_length_unit": "mm",
+  "step_root_count": 1,
+  "free_shape_count": 1,
+  "assembly_definition_count": 2,
+  "leaf_definition_count": 4,
+  "geometric_leaf_definition_count": 4,
+  "leaf_occurrence_count": 4,
+  "occurrence_count": 6,
+  "definitions": [
+    {
+      "definition_id": "0:1:1:6",
+      "name": "1_8 NPT - 1_4 Inch Push to Connect Elbow Fitting",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 4,
+      "shells": 4,
+      "faces": 144,
+      "edges": 338,
+      "vertices": 204,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:5",
+      "name": "1_8 NPT - 1_4 Inch Push to Connect Elbow Fitting.step",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 4,
+      "shells": 4,
+      "faces": 144,
+      "edges": 338,
+      "vertices": 204,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:1",
+      "name": "Body003.step",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 38,
+      "edges": 96,
+      "vertices": 59,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:4",
+      "name": "Body022.step",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 9,
+      "edges": 18,
+      "vertices": 12,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:2",
+      "name": "Body023.step",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 12,
+      "edges": 24,
+      "vertices": 14,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:3",
+      "name": "Cut.step",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 85,
+      "edges": 200,
+      "vertices": 119,
+      "valid": true
+    }
+  ],
+  "occurrences": [
+    {
+      "occurrence_id": "occ_1",
+      "parent_occurrence_id": null,
+      "label_id": "0:1:1:6",
+      "definition_id": "0:1:1:6",
+      "name": "1_8 NPT - 1_4 Inch Push to Connect Elbow Fitting",
+      "is_reference": false,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_2",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:6:1",
+      "definition_id": "0:1:1:5",
+      "name": "NAUO95",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          -3.1899833355279065e-22,
+          1.2856381716748918e-25,
+          -0.0
+        ],
+        [
+          3.1899833355279065e-22,
+          1.0,
+          1.1102230235911283e-16,
+          -0.0
+        ],
+        [
+          -1.285638171675246e-25,
+          -1.1102230235911283e-16,
+          1.0,
+          -0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_3",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:5:1",
+      "definition_id": "0:1:1:1",
+      "name": "NAUO91",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          4.270435866784607e-19,
+          6.529979999999999e-10,
+          -1.0,
+          0.0
+        ],
+        [
+          -1.0,
+          6.529969999999997e-10,
+          -6.378516724609195e-22,
+          -0.0
+        ],
+        [
+          6.529969999999997e-10,
+          1.0,
+          6.529979999999999e-10,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_4",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:5:2",
+      "definition_id": "0:1:1:4",
+      "name": "NAUO92",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          4.270435866784607e-19,
+          6.529979999999999e-10,
+          -1.0,
+          0.0
+        ],
+        [
+          -1.0,
+          6.529969999999997e-10,
+          -6.378516724609195e-22,
+          -0.0
+        ],
+        [
+          6.529969999999997e-10,
+          1.0,
+          6.529979999999999e-10,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_5",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:5:3",
+      "definition_id": "0:1:1:2",
+      "name": "NAUO93",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          4.270435866784607e-19,
+          6.529979999999999e-10,
+          -1.0,
+          0.0
+        ],
+        [
+          -1.0,
+          6.529969999999997e-10,
+          -6.378516724609195e-22,
+          -0.0
+        ],
+        [
+          6.529969999999997e-10,
+          1.0,
+          6.529979999999999e-10,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_6",
+      "parent_occurrence_id": "occ_2",
+      "label_id": "0:1:1:5:4",
+      "definition_id": "0:1:1:3",
+      "name": "NAUO94",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          -6.379966671055813e-22,
+          2.571276343349429e-25,
+          -28.940740000000005
+        ],
+        [
+          6.379966671055813e-22,
+          1.0,
+          2.2204460471822565e-16,
+          -1.677825468414711e-14
+        ],
+        [
+          -2.571276343350846e-25,
+          -2.2204460471822565e-16,
+          1.0,
+          -73.00000000000003
+        ]
+      ]
+    }
+  ],
+  "external_references": [
+    {
+      "source_file": "1_8 NPT - 1_4 Inch Push to Connect Elbow Fitting.STEP",
+      "name": "1_8 NPT - 1_4 Inch Push to Connect Elbow Fitting.step.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "1_8 NPT - 1_4 Inch Push to Connect Elbow Fitting.step.STEP",
+      "name": "Cut.step.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "1_8 NPT - 1_4 Inch Push to Connect Elbow Fitting.step.STEP",
+      "name": "Body003.step.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "1_8 NPT - 1_4 Inch Push to Connect Elbow Fitting.step.STEP",
+      "name": "Body022.step.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "1_8 NPT - 1_4 Inch Push to Connect Elbow Fitting.step.STEP",
+      "name": "Body023.step.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    }
+  ],
+  "external_resolution_status": "load_status_unavailable",
+  "hierarchy_truncated": false,
+  "validity_checked": true,
+  "errors": [],
+  "assembly_sequence_available": false,
+  "assembly_feasibility": "not_evaluated"
+}

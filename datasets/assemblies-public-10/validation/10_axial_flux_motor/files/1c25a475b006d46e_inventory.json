@@ -1,0 +1,765 @@
+{
+  "sha256": "638ab86573b58edf03f0ef5a1d7a9bb106a4412a3f58b40e21d2b4ce34c64fd2",
+  "size_bytes": 388538,
+  "status": "ok",
+  "read_status": "IFSelect_RetDone",
+  "transfer_status": true,
+  "input_units": {
+    "length": [
+      "millimetre"
+    ],
+    "angle": [
+      "radian"
+    ],
+    "solid_angle": [
+      "steradian"
+    ]
+  },
+  "input_units_scope": "root_file",
+  "output_length_unit": "mm",
+  "step_root_count": 1,
+  "free_shape_count": 1,
+  "assembly_definition_count": 1,
+  "leaf_definition_count": 4,
+  "geometric_leaf_definition_count": 4,
+  "leaf_occurrence_count": 22,
+  "occurrence_count": 23,
+  "definitions": [
+    {
+      "definition_id": "0:1:1:1",
+      "name": "stator",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 52,
+      "shells": 52,
+      "faces": 1364,
+      "edges": 2814,
+      "vertices": 1500,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:2",
+      "name": "motor15",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 53,
+      "edges": 150,
+      "vertices": 100,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:3",
+      "name": "core",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 6,
+      "edges": 9,
+      "vertices": 6,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:4",
+      "name": "DIN 625 T1 - 626 - 6 x 19 x 6",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 7,
+      "shells": 7,
+      "faces": 29,
+      "edges": 75,
+      "vertices": 50,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:5",
+      "name": "coil",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 4,
+      "shells": 4,
+      "faces": 188,
+      "edges": 376,
+      "vertices": 188,
+      "valid": true
+    }
+  ],
+  "occurrences": [
+    {
+      "occurrence_id": "occ_1",
+      "parent_occurrence_id": null,
+      "label_id": "0:1:1:1",
+      "definition_id": "0:1:1:1",
+      "name": "stator",
+      "is_reference": false,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_2",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:1",
+      "definition_id": "0:1:1:2",
+      "name": "motor15:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          7.77156117237609e-16,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          3.46906357300273
+        ],
+        [
+          -7.77156117237609e-16,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_3",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:2",
+      "definition_id": "0:1:1:2",
+      "name": "motor15:2",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          -0.0,
+          -1.27675647831893e-15,
+          0.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          3.46906357300273
+        ],
+        [
+          -1.27675647831893e-15,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_4",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:3",
+      "definition_id": "0:1:1:3",
+      "name": "core:2",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.9989940808148033,
+          -2.006865363191979e-31,
+          0.044842240097770915,
+          1.74567214696001e-14
+        ],
+        [
+          -1.11623293774218e-19,
+          -1.0,
+          2.486740392945671e-18,
+          11.2690635730027
+        ],
+        [
+          0.044842240097770915,
+          -2.4892443716157308e-18,
+          -0.9989940808148033,
+          20.4999999999999
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_5",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:4",
+      "definition_id": "0:1:1:3",
+      "name": "core:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.9989940808148033,
+          0.0,
+          -0.044842240097770915,
+          2.13178176654334e-14
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -4.33093642699727
+        ],
+        [
+          0.044842240097770915,
+          0.0,
+          0.9989940808148033,
+          -20.5
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_6",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:5",
+      "definition_id": "0:1:1:3",
+      "name": "core:3",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.4606625213201309,
+          2.155748862046549e-18,
+          0.8875753722647898,
+          -17.7535207775809
+        ],
+        [
+          -1.11623293774246e-19,
+          -1.0,
+          2.4867403929456798e-18,
+          11.2690635730027
+        ],
+        [
+          0.8875753722647898,
+          -1.2446221858080682e-18,
+          -0.4606625213201309,
+          10.25
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_7",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:6",
+      "definition_id": "0:1:1:3",
+      "name": "core:4",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.4606625213201309,
+          0.0,
+          -0.8875753722647898,
+          17.753520777581
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -4.33093642699727
+        ],
+        [
+          0.8875753722647898,
+          0.0,
+          0.4606625213201309,
+          -10.25
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_8",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:7",
+      "definition_id": "0:1:1:3",
+      "name": "core:5",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.5383315594946722,
+          2.1557488620467836e-18,
+          0.8427331321670191,
+          -17.7535207775809
+        ],
+        [
+          -1.1162329377427107e-19,
+          -1.0,
+          2.4867403929456705e-18,
+          11.2690635730027
+        ],
+        [
+          0.8427331321670191,
+          1.2446221858076456e-18,
+          0.5383315594946722,
+          -10.2499999999999
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_9",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:8",
+      "definition_id": "0:1:1:3",
+      "name": "core:6",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.5383315594946722,
+          0.0,
+          -0.8427331321670191,
+          17.7535207775809
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -4.33093642699727
+        ],
+        [
+          0.8427331321670191,
+          0.0,
+          -0.5383315594946722,
+          10.25
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_10",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:9",
+      "definition_id": "0:1:1:3",
+      "name": "core:7",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.9989940808148033,
+          1.980083215703055e-31,
+          -0.04484224009777081,
+          -1.95968323779345e-14
+        ],
+        [
+          -1.1162329377421505e-19,
+          -1.0,
+          2.486740392945671e-18,
+          11.2690635730027
+        ],
+        [
+          -0.04484224009777081,
+          2.4892443716157308e-18,
+          0.9989940808148033,
+          -20.4999999999999
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_11",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:10",
+      "definition_id": "0:1:1:3",
+      "name": "core:8",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.9989940808148033,
+          0.0,
+          0.04484224009777081,
+          -1.87891286984804e-14
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -4.33093642699727
+        ],
+        [
+          -0.04484224009777081,
+          0.0,
+          -0.9989940808148033,
+          20.5
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_12",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:11",
+      "definition_id": "0:1:1:3",
+      "name": "core:9",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.4606625213201309,
+          -2.1557488620465718e-18,
+          -0.8875753722647898,
+          17.7535207775809
+        ],
+        [
+          -1.1162329377419705e-19,
+          -1.0,
+          2.4867403929456798e-18,
+          11.2690635730027
+        ],
+        [
+          -0.8875753722647898,
+          1.2446221858080247e-18,
+          0.4606625213201309,
+          -10.25
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_13",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:12",
+      "definition_id": "0:1:1:3",
+      "name": "core:10",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.4606625213201309,
+          0.0,
+          0.8875753722647898,
+          -17.753520777581
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -4.33093642699727
+        ],
+        [
+          -0.8875753722647898,
+          0.0,
+          -0.4606625213201309,
+          10.25
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_14",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:13",
+      "definition_id": "0:1:1:3",
+      "name": "core:11",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.5383315594946722,
+          -2.155748862046722e-18,
+          -0.8427331321670191,
+          17.753520777581
+        ],
+        [
+          -1.1162329377417203e-19,
+          -1.0,
+          2.4867403929456605e-18,
+          11.2690635730027
+        ],
+        [
+          -0.8427331321670191,
+          -1.2446221858077238e-18,
+          -0.5383315594946722,
+          10.2499999999999
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_15",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:14",
+      "definition_id": "0:1:1:3",
+      "name": "core:12",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.5383315594946722,
+          0.0,
+          0.8427331321670191,
+          -17.7535207775809
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -4.33093642699727
+        ],
+        [
+          -0.8427331321670191,
+          0.0,
+          0.5383315594946722,
+          -10.25
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_16",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:15",
+      "definition_id": "0:1:1:4",
+      "name": "DIN 625 - T1 626 - 6 x 19 x 6:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.0,
+          -1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          -4.53093642699728
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_17",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:16",
+      "definition_id": "0:1:1:4",
+      "name": "DIN 625 - T1 626 - 6 x 19 x 6:2",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.0,
+          -1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          5.46906357300273
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_18",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:17",
+      "definition_id": "0:1:1:5",
+      "name": "coil:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          -6.39158459208166e-17,
+          -3.21179544153941e-10,
+          2.28428387316625e-14
+        ],
+        [
+          6.39158459208166e-17,
+          1.0,
+          -2.05284622570614e-26,
+          -3.13093642698948
+        ],
+        [
+          3.21179544153941e-10,
+          -5.1848503954073623e-42,
+          1.0,
+          -20.5
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_19",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:18",
+      "definition_id": "0:1:1:5",
+      "name": "coil:2",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.5000000002781498,
+          3.2589908268624054e-17,
+          0.8660254036238488,
+          -17.7535207775809
+        ],
+        [
+          1.2846367711394096e-16,
+          1.0,
+          -1.1180012324832498e-16,
+          -3.13093642698948
+        ],
+        [
+          -0.8660254036238488,
+          1.6715286947886413e-16,
+          0.5000000002781498,
+          -10.25
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_20",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:19",
+      "definition_id": "0:1:1:5",
+      "name": "coil:3",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.4999999997218499,
+          2.2560141664750494e-16,
+          0.8660254039450288,
+          -17.753520777581
+        ],
+        [
+          2.5755933957200495e-16,
+          1.0,
+          -1.1180012328978798e-16,
+          -3.13093642698948
+        ],
+        [
+          -0.8660254039450288,
+          1.671528694788636e-16,
+          -0.4999999997218499,
+          10.25
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_21",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:20",
+      "definition_id": "0:1:1:5",
+      "name": "coil:4",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          3.22107170836945e-16,
+          3.21179666618621e-10,
+          -2.57664707884473e-14
+        ],
+        [
+          3.22107170836945e-16,
+          1.0,
+          -1.03454250107785e-25,
+          -3.13093642698948
+        ],
+        [
+          -3.21179666618621e-10,
+          2.3637092195264904e-32,
+          -1.0,
+          20.5
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_22",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:21",
+      "definition_id": "0:1:1:5",
+      "name": "coil:5",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.5000000002781498,
+          2.256014166475047e-16,
+          -0.8660254036238488,
+          17.7535207775809
+        ],
+        [
+          2.5755933964382083e-16,
+          1.0,
+          1.1180012312434198e-16,
+          -3.13093642698948
+        ],
+        [
+          0.8660254036238488,
+          -1.6715286947886369e-16,
+          -0.5000000002781498,
+          10.25
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_23",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:22",
+      "definition_id": "0:1:1:5",
+      "name": "coil:6",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.4999999997218499,
+          3.25899082686239e-17,
+          -0.8660254039450288,
+          17.753520777581
+        ],
+        [
+          1.28463677185757e-16,
+          1.0,
+          1.1180012316580498e-16,
+          -3.13093642698948
+        ],
+        [
+          0.8660254039450288,
+          -1.6715286947886423e-16,
+          0.4999999997218499,
+          -10.2499999999999
+        ]
+      ]
+    }
+  ],
+  "external_references": [],
+  "external_resolution_status": "no_external_references",
+  "hierarchy_truncated": false,
+  "validity_checked": true,
+  "errors": [],
+  "assembly_sequence_available": false,
+  "assembly_feasibility": "not_evaluated"
+}

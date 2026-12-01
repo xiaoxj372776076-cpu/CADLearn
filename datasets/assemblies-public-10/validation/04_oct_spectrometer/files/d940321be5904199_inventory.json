@@ -1,0 +1,916 @@
+{
+  "sha256": "ccd9e7093db771768eb428c98996007f3a01c9d936f6b608b8dca85b9f73e01a",
+  "size_bytes": 4616592,
+  "status": "ok",
+  "read_status": "IFSelect_RetDone",
+  "transfer_status": true,
+  "input_units": {
+    "length": [
+      "inch"
+    ],
+    "angle": [
+      "radian"
+    ],
+    "solid_angle": [
+      "steradian"
+    ]
+  },
+  "input_units_scope": "root_file",
+  "output_length_unit": "mm",
+  "step_root_count": 1,
+  "free_shape_count": 1,
+  "assembly_definition_count": 3,
+  "leaf_definition_count": 17,
+  "geometric_leaf_definition_count": 17,
+  "leaf_occurrence_count": 19,
+  "occurrence_count": 22,
+  "definitions": [
+    {
+      "definition_id": "0:1:1:1",
+      "name": "OCT Spectrometer Jig Assembly",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 46,
+      "shells": 46,
+      "faces": 1879,
+      "edges": 4849,
+      "vertices": 3235,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:2",
+      "name": "OCT Jig Block 2",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 2,
+      "shells": 2,
+      "faces": 186,
+      "edges": 497,
+      "vertices": 330,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:3",
+      "name": "Translation Rod",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 3,
+      "edges": 3,
+      "vertices": 2,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:4",
+      "name": "Single Direction Translation Casing",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 35,
+      "edges": 84,
+      "vertices": 56,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:5",
+      "name": "KM100-Step",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 17,
+      "shells": 17,
+      "faces": 607,
+      "edges": 1460,
+      "vertices": 936,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:6",
+      "name": "ACA254-060-B-Step (1)",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 5,
+      "shells": 5,
+      "faces": 46,
+      "edges": 92,
+      "vertices": 60,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:7",
+      "name": "CP08-Step",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 6,
+      "shells": 6,
+      "faces": 406,
+      "edges": 1013,
+      "vertices": 658,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:8",
+      "name": "SM1FCA2-Step",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 422,
+      "edges": 1126,
+      "vertices": 750,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:9",
+      "name": "Volume Grating",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 3,
+      "edges": 3,
+      "vertices": 2,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:10",
+      "name": "Grating Rotation Assembly 2",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 5,
+      "shells": 5,
+      "faces": 85,
+      "edges": 230,
+      "vertices": 152,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:11",
+      "name": "Grating Mount",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 24,
+      "edges": 57,
+      "vertices": 38,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:12",
+      "name": "Grating Mount cap",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 7,
+      "edges": 20,
+      "vertices": 13,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:13",
+      "name": "Grating Rotation Hole",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 43,
+      "edges": 132,
+      "vertices": 87,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:14",
+      "name": "Grating Assembly Cap",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 8,
+      "edges": 18,
+      "vertices": 12,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:15",
+      "name": "step_47318 (2)",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 2,
+      "shells": 2,
+      "faces": 6,
+      "edges": 6,
+      "vertices": 4,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:16",
+      "name": "NONE",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 3,
+      "edges": 3,
+      "vertices": 2,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:17",
+      "name": "NONE_1",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 3,
+      "edges": 3,
+      "vertices": 2,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:18",
+      "name": "PF10-03-P01-Step",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 34,
+      "edges": 216,
+      "vertices": 213,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:19",
+      "name": "AC508-150-B-Step (2)",
+      "is_assembly": false,
+      "shape_type": "COMPOUND",
+      "solids": 2,
+      "shells": 2,
+      "faces": 10,
+      "edges": 16,
+      "vertices": 10,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:20",
+      "name": "OCTOPLUS CCD Camera",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 33,
+      "edges": 100,
+      "vertices": 60,
+      "valid": true
+    }
+  ],
+  "occurrences": [
+    {
+      "occurrence_id": "occ_1",
+      "parent_occurrence_id": null,
+      "label_id": "0:1:1:1",
+      "definition_id": "0:1:1:1",
+      "name": "OCT Spectrometer Jig Assembly",
+      "is_reference": false,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_2",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:1",
+      "definition_id": "0:1:1:2",
+      "name": "OCT Jig Block 2:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          -1.8617651666869056e-29,
+          1.48679327180611e-16,
+          -18.424035426085727
+        ],
+        [
+          1.82239370018459e-29,
+          1.0,
+          2.64807941015824e-15,
+          7.8826114571561465
+        ],
+        [
+          -1.48679327180611e-16,
+          -2.64807941015824e-15,
+          1.0,
+          12.863420117265791
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_3",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:2",
+      "definition_id": "0:1:1:3",
+      "name": "Translation Rod:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -3.84824155209944e-15,
+          -0.9996965676666314,
+          -0.02463275452636961,
+          14.436113210749083
+        ],
+        [
+          1.038256024451764e-15,
+          0.02463275452636961,
+          -0.9996965676666314,
+          31.220270374039472
+        ],
+        [
+          1.0,
+          -3.8726489769717654e-15,
+          9.431481944925894e-16,
+          -277.5262280232893
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_4",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:3",
+      "definition_id": "0:1:1:3",
+      "name": "Translation Rod:2",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.3398014924574292e-15,
+          -0.9996965676666314,
+          -0.02463275452637031,
+          14.436113210749108
+        ],
+        [
+          1.7599009904581115e-15,
+          0.02463275452637031,
+          -0.9996965676666314,
+          84.89047037403972
+        ],
+        [
+          1.0,
+          -1.3827461624529927e-15,
+          1.7263639783163109e-15,
+          -277.5262280232893
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_5",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:4",
+      "definition_id": "0:1:1:4",
+      "name": "Single Direction Translation Casing:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.0,
+          9.164544731038579e-15,
+          -1.85403016088198e-15,
+          20.786113210749082
+        ],
+        [
+          1.8540301608819704e-15,
+          -1.0382560244517669e-15,
+          -1.0,
+          103.29277037403948
+        ],
+        [
+          -9.16454473103858e-15,
+          -1.0,
+          1.03825602445175e-15,
+          -246.76593212950732
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_6",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:5",
+      "definition_id": "0:1:1:5",
+      "name": "KM100-Step:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.999999999999917,
+          8.705728907372479e-16,
+          -4.076218850769881e-07,
+          -23.274666028251833
+        ],
+        [
+          -3.530109071798856e-07,
+          0.5000000000000027,
+          0.8660254037843652,
+          98.40753536300731
+        ],
+        [
+          2.0381094329243336e-07,
+          0.8660254037844372,
+          -0.4999999999999611,
+          -16.867911183621516
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_7",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:6",
+      "definition_id": "0:1:1:6",
+      "name": "ACA254-060-B-Step (1):1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          -4.11549497936556e-31,
+          -1.08838790259556e-45,
+          -23.35908678924985
+        ],
+        [
+          4.11549497936556e-31,
+          1.0,
+          2.64460996320629e-15,
+          96.95034730945225
+        ],
+        [
+          -2.4892061111444567e-60,
+          -2.64460996320629e-15,
+          1.0,
+          -39.210553813825946
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_8",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:7",
+      "definition_id": "0:1:1:7",
+      "name": "CP08-Step:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.000186752948904688,
+          -0.999999982561668,
+          6.48280344903596e-16,
+          -23.35908678924985
+        ],
+        [
+          0.999999982561668,
+          -0.000186752948904688,
+          2.64460996320635e-15,
+          96.95034730945198
+        ],
+        [
+          -2.6444888488226357e-15,
+          6.487742223079996e-16,
+          1.0,
+          -109.22114109553186
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_9",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:8",
+      "definition_id": "0:1:1:8",
+      "name": "SM1FCA2-Step:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          -5.69734064745588e-65,
+          -1.5067243840042e-79,
+          -38.7701044874203
+        ],
+        [
+          -5.69734064745588e-65,
+          -1.0,
+          -2.64460996320629e-15,
+          96.63809350704618
+        ],
+        [
+          -5.992545734006014e-95,
+          2.64460996320629e-15,
+          -1.0,
+          -119.28264494652406
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_10",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:9",
+      "definition_id": "0:1:1:9",
+      "name": "Volume Grating:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          1.305382897013653e-15,
+          -7.536631669863637e-16,
+          -23.359086789250966
+        ],
+        [
+          -1.3053828970136525e-15,
+          0.5000000000000018,
+          -0.8660254037844377,
+          57.991870374039976
+        ],
+        [
+          -7.536631669863646e-16,
+          0.8660254037844377,
+          0.5000000000000018,
+          -41.51221525146009
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_11",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:10",
+      "definition_id": "0:1:1:10",
+      "name": "Grating Rotation Assembly 2:1",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          1.657599913780494e-15,
+          -1.7190886252278292e-16,
+          -9.28887908718656
+        ],
+        [
+          -9.776773989706663e-16,
+          0.5000000000000018,
+          -0.8660254037844377,
+          55.32940647864796
+        ],
+        [
+          -1.3495692033834093e-15,
+          0.8660254037844377,
+          0.5000000000000018,
+          -29.311320543350885
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_12",
+      "parent_occurrence_id": "occ_11",
+      "label_id": "0:1:1:10:1",
+      "definition_id": "0:1:1:9",
+      "name": "Volume Grating:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          1.6372169129377665e-15,
+          -2.274200137540407e-16,
+          -23.35908678925098
+        ],
+        [
+          -1.0155599657088916e-15,
+          0.5000000000000018,
+          -0.8660254037844377,
+          57.836470374040005
+        ],
+        [
+          -1.3041614312326188e-15,
+          0.8660254037844377,
+          0.5000000000000018,
+          -41.78137594695617
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_13",
+      "parent_occurrence_id": "occ_11",
+      "label_id": "0:1:1:10:2",
+      "definition_id": "0:1:1:11",
+      "name": "Grating Mount:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          1.387416732397107e-15,
+          -7.302962439210478e-17,
+          -55.225970540603996
+        ],
+        [
+          -7.569538761509543e-16,
+          0.5000000000000018,
+          -0.8660254037844377,
+          54.01905767100219
+        ],
+        [
+          -1.1650233236954368e-15,
+          0.8660254037844377,
+          0.5000000000000018,
+          -30.798286603880776
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_14",
+      "parent_occurrence_id": "occ_11",
+      "label_id": "0:1:1:10:3",
+      "definition_id": "0:1:1:12",
+      "name": "Grating Mount cap:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          1.657599913780494e-15,
+          -1.719088625227829e-16,
+          -25.331467698219285
+        ],
+        [
+          -9.776773989706663e-16,
+          0.5000000000000018,
+          -0.8660254037844377,
+          36.52194690154832
+        ],
+        [
+          -1.3495692033834093e-15,
+          0.8660254037844377,
+          0.5000000000000018,
+          -34.98242789010277
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_15",
+      "parent_occurrence_id": "occ_11",
+      "label_id": "0:1:1:10:4",
+      "definition_id": "0:1:1:13",
+      "name": "Grating Rotation Hole:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          1.657599913780494e-15,
+          -1.719088625227829e-16,
+          -21.309409354807713
+        ],
+        [
+          -9.776773989706663e-16,
+          0.5000000000000018,
+          -0.8660254037844377,
+          30.863944460899692
+        ],
+        [
+          -1.3495692033834093e-15,
+          0.8660254037844377,
+          0.5000000000000018,
+          -31.349161236983303
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_16",
+      "parent_occurrence_id": "occ_11",
+      "label_id": "0:1:1:10:5",
+      "definition_id": "0:1:1:14",
+      "name": "Grating Assembly Cap:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          1.657599913780494e-15,
+          -1.7190886252278277e-16,
+          -34.539957858075134
+        ],
+        [
+          -9.776773989706663e-16,
+          0.5000000000000019,
+          -0.8660254037844376,
+          11.761464629576437
+        ],
+        [
+          -1.3495692033834093e-15,
+          0.8660254037844376,
+          0.5000000000000019,
+          -59.47038798390993
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_17",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:11",
+      "definition_id": "0:1:1:15",
+      "name": "step_47318 (2):1",
+      "is_reference": true,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          0.9005672969458836,
+          0.43471662456315724,
+          -8.64473780910217e-15,
+          -23.359086789251144
+        ],
+        [
+          0.43471662456315724,
+          -0.9005672969458836,
+          -2.64807941015824e-15,
+          58.05537037403973
+        ],
+        [
+          -8.936332304308206e-15,
+          -1.3732375241021422e-15,
+          -1.0,
+          -159.10537896151752
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_18",
+      "parent_occurrence_id": "occ_17",
+      "label_id": "0:1:1:15:1",
+      "definition_id": "0:1:1:16",
+      "name": "NONE",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.9005672969458836,
+          0.43471662456315724,
+          -8.64473780910217e-15,
+          -23.359086789251144
+        ],
+        [
+          0.43471662456315724,
+          -0.9005672969458836,
+          -2.64807941015824e-15,
+          58.05537037403973
+        ],
+        [
+          -8.936332304308206e-15,
+          -1.3732375241021422e-15,
+          -1.0,
+          -159.10537896151752
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_19",
+      "parent_occurrence_id": "occ_17",
+      "label_id": "0:1:1:15:2",
+      "definition_id": "0:1:1:17",
+      "name": "NONE_1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.9005672969458836,
+          0.43471662456315724,
+          -8.64473780910217e-15,
+          -23.359086789251144
+        ],
+        [
+          0.43471662456315724,
+          -0.9005672969458836,
+          -2.64807941015824e-15,
+          58.05537037403973
+        ],
+        [
+          -8.936332304308206e-15,
+          -1.3732375241021422e-15,
+          -1.0,
+          -159.10537896151752
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_20",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:12",
+      "definition_id": "0:1:1:18",
+      "name": "PF10-03-P01-Step:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.964797868980668,
+          -0.262992532233069,
+          7.23695847079681e-15,
+          -43.55268525536054
+        ],
+        [
+          0.262992532233069,
+          -0.964797868980668,
+          1.75990099045811e-15,
+          69.21278836858406
+        ],
+        [
+          6.519361292566292e-15,
+          3.601214759111363e-15,
+          1.0,
+          -221.97911552424017
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_21",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:13",
+      "definition_id": "0:1:1:19",
+      "name": "AC508-150-B-Step (2):1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -0.720927774627908,
+          -0.693010204665164,
+          -3.36949545273899e-16,
+          -23.359086789251297
+        ],
+        [
+          -0.693010204665164,
+          0.720927774627908,
+          -2.64807941015824e-15,
+          58.05537037403973
+        ],
+        [
+          2.0780623398395663e-15,
+          -1.6755645228712645e-15,
+          -1.0,
+          -149.66758114948516
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_22",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:14",
+      "definition_id": "0:1:1:20",
+      "name": "OCTOPLUS CCD Camera:1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          -1.85403016088198e-15,
+          -1.0,
+          9.16454473103858e-15,
+          -13.342458217822472
+        ],
+        [
+          -1.0,
+          1.8540301608819704e-15,
+          -1.03825602445176e-15,
+          58.54902037403951
+        ],
+        [
+          1.038256024451743e-15,
+          -9.164544731038582e-15,
+          -1.0,
+          -243.43964523789904
+        ]
+      ]
+    }
+  ],
+  "external_references": [],
+  "external_resolution_status": "no_external_references",
+  "hierarchy_truncated": false,
+  "validity_checked": true,
+  "errors": [],
+  "assembly_sequence_available": false,
+  "assembly_feasibility": "not_evaluated"
+}

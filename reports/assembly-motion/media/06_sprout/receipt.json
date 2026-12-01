@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "case_id": "06_sprout",
+  "title": "SPROUT \u641c\u6551\u85e4\u8513\u673a\u5668\u4eba",
+  "scene_status": "partial",
+  "display_mode": "wireframe",
+  "scene_path": "/Users/bytedance/Desktop/anti-cad/CADLearn/reports/assembly-motion/scenes/06_sprout.json.gz",
+  "scene_sha256": "df9285929f37dfae5bad4fcc81e405c5377f2b67e98067ee74ec9858e741348e",
+  "scene_file_sha256": "df9285929f37dfae5bad4fcc81e405c5377f2b67e98067ee74ec9858e741348e",
+  "source_sha256": "e0c013f72c22eccad40b1befc28d798f81583a0888d06cc5e8f912cc5ed37c20",
+  "renderer": "numba-orthographic-zbuffer",
+  "renderer_code_sha256": "2647e0a9aa109421bba62a1755ca95109c49de1338d4e41230b487f06cdac597",
+  "projection": {
+    "azimuth_degrees": 45.0,
+    "elevation_degrees": 25.0,
+    "fit_bounds": {
+      "min": [
+        -386.5750280959559,
+        -771.1382277241178,
+        -691.935193004485
+      ],
+      "max": [
+        572.4473481881216,
+        630.1830635748926,
+        619.4130714805275
+      ],
+      "projected_min": [
+        -803.8850996149057,
+        -635.4284083758188
+      ],
+      "projected_max": [
+        725.0348946822716,
+        810.2115372226581
+      ]
+    }
+  },
+  "motion": {
+    "kind": "illustrative_explode_assemble",
+    "collision_checked": false,
+    "animated_instance_count": 824,
+    "step_count": 18,
+    "geometry_motion_observed": true
+  },
+  "source_geometry": {
+    "mesh_count": 472,
+    "instance_count": 825,
+    "unique_triangles": 0,
+    "rendered_triangles_per_frame": 0,
+    "unique_segments": 774593,
+    "rendered_segments_per_frame": 1372017
+  },
+  "video": {
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "width": 768,
+    "height": 432,
+    "fps": 12.0,
+    "frame_count": 216,
+    "duration_seconds": 18.0,
+    "path": "/Users/bytedance/Desktop/anti-cad/CADLearn/reports/assembly-motion/media/06_sprout/animation.mp4",
+    "bytes": 262230,
+    "sha256": "8e76876f52de7eeb243c69ad9a43f600416095a49ad7955e1d3decfb7bf0e100"
+  },
+  "poster": {
+    "path": "/Users/bytedance/Desktop/anti-cad/CADLearn/reports/assembly-motion/media/06_sprout/poster.jpg",
+    "bytes": 43561,
+    "sha256": "3062f82b361d20b1817c1d929a57390ff9dc6e5b9ad38119416221c2740edaf8"
+  },
+  "exploded": {
+    "path": "/Users/bytedance/Desktop/anti-cad/CADLearn/reports/assembly-motion/media/06_sprout/exploded.jpg",
+    "bytes": 61826,
+    "sha256": "e34573d0d598e304316656c4b36b8ea9866ecc0fe2cd5eb10523fdf55f375cdb"
+  },
+  "sample_frame_sha256": {
+    "0": "eb73689bea106fc17ff074ddf2ac89f72d281ad3abfba94feee2219cb2d6733c",
+    "48": "e9465eb932fdab02bcb2d228ba72b4c6fe1cbbeb9313fdff7b90eb45dde51b79",
+    "108": "857d5cf09b1d91fcf641cad583ea2f32a9cc623d51a05a5d7b60e5216fa80869",
+    "215": "b512c7f782110c93d021685406a342a73959719582144d62ee4f2ab831a24496"
+  },
+  "sample_offset_sha256": {
+    "0": "c4a5ecf1c6b0287c31642a29a894a210707c0453b028cc174af1306e2497f89f",
+    "48": "d7bdb74a8661da4e6bb898be26ba8aa9a59c5e904c07510487e662dc2e76c955",
+    "108": "e2d6c17bf744a24c6140dfa883c6019ce298a3cb57b985df84d7ce1bb0135f92",
+    "215": "c4a5ecf1c6b0287c31642a29a894a210707c0453b028cc174af1306e2497f89f"
+  },
+  "changed_frames": 160,
+  "unique_frame_hashes": 207,
+  "unique_geometry_offset_states": 160,
+  "displayed_instance_count": 825,
+  "triangle_count": 0,
+  "segment_count": 1372017,
+  "video_sha256": "8e76876f52de7eeb243c69ad9a43f600416095a49ad7955e1d3decfb7bf0e100",
+  "poster_sha256": "3062f82b361d20b1817c1d929a57390ff9dc6e5b9ad38119416221c2740edaf8",
+  "codec": "h264",
+  "pixel_format": "yuv420p",
+  "width": 768,
+  "height": 432,
+  "fps": 12.0,
+  "frame_count": 216,
+  "duration_seconds": 18.0,
+  "elapsed_seconds": 5.905,
+  "warnings": [
+    "Display instances and final source positions only; assembly feasibility and publisher part matching are not evaluated",
+    "Source BRep is invalid; display extraction does not repair or certify it",
+    "Surface display coverage failed; the fallback shows all actual CAD edges, not a complete surface model",
+    "Flattened compound solids/surfaces are synthetic display groups, not publisher part identities or a verified BOM",
+    "Explicit empty leaves and point-only annotations are recorded without display meshes; they are not physical parts",
+    "Extracted leaf display groups are shown, but external-file load completeness is unverified; this is not a complete-BOM claim",
+    "Every non-degenerate source leaf CAD edge was discretized; wireframe is not complete surface or solid-volume evidence",
+    "Illustrative explode/assemble sequence; no collision or manufacturing validation",
+    "Partial source geometry; the final frame is not evidence of a complete assembly",
+    "All supplied source CAD edge segments are drawn; wireframe is not a complete surface preview"
+  ]
+}

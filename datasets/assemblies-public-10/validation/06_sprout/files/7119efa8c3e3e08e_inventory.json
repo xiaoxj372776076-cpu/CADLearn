@@ -1,0 +1,182 @@
+{
+  "sha256": "6d4281d0542197379b2b5c3845c00bc1342b591adee2e632638ee54e9e49e125",
+  "size_bytes": 8700,
+  "status": "ok",
+  "read_status": "IFSelect_RetDone",
+  "transfer_status": true,
+  "input_units": {
+    "length": [
+      "millimetre"
+    ],
+    "angle": [
+      "radian"
+    ],
+    "solid_angle": [
+      "steradian"
+    ]
+  },
+  "input_units_scope": "root_file",
+  "output_length_unit": "mm",
+  "step_root_count": 1,
+  "free_shape_count": 1,
+  "assembly_definition_count": 1,
+  "leaf_definition_count": 2,
+  "geometric_leaf_definition_count": 2,
+  "leaf_occurrence_count": 2,
+  "occurrence_count": 3,
+  "definitions": [
+    {
+      "definition_id": "0:1:1:3",
+      "name": "feet_assembly",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 2,
+      "shells": 2,
+      "faces": 46,
+      "edges": 120,
+      "vertices": 80,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:2",
+      "name": "feet_part_1",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 20,
+      "edges": 54,
+      "vertices": 36,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:1",
+      "name": "feet_part_2",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 26,
+      "edges": 66,
+      "vertices": 44,
+      "valid": true
+    }
+  ],
+  "occurrences": [
+    {
+      "occurrence_id": "occ_1",
+      "parent_occurrence_id": null,
+      "label_id": "0:1:1:3",
+      "definition_id": "0:1:1:3",
+      "name": "feet_assembly",
+      "is_reference": false,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_2",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:3:1",
+      "definition_id": "0:1:1:2",
+      "name": "NAUO37",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          1.7256332301709633e-31,
+          0.0,
+          -139.19682579405196
+        ],
+        [
+          -1.7256332301709633e-31,
+          1.0,
+          4.657238231938569e-32,
+          -5.106806206207793
+        ],
+        [
+          8.036685053855858e-63,
+          -4.657238231938569e-32,
+          1.0,
+          208.51992800812852
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_3",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:3:2",
+      "definition_id": "0:1:1:1",
+      "name": "NAUO38",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          1.7256332301709633e-31,
+          0.0,
+          -139.196825794052
+        ],
+        [
+          -1.7256332301709633e-31,
+          1.0,
+          4.657238231938569e-32,
+          -5.106806206207848
+        ],
+        [
+          8.036685053855858e-63,
+          -4.657238231938569e-32,
+          1.0,
+          208.60000000000002
+        ]
+      ]
+    }
+  ],
+  "external_references": [
+    {
+      "source_file": "feet_assembly.STEP",
+      "name": "feet_part_1.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    },
+    {
+      "source_file": "feet_assembly.STEP",
+      "name": "feet_part_2.STEP",
+      "safe_relative_path": true,
+      "available": true,
+      "read_status": null,
+      "transfer_status": null,
+      "resolved": null,
+      "reader_registered": true
+    }
+  ],
+  "external_resolution_status": "load_status_unavailable",
+  "hierarchy_truncated": false,
+  "validity_checked": true,
+  "errors": [],
+  "assembly_sequence_available": false,
+  "assembly_feasibility": "not_evaluated"
+}

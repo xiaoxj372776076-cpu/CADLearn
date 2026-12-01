@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-11-30",
+  "scope": "Anonymous, normal public access only; no login, CAPTCHA, quota, robots or terms bypass. Original-site CAD downloads in this request: zero.",
+  "sources": [
+    {
+      "id": "3dsource",
+      "name": "3DSOURCE 零件库",
+      "url": "https://lib.3dsource.cn/",
+      "status": "login_required",
+      "status_label": "登录后下载",
+      "downloaded_assets": 0,
+      "reason": "正常访问 C3JHW-13 产品，点击免费下载后显示手机号/验证码或密码登录。没有账户登录，没有取隐藏接口。robots.txt 返回404；用户协议不等于自由再分发许可。",
+      "evidence": [
+        {"label": "实际测试的产品页", "url": "https://lib.3dsource.cn/#/productDetail?productCode=1844442495608"},
+        {"label": "用户协议（2024-07-30）", "url": "https://www.3dsource.cn/User_Agreement.html"}
+      ]
+    },
+    {
+      "id": "fa-part",
+      "name": "FA-part / 嘉立创",
+      "url": "https://www.fa-part.com/",
+      "status": "automation_prohibited",
+      "status_label": "自动化访问受限",
+      "downloaded_assets": 0,
+      "reason": "下载要求注册登录；公开用户协议6.1限制未经书面许可的自动访问及复制/衍生/分发。发现限制后停止，没有调用受保护下载接口。",
+      "evidence": [
+        {"label": "服务协议", "url": "https://www.forface3d.com/terms.html"},
+        {"label": "公开FAQ及协议所在脚本", "url": "https://www.fa-part.com/part/umi.2c14fa2e.js"}
+      ]
+    },
+    {
+      "id": "traceparts",
+      "name": "TraceParts",
+      "url": "https://www.traceparts.com/",
+      "status": "login_quota_rights",
+      "status_label": "登录 / 配额 / 授权",
+      "downloaded_assets": 0,
+      "reason": "正常CAD下载要求登录；免费计划每24小时6个模型，PRO无限。外部再分发需许可。没有轮换账户或绕过额度。MCB A 的官方合作关系单独展示，不计为原站下载。",
+      "evidence": [
+        {"label": "计划与免费额度", "url": "https://info.traceparts.com/designers/engineers-and-designers/traceparts-pro-plan/"},
+        {"label": "使用条款", "url": "https://info.traceparts.com/legal/general-gtu/"},
+        {"label": "MCB 官方合作公告", "url": "https://info.traceparts.com/news/traceparts-news/traceparts-supported-purdue-university-for-their-mechanical-components-benchmark-mcb-research/"}
+      ]
+    },
+    {
+      "id": "bimobject",
+      "name": "BIMobject",
+      "url": "https://www.bimobject.com/",
+      "status": "login_intended_use_restricted",
+      "status_label": "登录 / 用途受限",
+      "downloaded_assets": 0,
+      "reason": "下载要求账户和正常接口；EULA 4.7限制未批准接口，并明确禁止用于训练/改进AI、ML、LLM。仅保留候选来源，没有创建数据镜像。",
+      "evidence": [
+        {"label": "EULA（2025-06-24）", "url": "https://business.bimobject.com/terms-of-service-eula"},
+        {"label": "公开泵产品候选", "url": "https://www.bimobject.com/en-us/grundfos/product/lsfam"}
+      ]
+    },
+    {
+      "id": "3dwhere",
+      "name": "迪威模型 / 3Dwhere",
+      "url": "https://www.3dwhere.com/",
+      "status": "automation_prohibited",
+      "status_label": "自动化访问受限",
+      "downloaded_assets": 0,
+      "reason": "免费模型也要求登录。授权协议限制条款10明确禁止自动程序访问（包含下载、索引、缓存）；发现后停止自动访问。没有复制网站或绕过付费/下载数量限制。",
+      "evidence": [
+        {"label": "授权协议", "url": "https://www.3dwhere.com/about/authorization.shtml"},
+        {"label": "用户注册协议", "url": "https://www.3dwhere.com/help/useragreement.shtml"}
+      ]
+    },
+    {
+      "id": "3dfindit",
+      "name": "3Dfindit",
+      "url": "https://www.3dfindit.cn/",
+      "status": "robots_disallow",
+      "status_label": "机器人访问禁止",
+      "downloaded_assets": 0,
+      "reason": "robots.txt 对 ChatGPT-User 禁止全站，法律声明也限制未经许可的机器人/数据挖掘。已停止，没有更换User-Agent、域名或工具规避。",
+      "evidence": [
+        {"label": "robots.txt", "url": "https://www.3dfindit.cn/robots.txt"}
+      ]
+    },
+    {
+      "id": "sl-fa",
+      "name": "三朗工业 / SL-FA",
+      "url": "https://www.sl-fa.com/",
+      "status": "login_required",
+      "status_label": "登录后下载",
+      "downloaded_assets": 0,
+      "reason": "CAXD-90.stp 明确显示登录即可免费下载；未建立批量再分发许可。robots禁止查询URL和部分脚本路径，没有检查这些下载接口。",
+      "evidence": [
+        {"label": "CAXD-90 STEP产品页", "url": "https://www.sl-fa.com/model3D_info/MejvME4dOlTcYmO0O0Ol.html"},
+        {"label": "服务说明", "url": "https://www.sl-fa.com/article/helplist/15-19.html"}
+      ]
+    },
+    {
+      "id": "yhdfa",
+      "name": "怡合达 / YHDFA",
+      "url": "https://www.yhdfa.com/",
+      "status": "robots_challenge",
+      "status_label": "机器人禁止 / 验证",
+      "downloaded_assets": 0,
+      "reason": "robots.txt 对 GPTBot 禁止全站；访问验证存在。已停止，没有绕过滑块、受保护路径或用子域名取素材。此前既有PDF不计为本次CAD下载。",
+      "evidence": [
+        {"label": "robots.txt", "url": "https://www.yhdfa.com/robots.txt"}
+      ]
+    }
+  ],
+  "repository_leads": [
+    {
+      "name": "MCB Dataset A / Shuhao88 HF镜像",
+      "relationship": "MCB A 由TraceParts、3D Warehouse、GrabCAD聚合；Purdue和TraceParts证实合作。镜像非作者官方，每成员原站未核验。",
+      "format": "OBJ/OFF网格，非原生STEP",
+      "url": "https://huggingface.co/datasets/Shuhao88/MCB/tree/c610ca5a309832461c8501e1089f810ae386b867",
+      "official_evidence_url": "https://engineering.purdue.edu/cdesign/wp/a-large-scale-annotated-mechanical-components-benchmark-for-classification-and-retrieval-tasks-with-deep-neural-networks/"
+    },
+    {
+      "name": "KiCad / kicad-packages3D",
+      "relationship": "独立开放电子元件CAD库，不是八网站的镜像，也不是完整装配配套包。",
+      "format": "原生STEP",
+      "url": "https://github.com/KiCad/kicad-packages3D/tree/b8b3cfdfad88ba66f21002b3de51dc6f7d55ba5a"
+    },
+    {
+      "name": "divanoLetto/3D_STEP_Classification, AutoSplit, ArchShapesNet",
+      "relationship": "有来源描述或研究关联，但仓库无现成STEP、数据外链未核验或需表单批准；不计下载数量。",
+      "downloaded_assets": 0
+    }
+  ]
+}

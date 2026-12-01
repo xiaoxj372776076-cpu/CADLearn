@@ -1,0 +1,202 @@
+{
+  "sha256": "890ce8f0d0aa00debc4426e2f11c3c8e7fb3375e3f240cdb8a09dbc5a0666f3d",
+  "size_bytes": 910370,
+  "status": "ok",
+  "read_status": "IFSelect_RetDone",
+  "transfer_status": true,
+  "input_units": {
+    "length": [
+      "millimetre"
+    ],
+    "angle": [
+      "radian"
+    ],
+    "solid_angle": [
+      "steradian"
+    ]
+  },
+  "input_units_scope": "root_file",
+  "output_length_unit": "mm",
+  "step_root_count": 1,
+  "free_shape_count": 1,
+  "assembly_definition_count": 1,
+  "leaf_definition_count": 3,
+  "geometric_leaf_definition_count": 3,
+  "leaf_occurrence_count": 3,
+  "occurrence_count": 4,
+  "definitions": [
+    {
+      "definition_id": "0:1:1:1",
+      "name": "035_Antenna_with_VTX",
+      "is_assembly": true,
+      "shape_type": "COMPOUND",
+      "solids": 3,
+      "shells": 3,
+      "faces": 219,
+      "edges": 560,
+      "vertices": 349,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:2",
+      "name": "Antena",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 90,
+      "edges": 213,
+      "vertices": 120,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:3",
+      "name": "VTX_P1",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 68,
+      "edges": 179,
+      "vertices": 117,
+      "valid": true
+    },
+    {
+      "definition_id": "0:1:1:4",
+      "name": "VTX_P2",
+      "is_assembly": false,
+      "shape_type": "SOLID",
+      "solids": 1,
+      "shells": 1,
+      "faces": 61,
+      "edges": 168,
+      "vertices": 112,
+      "valid": true
+    }
+  ],
+  "occurrences": [
+    {
+      "occurrence_id": "occ_1",
+      "parent_occurrence_id": null,
+      "label_id": "0:1:1:1",
+      "definition_id": "0:1:1:1",
+      "name": "035_Antenna_with_VTX",
+      "is_reference": false,
+      "is_assembly": true,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_2",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:1",
+      "definition_id": "0:1:1:2",
+      "name": "NAUO1",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -38.95570845872953
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          56.406865831682246
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          16.577640817956762
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_3",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:2",
+      "definition_id": "0:1:1:3",
+      "name": "NAUO2",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.8660907241975186,
+          -1.9769351933529225e-17,
+          -0.49988684465488575,
+          -45.88443425230968
+        ],
+        [
+          2.3729587939120815e-17,
+          1.0,
+          1.565602451716714e-18,
+          -50.103134168317766
+        ],
+        [
+          0.49988684465488575,
+          -1.3218062601060474e-17,
+          0.8660907241975186,
+          12.578546060717676
+        ]
+      ]
+    },
+    {
+      "occurrence_id": "occ_4",
+      "parent_occurrence_id": "occ_1",
+      "label_id": "0:1:1:1:3",
+      "definition_id": "0:1:1:4",
+      "name": "NAUO3",
+      "is_reference": true,
+      "is_assembly": false,
+      "world_placement_3x4": [
+        [
+          0.4998868446548857,
+          -5.916477214001335e-19,
+          0.8660907241975186,
+          -36.70621765778255
+        ],
+        [
+          1.0273060830299921e-18,
+          1.0,
+          9.018792474873219e-20,
+          -26.988820374069473
+        ],
+        [
+          -0.8660907241975186,
+          8.446565122953461e-19,
+          0.4998868446548857,
+          12.680232559067928
+        ]
+      ]
+    }
+  ],
+  "external_references": [],
+  "external_resolution_status": "no_external_references",
+  "hierarchy_truncated": false,
+  "validity_checked": true,
+  "errors": [],
+  "assembly_sequence_available": false,
+  "assembly_feasibility": "not_evaluated"
+}

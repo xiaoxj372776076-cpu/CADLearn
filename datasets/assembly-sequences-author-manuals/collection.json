@@ -1,0 +1,672 @@
+{
+  "schema_version": 1,
+  "collection_id": "assembly-sequences-author-manuals",
+  "updated_at": "2026-12-01T02:30:07.842447+00:00",
+  "source_commit": "2c3f453a7ed7e3a056939ecca6a888ccfaf5695c",
+  "catalog_sha256": "0e1be01bf25297d587aed56a67be046007d7fb67e22485894ac0cf9f9bc3694e",
+  "process_kind": "author_manual",
+  "machine_trajectories": false,
+  "distinct_products": 5,
+  "geometry_versions": 6,
+  "new_download_bytes": 47884313,
+  "validated_obj_bytes_this_run": 219466460,
+  "products": [
+    {
+      "id": "bekvam-step-stool",
+      "title": "BEKVAM step stool (two market geometry versions)",
+      "source_url": "https://github.com/IKEA/IKEA3DAssemblyDataset/tree/2c3f453a7ed7e3a056939ecca6a888ccfaf5695c/Dataset/BEKV%C3%84M_30178884",
+      "process": {
+        "kind": "author_manual",
+        "evidence": "publisher_original_pdf",
+        "machine_trajectory_available": false,
+        "factory_execution_validated": false,
+        "rights_status": "pdf_copyright_grant_not_established",
+        "note": "Manufacturer diagrams, not a machine-readable trajectory or an observed execution certification."
+      },
+      "variants": [
+        {
+          "id": "30178884",
+          "article_number": "30178884",
+          "manual_document": "AA-444158-9",
+          "status": "verified_geometry_and_author_manual",
+          "files": [
+            {
+              "role": "obj_archive",
+              "source_path": "Dataset/BEKV\u00c4M_30178884/obj/BEKVAM_30178884.zip",
+              "download_url": "https://raw.githubusercontent.com/IKEA/IKEA3DAssemblyDataset/2c3f453a7ed7e3a056939ecca6a888ccfaf5695c/Dataset/BEKV%C3%84M_30178884/obj/BEKVAM_30178884.zip",
+              "bytes": 1210473,
+              "git_blob_sha1": "25b11d5ba1750af47e605dfec54b58b211606b2d",
+              "local_path": "originals/bekvam-step-stool/30178884/BEKVAM_30178884.zip",
+              "sha256": "912e11cd16e187b4a490ae10e7bb9fc55f8b3d8e74d6d1b8d0dba6526db85724",
+              "status": "verified",
+              "origin": "publisher_original_file"
+            },
+            {
+              "role": "author_manual_pdf",
+              "source_path": "Dataset/BEKV\u00c4M_30178884/pdf_documentation/AA-444158-9.pdf",
+              "download_url": "https://raw.githubusercontent.com/IKEA/IKEA3DAssemblyDataset/2c3f453a7ed7e3a056939ecca6a888ccfaf5695c/Dataset/BEKV%C3%84M_30178884/pdf_documentation/AA-444158-9.pdf",
+              "bytes": 634618,
+              "git_blob_sha1": "9e3e32dc00b981dc35162b145400d8fe4bd6a6c6",
+              "local_path": "originals/bekvam-step-stool/30178884/AA-444158-9.pdf",
+              "sha256": "15d6c1a130c2c9c3cf4287f555f26c939f2069e2ac8543bed734e7ae90901003",
+              "status": "verified",
+              "origin": "publisher_original_file"
+            }
+          ],
+          "obj_members": [
+            {
+              "archive_member": "BEKVAM_30178884.obj",
+              "relative_path": "BEKVAM_30178884.obj",
+              "bytes": 7442383,
+              "sha256": "5ffb68b03d0a32d0f2e1b5856e64bc7b7765d3e57869afca2f97509f8d91c989",
+              "crc32": "a5e1b62d",
+              "crc_verified": true,
+              "geometry": {
+                "vertices": 38400,
+                "faces": 76778,
+                "object_definitions": 21,
+                "group_definitions": 21,
+                "object_names_sample": [
+                  "LEFT_SIDE_ASSEMBLY_73129",
+                  "RIGHT_SIDE_ASSEMBLY_73038",
+                  "FRONT_BOTTOM_RAIL_72933",
+                  "BACK_BOTTOM_RAIL_72932",
+                  "Wood_dowel_101350_01",
+                  "Wood_dowel_101350_02",
+                  "TOP_72174",
+                  "TOP_RAIL_72934",
+                  "TOP_RAIL_72935",
+                  "105215_05",
+                  "105215_02",
+                  "105215_03",
+                  "105215_06",
+                  "105215_07",
+                  "105215_04",
+                  "105215_01",
+                  "105215_08",
+                  "105111_01",
+                  "105111_02",
+                  "105111_03",
+                  "STEP_72173"
+                ]
+              },
+              "local_path": "originals/bekvam-step-stool/30178884/obj/BEKVAM_30178884.obj",
+              "source_url": "https://raw.githubusercontent.com/IKEA/IKEA3DAssemblyDataset/2c3f453a7ed7e3a056939ecca6a888ccfaf5695c/Dataset/BEKV%C3%84M_30178884/obj/BEKVAM_30178884.zip",
+              "source_commit": "2c3f453a7ed7e3a056939ecca6a888ccfaf5695c",
+              "parent_archive_sha256": "912e11cd16e187b4a490ae10e7bb9fc55f8b3d8e74d6d1b8d0dba6526db85724",
+              "origin": "publisher_obj_in_verified_archive"
+            }
+          ],
+          "counts": {
+            "part_instances": null,
+            "unique_part_definitions": null,
+            "publisher_obj_files": 1,
+            "obj_object_definitions": 21,
+            "obj_group_definitions": 21,
+            "part_count_status": "unverified_against_manufacturer_manual",
+            "count_note": "OBJ object/group definitions are geometry labels, not verified part instances."
+          }
+        },
+        {
+          "id": "40463852",
+          "article_number": "40463852",
+          "manual_document": "AA-323406-7",
+          "status": "verified_geometry_and_author_manual",
+          "files": [
+            {
+              "role": "obj_archive",
+              "source_path": "Dataset/BEKV\u00c4M_40463852/obj/BEKVAM_40463852.zip",
+              "download_url": "https://raw.githubusercontent.com/IKEA/IKEA3DAssemblyDataset/2c3f453a7ed7e3a056939ecca6a888ccfaf5695c/Dataset/BEKV%C3%84M_40463852/obj/BEKVAM_40463852.zip",
+              "bytes": 2060371,
+              "git_blob_sha1": "94e8f38a6d8e9aaa87da734ecbe0e3299cc53366",
+              "local_path": "originals/bekvam-step-stool/40463852/BEKVAM_40463852.zip",
+              "sha256": "3e677ad5c3e2e592d3f317c30375af6ddc26a2d5b225fd08f462144c88acfdd5",
+              "status": "verified",
+              "origin": "publisher_original_file"
+            },
+            {
+              "role": "author_manual_pdf",
+              "source_path": "Dataset/BEKV\u00c4M_40463852/pdf_documentation/AA-323406-7.pdf",
+              "download_url": "https://raw.githubusercontent.com/IKEA/IKEA3DAssemblyDataset/2c3f453a7ed7e3a056939ecca6a888ccfaf5695c/Dataset/BEKV%C3%84M_40463852/pdf_documentation/AA-323406-7.pdf",
+              "bytes": 974727,
+              "git_blob_sha1": "0bdbb5fb2885eeedbac1641b398cfbb2311600bd",
+              "local_path": "originals/bekvam-step-stool/40463852/AA-323406-7.pdf",
+              "sha256": "ad991523a7e27e00fa4d44ed27f02e3669d66a8eff1696498c11244de4409383",
+              "status": "verified",
+              "origin": "publisher_original_file"
+            }
+          ],
+          "obj_members": [
+            {
+              "archive_member": "BEKVAM_40463852.obj",
+              "relative_path": "BEKVAM_40463852.obj",
+              "bytes": 11539300,
+              "sha256": "caf47d6f01ad182bb5ea7ed1c361df12c15ad41b09cd5d2b74dd4d39126fb9fc",
+              "crc32": "7f9481f2",
+              "crc_verified": true,
+              "geometry": {
+                "vertices": 55146,
+                "faces": 110666,
+                "object_definitions": 21,
+                "group_definitions": 21,
+                "object_names_sample": [
+                  "FRONT_BOTTOM_RAIL_72933_blk",
+                  "BACK_BOTTOM_RAIL_72932_blk",
+                  "101350_01",
+                  "101350_02",
+                  "TOP_72174_blk",
+                  "TOP_RAIL_72934_blk",
+                  "TOP_RAIL_72935_blk",
+                  "10044407_05",
+                  "10044407_02",
+                  "10044407_03",
+                  "10044407_06",
+                  "10044407_07",
+                  "10044407_04",
+                  "10044407_01",
+                  "10044407_08",
+                  "105111_01",
+                  "105111_02",
+                  "105111_03",
+                  "LEFT_SIDE_ASSEMBLY_blk",
+                  "RIGHT_SIDE_ASSEMBLY_blk",
+                  "STEP_00169922_blk"
+                ]
+              },
+              "local_path": "originals/bekvam-step-stool/40463852/obj/BEKVAM_40463852.obj",
+              "source_url": "https://raw.githubusercontent.com/IKEA/IKEA3DAssemblyDataset/2c3f453a7ed7e3a056939ecca6a888ccfaf5695c/Dataset/BEKV%C3%84M_40463852/obj/BEKVAM_40463852.zip",
+              "source_commit": "2c3f453a7ed7e3a056939ecca6a888ccfaf5695c",
+              "parent_archive_sha256": "3e677ad5c3e2e592d3f317c30375af6ddc26a2d5b225fd08f462144c88acfdd5",
+              "origin": "publisher_obj_in_verified_archive"
+            }
+          ],
+          "counts": {
+            "part_instances": null,
+            "unique_part_definitions": null,
+            "publisher_obj_files": 1,
+            "obj_object_definitions": 21,
+            "obj_group_definitions": 21,
+            "part_count_status": "unverified_against_manufacturer_manual",
+            "count_note": "OBJ object/group definitions are geometry labels, not verified part instances."
+          }
+        }
+      ]
+    },
+    {
+      "id": "dalfred-60155602",
+      "title": "DALFRED bar stool",
+      "source_url": "https://github.com/IKEA/IKEA3DAssemblyDataset/tree/2c3f453a7ed7e3a056939ecca6a888ccfaf5695c/Dataset/DALFRED_60155602",
+      "process": {
+        "kind": "author_manual",
+        "evidence": "publisher_original_pdf",
+        "machine_trajectory_available": false,
+        "factory_execution_validated": false,
+        "rights_status": "pdf_copyright_grant_not_established",
+        "note": "Manufacturer diagrams, not a machine-readable trajectory or an observed execution certification."
+      },
+      "variants": [
+        {
+          "id": "60155602",
+          "article_number": "60155602",
+          "manual_document": "AA-399492-11",
+          "status": "verified_geometry_and_author_manual",
+          "files": [
+            {
+              "role": "obj_archive",
+              "source_path": "Dataset/DALFRED_60155602/obj/DALFRED_60155602.zip",
+              "download_url": "https://raw.githubusercontent.com/IKEA/IKEA3DAssemblyDataset/2c3f453a7ed7e3a056939ecca6a888ccfaf5695c/Dataset/DALFRED_60155602/obj/DALFRED_60155602.zip",
+              "bytes": 5722553,
+              "git_blob_sha1": "aae62110f12982ae0c28496264cab85aff7bd592",
+              "local_path": "originals/dalfred-60155602/60155602/DALFRED_60155602.zip",
+              "sha256": "543d77f9b809d076777dc51e0180ba91b217dcb9a9952ae53a6f19994a8def29",
+              "status": "verified",
+              "origin": "publisher_original_file"
+            },
+            {
+              "role": "author_manual_pdf",
+              "source_path": "Dataset/DALFRED_60155602/pdf_documentation/AA-399492-11.pdf",
+              "download_url": "https://raw.githubusercontent.com/IKEA/IKEA3DAssemblyDataset/2c3f453a7ed7e3a056939ecca6a888ccfaf5695c/Dataset/DALFRED_60155602/pdf_documentation/AA-399492-11.pdf",
+              "bytes": 496830,
+              "git_blob_sha1": "3cbbe292f6fa0fc6d05ad3e8245f1137ab201221",
+              "local_path": "originals/dalfred-60155602/60155602/AA-399492-11.pdf",
+              "sha256": "d22ab89d99eb182433620932d1524c55ed39f77493cbcfcd2fee0a124c3a41d9",
+              "status": "verified",
+              "origin": "publisher_original_file"
+            }
+          ],
+          "obj_members": [
+            {
+              "archive_member": "DALFRED_60155602.obj",
+              "relative_path": "DALFRED_60155602.obj",
+              "bytes": 35883037,
+              "sha256": "6d23fc3557f35643133080f6bb99867f292b1d96e1d6b1b0c2f5e20bf728a01e",
+              "crc32": "3ce82030",
+              "crc_verified": true,
+              "geometry": {
+                "vertices": 103048,
+                "faces": 401102,
+                "object_definitions": 33,
+                "group_definitions": 33,
+                "object_names_sample": [
+                  "circle_upp_54617",
+                  "circle_down_54618",
+                  "leg1_53381",
+                  "leg1_53382",
+                  "leg1_53383",
+                  "leg1_53384",
+                  "pole_01131297__1241255",
+                  "cone_with_plate_55167",
+                  "footrest_ring_59555",
+                  "Support_pin_1214213",
+                  "105251_01",
+                  "105251_02",
+                  "105251_03",
+                  "105251_04",
+                  "105251_05",
+                  "105251_06",
+                  "105251_07",
+                  "105251_08",
+                  "100212_04",
+                  "100212_03",
+                  "100212_02",
+                  "100212_01",
+                  "108443_05",
+                  "108443_04",
+                  "108443_03",
+                  "108443_02",
+                  "108443_01",
+                  "105298_04",
+                  "105298_03",
+                  "105298_02",
+                  "105298_01",
+                  "107675_01",
+                  "seat_55117"
+                ]
+              },
+              "local_path": "originals/dalfred-60155602/60155602/obj/DALFRED_60155602.obj",
+              "source_url": "https://raw.githubusercontent.com/IKEA/IKEA3DAssemblyDataset/2c3f453a7ed7e3a056939ecca6a888ccfaf5695c/Dataset/DALFRED_60155602/obj/DALFRED_60155602.zip",
+              "source_commit": "2c3f453a7ed7e3a056939ecca6a888ccfaf5695c",
+              "parent_archive_sha256": "543d77f9b809d076777dc51e0180ba91b217dcb9a9952ae53a6f19994a8def29",
+              "origin": "publisher_obj_in_verified_archive"
+            }
+          ],
+          "counts": {
+            "part_instances": null,
+            "unique_part_definitions": null,
+            "publisher_obj_files": 1,
+            "obj_object_definitions": 33,
+            "obj_group_definitions": 33,
+            "part_count_status": "unverified_against_manufacturer_manual",
+            "count_note": "OBJ object/group definitions are geometry labels, not verified part instances."
+          }
+        }
+      ]
+    },
+    {
+      "id": "eket-00333947",
+      "title": "EKET cabinet with two drawers 70 x 35 x 35",
+      "source_url": "https://github.com/IKEA/IKEA3DAssemblyDataset/tree/2c3f453a7ed7e3a056939ecca6a888ccfaf5695c/Dataset/EKET_00333947_70x35x35",
+      "process": {
+        "kind": "author_manual",
+        "evidence": "publisher_original_pdf",
+        "machine_trajectory_available": false,
+        "factory_execution_validated": false,
+        "rights_status": "pdf_copyright_grant_not_established",
+        "note": "Manufacturer diagrams, not a machine-readable trajectory or an observed execution certification."
+      },
+      "variants": [
+        {
+          "id": "00333947",
+          "article_number": "00333947",
+          "manual_document": "AA-1914748-7",
+          "status": "verified_geometry_and_author_manual",
+          "files": [
+            {
+              "role": "obj_archive",
+              "source_path": "Dataset/EKET_00333947_70x35x35/obj/EKET_00333947_70x35x35.zip",
+              "download_url": "https://raw.githubusercontent.com/IKEA/IKEA3DAssemblyDataset/2c3f453a7ed7e3a056939ecca6a888ccfaf5695c/Dataset/EKET_00333947_70x35x35/obj/EKET_00333947_70x35x35.zip",
+              "bytes": 20799973,
+              "git_blob_sha1": "a9eb9a477615bc408e7fcec11cc099cb72be5269",
+              "local_path": "originals/eket-00333947/00333947/EKET_00333947_70x35x35.zip",
+              "sha256": "d40dd275b6d1322281f958a1b63a4788a2832aba0b30692b0bcc09a4c132ee33",
+              "status": "verified",
+              "origin": "publisher_original_file"
+            },
+            {
+              "role": "author_manual_pdf",
+              "source_path": "Dataset/EKET_00333947_70x35x35/pdf_documentation/AA-1914748-7.pdf",
+              "download_url": "https://raw.githubusercontent.com/IKEA/IKEA3DAssemblyDataset/2c3f453a7ed7e3a056939ecca6a888ccfaf5695c/Dataset/EKET_00333947_70x35x35/pdf_documentation/AA-1914748-7.pdf",
+              "bytes": 5214775,
+              "git_blob_sha1": "5e922b39871a30811b72f7cc3ed38d8ac086da27",
+              "local_path": "originals/eket-00333947/00333947/AA-1914748-7.pdf",
+              "sha256": "05cc7e68b36affd45c1e4a777b664c79b8aee1280d344a0e3c9e9758a7bcee67",
+              "status": "verified",
+              "origin": "publisher_original_file"
+            }
+          ],
+          "obj_members": [
+            {
+              "archive_member": "EKET_00333947_70x35x35.obj",
+              "relative_path": "EKET_00333947_70x35x35.obj",
+              "bytes": 124309366,
+              "sha256": "d19b71b46429177a82c6f63aa14886f8c6505dc6190e41b87dd5dfeb46f93ea9",
+              "crc32": "f5ea428f",
+              "crc_verified": true,
+              "geometry": {
+                "vertices": 436059,
+                "faces": 1117372,
+                "object_definitions": 105,
+                "group_definitions": 105,
+                "object_names_sample": [
+                  "back_panel_35x25_dr_01",
+                  "141413_01",
+                  "152651_01",
+                  "152650_01",
+                  "141414_02",
+                  "139434_01",
+                  "139435_07",
+                  "141413_02",
+                  "152651_02",
+                  "152650_02",
+                  "141414_01",
+                  "139434_02",
+                  "139435_01",
+                  "139434_03",
+                  "139435_08",
+                  "139434_04",
+                  "139435_02",
+                  "139434_05",
+                  "139435_03",
+                  "139434_06",
+                  "139435_04",
+                  "139434_07",
+                  "139435_06",
+                  "139434_08",
+                  "139435_05",
+                  "100349_01",
+                  "100349_02",
+                  "100349_03",
+                  "100349_04",
+                  "100349_05",
+                  "100349_06",
+                  "100349_07",
+                  "100349_08",
+                  "150594_01",
+                  "145572_01",
+                  "145572_02",
+                  "147222_01",
+                  "147222_02",
+                  "147222_03",
+                  "147222_04",
+                  "147219_01",
+                  "145568_01",
+                  "145568_02",
+                  "147219_02",
+                  "145569_01",
+                  "147221_01",
+                  "145569_02",
+                  "147221_02",
+                  "145572_03",
+                  "145572_04",
+                  "150594_02",
+                  "Drawer_slide_L_Cabinet_01721866__150592_1_01",
+                  "Drawer_slide_L_Middle_01721864_150592_2_01",
+                  "Drawer_slide_L_Drawer_01721863_150592_3_01",
+                  "Drawer_slide_L_Cabinet_01721866__150592_1_02",
+                  "Drawer_slide_L_Middle_01721864_150592_2_02",
+                  "Drawer_slide_L_Drawer_01721863_150592_3_02",
+                  "Drawer_slide_R_Cabinet_01721810_150593_1_01",
+                  "Drawer_slide_R_Middle_01721812_150593_2_01",
+                  "Drawer_slide_R__Drawer_01721809_150593_3_01",
+                  "Drawer_slide_R_Cabinet_01721810_150593_1_02",
+                  "Drawer_slide_R_Middle_01721812_150593_2_02",
+                  "Drawer_slide_R__Drawer_01721809_150593_3_02",
+                  "side_panel_left_dr_ut_70x35_01",
+                  "top_panel_dr_ut_70x35_02",
+                  "bottom_panel_dr_ut_70x35_02",
+                  "side_panel_right_dr_ut_70x35_05",
+                  "109041_04",
+                  "109041_03",
+                  "109041_02",
+                  "109041_01",
+                  "120161_01",
+                  "120162_01",
+                  "110519_04",
+                  "110519_03",
+                  "110519_02",
+                  "110519_01",
+                  "128918_04",
+                  "128918_03",
+                  "128918_02",
+                  "128918_01",
+                  "Drawer_Back_cs_652x110x12_01",
+                  "Drawer_Side_R_cs_278_5x110x12_01",
+                  "Drawer_Side_cs_L_278_5x110x12_01",
+                  "drawer_bottom_70x35_01",
+                  "drawer_front_small_70x35_01",
+                  "109041_05",
+                  "109041_06",
+                  "109041_07",
+                  "109041_08",
+                  "120161_02",
+                  "120162_02",
+                  "110519_08",
+                  "110519_07",
+                  "110519_06",
+                  "110519_05",
+                  "128918_08",
+                  "128918_07",
+                  "128918_06",
+                  "128918_05",
+                  "Drawer_Back_cs_652x110x12_02",
+                  "Drawer_Side_R_cs_278_5x110x12_02",
+                  "Drawer_Side_cs_L_278_5x110x12_02",
+                  "drawer_bottom_70x35_02",
+                  "drawer_front_small_70x35_02"
+                ]
+              },
+              "local_path": "originals/eket-00333947/00333947/obj/EKET_00333947_70x35x35.obj",
+              "source_url": "https://raw.githubusercontent.com/IKEA/IKEA3DAssemblyDataset/2c3f453a7ed7e3a056939ecca6a888ccfaf5695c/Dataset/EKET_00333947_70x35x35/obj/EKET_00333947_70x35x35.zip",
+              "source_commit": "2c3f453a7ed7e3a056939ecca6a888ccfaf5695c",
+              "parent_archive_sha256": "d40dd275b6d1322281f958a1b63a4788a2832aba0b30692b0bcc09a4c132ee33",
+              "origin": "publisher_obj_in_verified_archive"
+            }
+          ],
+          "counts": {
+            "part_instances": null,
+            "unique_part_definitions": null,
+            "publisher_obj_files": 1,
+            "obj_object_definitions": 105,
+            "obj_group_definitions": 105,
+            "part_count_status": "unverified_against_manufacturer_manual",
+            "count_note": "OBJ object/group definitions are geometry labels, not verified part instances."
+          }
+        }
+      ]
+    },
+    {
+      "id": "eket-70332124",
+      "title": "EKET cabinet 35 x 25 x 35",
+      "source_url": "https://github.com/IKEA/IKEA3DAssemblyDataset/tree/2c3f453a7ed7e3a056939ecca6a888ccfaf5695c/Dataset/EKET_70332124_35x25x35",
+      "process": {
+        "kind": "author_manual",
+        "evidence": "publisher_original_pdf",
+        "machine_trajectory_available": false,
+        "factory_execution_validated": false,
+        "rights_status": "pdf_copyright_grant_not_established",
+        "note": "Manufacturer diagrams, not a machine-readable trajectory or an observed execution certification."
+      },
+      "variants": [
+        {
+          "id": "70332124",
+          "article_number": "70332124",
+          "manual_document": "AA-1914763-5",
+          "status": "verified_geometry_and_author_manual",
+          "files": [
+            {
+              "role": "obj_archive",
+              "source_path": "Dataset/EKET_70332124_35x25x35/obj/EKET_70332124_35x25x35.zip",
+              "download_url": "https://raw.githubusercontent.com/IKEA/IKEA3DAssemblyDataset/2c3f453a7ed7e3a056939ecca6a888ccfaf5695c/Dataset/EKET_70332124_35x25x35/obj/EKET_70332124_35x25x35.zip",
+              "bytes": 6455011,
+              "git_blob_sha1": "caff1cd83755776575dccb4abda44a84050fbc9f",
+              "local_path": "originals/eket-70332124/70332124/EKET_70332124_35x25x35.zip",
+              "sha256": "94397c0f08b62338e1b961a263c3aecdf564f9410075e1926a83f073233895cb",
+              "status": "verified",
+              "origin": "publisher_original_file"
+            },
+            {
+              "role": "author_manual_pdf",
+              "source_path": "Dataset/EKET_70332124_35x25x35/pdf_documentation/AA-1914763-5.pdf",
+              "download_url": "https://raw.githubusercontent.com/IKEA/IKEA3DAssemblyDataset/2c3f453a7ed7e3a056939ecca6a888ccfaf5695c/Dataset/EKET_70332124_35x25x35/pdf_documentation/AA-1914763-5.pdf",
+              "bytes": 3112517,
+              "git_blob_sha1": "b85c502e4da3fbfd1da5dac079cc7413675f15ba",
+              "local_path": "originals/eket-70332124/70332124/AA-1914763-5.pdf",
+              "sha256": "35bcd6ee94b494637ee6ca82f839516168339240ed6214ebb6cae5137bf8938a",
+              "status": "verified",
+              "origin": "publisher_original_file"
+            }
+          ],
+          "obj_members": [
+            {
+              "archive_member": "EKET_70332124_35x25x35.obj",
+              "relative_path": "EKET_70332124_35x25x35.obj",
+              "bytes": 35808219,
+              "sha256": "aa2c00b1afec3c868f62673d13d9ae7847721583b9052486e68e181ff325ff88",
+              "crc32": "4cc0dbf3",
+              "crc_verified": true,
+              "geometry": {
+                "vertices": 147201,
+                "faces": 294936,
+                "object_definitions": 21,
+                "group_definitions": 21,
+                "object_names_sample": [
+                  "top_panel_35x25",
+                  "bottom_panel_35x25",
+                  "side_panel_35x25",
+                  "back_panel_35x25",
+                  "141413_01",
+                  "139434_01",
+                  "139434_02",
+                  "139434_03",
+                  "139434_04",
+                  "141413_02",
+                  "139435_02",
+                  "141414_01",
+                  "139435_03",
+                  "152651_01",
+                  "139435_04",
+                  "152650_01",
+                  "139435_01",
+                  "152650_02",
+                  "141414_02",
+                  "152651_02",
+                  "side_panel_35x25"
+                ]
+              },
+              "local_path": "originals/eket-70332124/70332124/obj/EKET_70332124_35x25x35.obj",
+              "source_url": "https://raw.githubusercontent.com/IKEA/IKEA3DAssemblyDataset/2c3f453a7ed7e3a056939ecca6a888ccfaf5695c/Dataset/EKET_70332124_35x25x35/obj/EKET_70332124_35x25x35.zip",
+              "source_commit": "2c3f453a7ed7e3a056939ecca6a888ccfaf5695c",
+              "parent_archive_sha256": "94397c0f08b62338e1b961a263c3aecdf564f9410075e1926a83f073233895cb",
+              "origin": "publisher_obj_in_verified_archive"
+            }
+          ],
+          "counts": {
+            "part_instances": null,
+            "unique_part_definitions": null,
+            "publisher_obj_files": 1,
+            "obj_object_definitions": 21,
+            "obj_group_definitions": 21,
+            "part_count_status": "unverified_against_manufacturer_manual",
+            "count_note": "OBJ object/group definitions are geometry labels, not verified part instances."
+          }
+        }
+      ]
+    },
+    {
+      "id": "lack-30449908",
+      "title": "LACK side table 55 x 55",
+      "source_url": "https://github.com/IKEA/IKEA3DAssemblyDataset/tree/2c3f453a7ed7e3a056939ecca6a888ccfaf5695c/Dataset/LACK_30449908_55x55",
+      "process": {
+        "kind": "author_manual",
+        "evidence": "publisher_original_pdf",
+        "machine_trajectory_available": false,
+        "factory_execution_validated": false,
+        "rights_status": "pdf_copyright_grant_not_established",
+        "note": "Manufacturer diagrams, not a machine-readable trajectory or an observed execution certification."
+      },
+      "variants": [
+        {
+          "id": "30449908",
+          "article_number": "30449908",
+          "manual_document": "AA-207276-4",
+          "status": "verified_geometry_and_author_manual",
+          "files": [
+            {
+              "role": "obj_archive",
+              "source_path": "Dataset/LACK_30449908_55x55/obj/LACK_30449908_55x55.zip",
+              "download_url": "https://raw.githubusercontent.com/IKEA/IKEA3DAssemblyDataset/2c3f453a7ed7e3a056939ecca6a888ccfaf5695c/Dataset/LACK_30449908_55x55/obj/LACK_30449908_55x55.zip",
+              "bytes": 961473,
+              "git_blob_sha1": "a9ab9763dc0a43dccf53602bef142768c3941192",
+              "local_path": "originals/lack-30449908/30449908/LACK_30449908_55x55.zip",
+              "sha256": "7ca31b107310fd1947def7c31398b9a2946fd377461822f022cb54e701084862",
+              "status": "verified",
+              "origin": "publisher_original_file"
+            },
+            {
+              "role": "author_manual_pdf",
+              "source_path": "Dataset/LACK_30449908_55x55/pdf_documentation/AA-207276-4.pdf",
+              "download_url": "https://raw.githubusercontent.com/IKEA/IKEA3DAssemblyDataset/2c3f453a7ed7e3a056939ecca6a888ccfaf5695c/Dataset/LACK_30449908_55x55/pdf_documentation/AA-207276-4.pdf",
+              "bytes": 240992,
+              "git_blob_sha1": "b9f598d3befb560178991b9ce39b5d41daf57965",
+              "local_path": "originals/lack-30449908/30449908/AA-207276-4.pdf",
+              "sha256": "5f8ae60c8e7ac6707df08bcc49b2a5322839153f40c317948d70ab9e5f446025",
+              "status": "verified",
+              "origin": "publisher_original_file"
+            }
+          ],
+          "obj_members": [
+            {
+              "archive_member": "LACK_30449908_55x55.obj",
+              "relative_path": "LACK_30449908_55x55.obj",
+              "bytes": 4484155,
+              "sha256": "ce0acd8b874c186e6a3b8328822155a4d1a45b619f087efde2fe0d560b10c00b",
+              "crc32": "d83e49fc",
+              "crc_verified": true,
+              "geometry": {
+                "vertices": 17496,
+                "faces": 35100,
+                "object_definitions": 9,
+                "group_definitions": 9,
+                "object_names_sample": [
+                  "table_top_00167769",
+                  "115980_02",
+                  "115980_03",
+                  "115980_04",
+                  "table_leg_00167768_001",
+                  "115980_01",
+                  "table_leg_00167768_005",
+                  "table_leg_00167768_006",
+                  "table_leg_00167768_007"
+                ]
+              },
+              "local_path": "originals/lack-30449908/30449908/obj/LACK_30449908_55x55.obj",
+              "source_url": "https://raw.githubusercontent.com/IKEA/IKEA3DAssemblyDataset/2c3f453a7ed7e3a056939ecca6a888ccfaf5695c/Dataset/LACK_30449908_55x55/obj/LACK_30449908_55x55.zip",
+              "source_commit": "2c3f453a7ed7e3a056939ecca6a888ccfaf5695c",
+              "parent_archive_sha256": "7ca31b107310fd1947def7c31398b9a2946fd377461822f022cb54e701084862",
+              "origin": "publisher_obj_in_verified_archive"
+            }
+          ],
+          "counts": {
+            "part_instances": null,
+            "unique_part_definitions": null,
+            "publisher_obj_files": 1,
+            "obj_object_definitions": 9,
+            "obj_group_definitions": 9,
+            "part_count_status": "unverified_against_manufacturer_manual",
+            "count_note": "OBJ object/group definitions are geometry labels, not verified part instances."
+          }
+        }
+      ]
+    }
+  ]
+}
